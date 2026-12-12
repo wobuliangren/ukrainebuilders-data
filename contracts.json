@@ -2458,6 +2458,34 @@
     "url": "https://prozorro.gov.ua/en/tender/ad2164ce6d7649cfb220a38310e928ab"
   },
   {
+    "amount": 19750000,
+    "buyer": "State Enterprise Ministerstva Oborony Ukrainy “Ahentsiia  Oboronnykh Zakupivel”",
+    "buyerId": "44725823",
+    "buyerOriginal": "ДЕРЖАВНЕ ПІДПРИЄМСТВО МІНІСТЕРСТВА ОБОРОНИ УКРАЇНИ “АГЕНЦІЯ  ОБОРОННИХ ЗАКУПІВЕЛЬ”",
+    "cpv": "09210000-4",
+    "currency": "UAH",
+    "id": "8e17e78b7d62441f905fd9948e3ec4df",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09210000-4",
+        "d": "Олива авіаційна Turbonycoil 210А",
+        "p": null,
+        "q": 12.64,
+        "u": "TNE"
+      }
+    ],
+    "sector": "energy",
+    "signed": "2026-12-10",
+    "supplier": "LLC \"Td Niu Enerdzhi\"",
+    "supplierId": "44322191",
+    "supplierOriginal": "ТОВ \"ТД НЬЮ ЕНЕРДЖІ\"",
+    "tenderId": "d826af2907b2400ca30c2dec572d2da3",
+    "title": "Lubricating preparations",
+    "titleOriginal": "Олива авіаційна Turbonycoil 210А (ДК 021:2015: 09210000-4: Мастильні засоби)",
+    "url": "https://prozorro.gov.ua/en/tender/d826af2907b2400ca30c2dec572d2da3"
+  },
+  {
     "amount": 19493403,
     "buyer": "Viddil Osvity, Kultury Ta Sportu Slavskoi Selyshchnoi Rady Stryiskoho Raionu Lvivskoi Oblasti  ",
     "buyerId": "45323641",
@@ -3006,6 +3034,34 @@
     "title": "Motor vehicles for the transport of 10 or more persons",
     "titleOriginal": "Шкільний автобус, що відповідає вимогам ДСТУ 7013",
     "url": "https://prozorro.gov.ua/en/tender/3e41978ea8464ff48c74996b7d68816a"
+  },
+  {
+    "amount": 11376590,
+    "buyer": "State Enterprise Ministerstva Oborony Ukrainy “Ahentsiia  Oboronnykh Zakupivel”",
+    "buyerId": "44725823",
+    "buyerOriginal": "ДЕРЖАВНЕ ПІДПРИЄМСТВО МІНІСТЕРСТВА ОБОРОНИ УКРАЇНИ “АГЕНЦІЯ  ОБОРОННИХ ЗАКУПІВЕЛЬ”",
+    "cpv": "09210000-4",
+    "currency": "UAH",
+    "id": "88dd442c820f44ba85638d20cda932dc",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09210000-4",
+        "d": "Олива авіаційна Turbonycoil 321",
+        "p": null,
+        "q": 11.89,
+        "u": "TNE"
+      }
+    ],
+    "sector": "energy",
+    "signed": "2026-12-10",
+    "supplier": "LLC \"Td Niu Enerdzhi\"",
+    "supplierId": "44322191",
+    "supplierOriginal": "ТОВ \"ТД НЬЮ ЕНЕРДЖІ\"",
+    "tenderId": "39403245b0b44b109e5636d9fdac20bd",
+    "title": "Lubricating preparations",
+    "titleOriginal": "Олива авіаційна Turbonycoil 321 (ДК 021:2015: 09210000-4: Мастильні засоби)",
+    "url": "https://prozorro.gov.ua/en/tender/39403245b0b44b109e5636d9fdac20bd"
   },
   {
     "amount": 10959365,
@@ -8465,7 +8521,7 @@
   },
   {
     "amount": 9935579,
-    "buyer": "Municipal Non-Profit Enterprise \"Sviato-Mykhailivska Klinichna Likarnia M.kyieva\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii)",
+    "buyer": "Municipal Non-Profit Enterprise \"Sviato-Mykhailivska Klinichna Likarnia M.kyieva\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Admin…",
     "buyerId": "01994095",
     "buyerOriginal": "Комунальне некомерційне підприємство \"Свято-Михайлівська клінічна лікарня м.Києва\" виконавчого органу Київської міської ради (Київської міської державної адмін…",
     "cpv": "45450000-6",
@@ -81511,7 +81567,7 @@
   },
   {
     "amount": 12987593,
-    "buyer": "Municipal Non-Profit Enterprise \" Lvivske Terytorialne Medychne Obiednannia \" Bahatoprofilna Klinichna Likarnia Intensyvnykh Metodiv Likuvannia Ta Shvydkoi Medychnoi Dopomohy\"",
+    "buyer": "Municipal Non-Profit Enterprise \" Lvivske Terytorialne Medychne Obiednannia \" Bahatoprofilna Klinichna Likarnia Intensyvnykh Metodiv Likuvannia Ta Shvydkoi M…",
     "buyerId": "44496574",
     "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \" ЛЬВІВСЬКЕ ТЕРИТОРІАЛЬНЕ МЕДИЧНЕ ОБ'ЄДНАННЯ \" БАГАТОПРОФІЛЬНА КЛІНІЧНА ЛІКАРНЯ ІНТЕНСИВНИХ МЕТОДІВ ЛІКУВАННЯ ТА ШВИДКОЇ М…",
     "cpv": "45453000-7",
@@ -81883,6 +81939,35 @@
     "title": "Other building completion work",
     "titleOriginal": "Капітальний ремонт фасаду, покрівлі, інженерних мереж та окремих приміщень ХХХХХХХХ, розташованої за адресою: ХХХХХХХХ",
     "url": "https://prozorro.gov.ua/en/tender/b04b2e2449c4463e9e6dcbf443e3f7f0"
+  },
+  {
+    "amount": 52700000,
+    "buyer": "Departament Infrastruktury Ta Blahoustroiu Chernivetskoi Miskoi Rady",
+    "buyerId": "44327100",
+    "buyerOriginal": "ДЕПАРТАМЕНТ ІНФРАСТРУКТУРИ ТА БЛАГОУСТРОЮ ЧЕРНІВЕЦЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "90610000-6",
+    "currency": "UAH",
+    "id": "e5e902bcd8064ea6b5ae9b83813e94d1",
+    "items": [
+      {
+        "c": "",
+        "cpv": "90610000-6",
+        "d": "Послуги з утримання вулично-шляхової мережі на території Чернівецької міської т…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "chernivtsi",
+    "sector": "water-municipal",
+    "signed": "2026-08-14",
+    "supplier": "Chernivetske Miske Komunalne Pidriadne Shliakhovo-Ekspluatatsiine Pidpryiemstvo",
+    "supplierId": "03357562",
+    "supplierOriginal": "ЧЕРНІВЕЦЬКЕ МІСЬКЕ КОМУНАЛЬНЕ ПІДРЯДНЕ ШЛЯХОВО-ЕКСПЛУАТАЦІЙНЕ ПІДПРИЄМСТВО",
+    "tenderId": "d8e535d5c89e42bb897e8eb8f1885394",
+    "title": "Street-cleaning and sweeping services",
+    "titleOriginal": "Послуги з утримання вулично-шляхової мережі  на території Чернівецької міської територіальної громади (додаткові послуги)",
+    "url": "https://prozorro.gov.ua/en/tender/d8e535d5c89e42bb897e8eb8f1885394"
   },
   {
     "amount": 47154900,
@@ -86137,6 +86222,35 @@
     "title": "Transformers",
     "titleOriginal": "Лот 1. Трансформатори силові 16мВА 110 (150) кВ",
     "url": "https://prozorro.gov.ua/en/tender/ba705b740dc5422ea7f0278e75aa38df"
+  },
+  {
+    "amount": 42158400,
+    "buyer": "Filiia «Vidokremlenyi Pidrozdil  «Khmelnytska Atomna Elektrychna Stantsiia» Aktsionernoho Tovarystva «Natsionalna Atomna Enerhoheneruiucha Kompaniia «Enerhoatom»",
+    "buyerId": "21313677",
+    "buyerOriginal": "ФІЛІЯ «ВІДОКРЕМЛЕНИЙ ПІДРОЗДІЛ  «ХМЕЛЬНИЦЬКА АТОМНА ЕЛЕКТРИЧНА СТАНЦІЯ» АКЦІОНЕРНОГО ТОВАРИСТВА «НАЦІОНАЛЬНА АТОМНА ЕНЕРГОГЕНЕРУЮЧА КОМПАНІЯ «ЕНЕРГОАТОМ»",
+    "cpv": "45231000-5",
+    "currency": "UAH",
+    "id": "54200b553dd94704be112193a159223b",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45231000-5",
+        "d": "Виконання роботи за темою: «Реконструкція магістральних теплових мереж із замін…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "khmelnytskyi",
+    "sector": "water-municipal",
+    "signed": "2026-07-27",
+    "supplier": "LLC \"Bk Dominant\"",
+    "supplierId": "40442698",
+    "supplierOriginal": "ТОВ \"БК Домінант\"",
+    "tenderId": "ea9f2037230c439f95ce19eab0bad662",
+    "title": "Construction work for pipelines, communication and power lines",
+    "titleOriginal": "Виконання роботи за темою: «Реконструкція магістральних теплових мереж із заміною труб на попередньоізольовані ділянки від ТКМ-10 до ТК3-10 у м. Нетішин Нетіши…",
+    "url": "https://prozorro.gov.ua/en/tender/ea9f2037230c439f95ce19eab0bad662"
   },
   {
     "amount": 36087772,
@@ -90472,6 +90586,35 @@
     "tenderId": "ce1a3465200241f6916aaaff12e86fed",
     "title": "Lubricating preparations",
     "titleOriginal": "Лот 2. Олива моторна для швидкохідних дизелів транспортних машин М-16ИХП-3 (ДК 021:2015: 09210000-4: Мастильні засоби)",
+    "url": "https://prozorro.gov.ua/en/tender/ce1a3465200241f6916aaaff12e86fed"
+  },
+  {
+    "amount": 11876652,
+    "buyer": "State Enterprise Ministerstva Oborony Ukrainy “Ahentsiia  Oboronnykh Zakupivel”",
+    "buyerId": "44725823",
+    "buyerOriginal": "ДЕРЖАВНЕ ПІДПРИЄМСТВО МІНІСТЕРСТВА ОБОРОНИ УКРАЇНИ “АГЕНЦІЯ  ОБОРОННИХ ЗАКУПІВЕЛЬ”",
+    "cpv": "09210000-4",
+    "currency": "UAH",
+    "id": "ef04359c60774ee396767c7d1355a3ed",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09210000-4",
+        "d": "Олива моторна для швидкохідних дизелів транспортних машин М-16ИХП-3",
+        "p": null,
+        "q": 49.86,
+        "u": "TNE"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "energy",
+    "signed": "2026-07-09",
+    "supplier": "LLC \"Ksm-Treid\"",
+    "supplierId": "37333587",
+    "supplierOriginal": "ТОВ \"КСМ-ТРЕЙД\"",
+    "tenderId": "ce1a3465200241f6916aaaff12e86fed",
+    "title": "Lubricating preparations",
+    "titleOriginal": "Лот 1. Олива моторна для швидкохідних дизелів транспортних машин М-16ИХП-3 (ДК 021:2015: 09210000-4: Мастильні засоби)",
     "url": "https://prozorro.gov.ua/en/tender/ce1a3465200241f6916aaaff12e86fed"
   },
   {
@@ -103420,7 +103563,7 @@
   },
   {
     "amount": 6468685,
-    "buyer": "Municipal Non-Profit Enterprise \"Kyivska Miska Klinichna Likarnia Shvydkoi Medychnoi Dopomohy\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii)",
+    "buyer": "Municipal Non-Profit Enterprise \"Kyivska Miska Klinichna Likarnia Shvydkoi Medychnoi Dopomohy\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi…",
     "buyerId": "00184945",
     "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"КИЇВСЬКА МІСЬКА КЛІНІЧНА ЛІКАРНЯ ШВИДКОЇ МЕДИЧНОЇ ДОПОМОГИ\" ВИКОНАВЧОГО ОРГАНУ КИЇВСЬКОЇ МІСЬКОЇ РАДИ (КИЇВСЬКОЇ МІСЬКОЇ…",
     "cpv": "33170000-2",
@@ -136602,7 +136745,7 @@
   },
   {
     "amount": 5649186,
-    "buyer": "Municipal Non-Profit Enterprise \"Kyivska Miska Klinichna Likarnia №10\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii)",
+    "buyer": "Municipal Non-Profit Enterprise \"Kyivska Miska Klinichna Likarnia №10\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsi…",
     "buyerId": "01993931",
     "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"КИЇВСЬКА МІСЬКА КЛІНІЧНА ЛІКАРНЯ №10\" ВИКОНАВЧОГО ОРГАНУ КИЇВСЬКОЇ МІСЬКОЇ РАДИ (КИЇВСЬКОЇ МІСЬКОЇ ДЕРЖАВНОЇ АДМІНІСТРАЦІ…",
     "cpv": "09320000-8",
@@ -176815,6 +176958,35 @@
     "url": "https://prozorro.gov.ua/en/tender/a93742407a494fbab06b7bd4d3d453e0"
   },
   {
+    "amount": 198900081,
+    "buyer": "Sluzhba Avtomobilnykh Dorih U Poltavskii Oblasti",
+    "buyerId": "25898491",
+    "buyerOriginal": "Служба автомобільних доріг у Полтавській області",
+    "cpv": "45233000-9",
+    "currency": "UAH",
+    "id": "beb88ae612fa450b9126c514f19de024",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45233000-9",
+        "d": "Будівництво обходу м. Решетилівка на ділянці км 172+140 – км 174+145 при реконс…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "poltava",
+    "sector": "transport",
+    "signed": "2022-12-09",
+    "supplier": "LLC «Rostdorstroi» (LLC «Rds»)",
+    "supplierId": "33658865",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю «Ростдорстрой» (ТОВ «РДС»)",
+    "tenderId": "7531e31eb0144987bf132b300bca5bbf",
+    "title": "Construction, foundation and surface works for highways, roads",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/7531e31eb0144987bf132b300bca5bbf"
+  },
+  {
     "amount": 439496958,
     "buyer": "Sluzhba Avtomobilnykh Dorih U Kyivskii Oblasti",
     "buyerId": "26345736",
@@ -177608,6 +177780,35 @@
     "url": "https://prozorro.gov.ua/en/tender/1ddaacad2a804610bedefbc6783a2787"
   },
   {
+    "amount": 128563368,
+    "buyer": "Sluzhba Avtomobilnykh Dorih U Poltavskii Oblasti",
+    "buyerId": "25898491",
+    "buyerOriginal": "Служба автомобільних доріг у Полтавській області",
+    "cpv": "45233000-9",
+    "currency": "UAH",
+    "id": "8ee96f2a459443b9ab23a3bbb226c73b",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45233000-9",
+        "d": "Будівництво шляхопроводу через залізницю на км 128 + 552 при реконструкції авто…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "poltava",
+    "sector": "transport",
+    "signed": "2020-05-18",
+    "supplier": "LLC «Rostdorstroi» (LLC «Rostdorstroi»)",
+    "supplierId": "33658865",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю «Ростдорстрой» (ТОВ «Ростдорстрой»)",
+    "tenderId": "6b01edf3a3d94235a8fc06a74e89b3a3",
+    "title": "Construction, foundation and surface works for highways, roads",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/6b01edf3a3d94235a8fc06a74e89b3a3"
+  },
+  {
     "amount": 20989000,
     "buyer": "Upravlinnia Zhytlovo-Komunalnoho Hospodarstva Slov’ianskoi Miskoi Viiskovo-Tsyvilnoi Administratsii Kramatorskoho Raionu Donetskoi Oblasti ",
     "buyerId": "44617077",
@@ -177763,6 +177964,35 @@
     "url": "https://prozorro.gov.ua/en/tender/939b8845a84742f88c61f6506c150b0f"
   },
   {
+    "amount": 281197954,
+    "buyer": "Sluzhba Avtomobilnykh Dorih U Poltavskii Oblasti",
+    "buyerId": "25898491",
+    "buyerOriginal": "Служба автомобільних доріг у Полтавській області",
+    "cpv": "45233000-9",
+    "currency": "UAH",
+    "id": "d0f06aedf1764ec59858b364242dafdc",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45233000-9",
+        "d": "Будівництво обходу м. Решетилівка на ділянці км 172+140 – км 174+145  при рекон…",
+        "p": null,
+        "q": 2,
+        "u": "KMT"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "transport",
+    "signed": "2019-10-03",
+    "supplier": "LLC \"Rostdorstroi\"",
+    "supplierId": "33658865",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"РОСТДОРСТРОЙ\"",
+    "tenderId": "bd0fe1d331604f72b18387940dbb7858",
+    "title": "Construction, foundation and surface works for highways, roads",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/bd0fe1d331604f72b18387940dbb7858"
+  },
+  {
     "amount": 149359994,
     "buyer": "Departament Arkhitektury Ta Mistobuduvannia Cherkaskoi Miskoi Rady",
     "buyerId": "38715770",
@@ -177902,6 +178132,35 @@
     "title": "Construction works for plants, mining and manufacturing and for buildings relating to the oil and gas industry",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/5adf4fc6408d474f8a53c5fa0ebce209"
+  },
+  {
+    "amount": 629519000,
+    "buyer": "Sluzhba Avtomobilnykh Dorih U Poltavskii Oblasti",
+    "buyerId": "25898491",
+    "buyerOriginal": "Служба автомобільних доріг у Полтавській області",
+    "cpv": "45233000-9",
+    "currency": "UAH",
+    "id": "6a3d47f91e43464ebf566ee481ee6f1b",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45233000-9",
+        "d": "Реконструкція автомобільної дороги державного значення Н-31 Дніпро-Царичанка-Ко…",
+        "p": null,
+        "q": 3865,
+        "u": "MTR"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "transport",
+    "signed": "2019-06-07",
+    "supplier": "LLC \"Rostdorstroi\"",
+    "supplierId": "33658865",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"РОСТДОРСТРОЙ\"",
+    "tenderId": "8959e675203b4d94bbd9fae659501a60",
+    "title": "Construction, foundation and surface works for highways, roads",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/8959e675203b4d94bbd9fae659501a60"
   },
   {
     "amount": 37500000,
