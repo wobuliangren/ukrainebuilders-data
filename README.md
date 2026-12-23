@@ -34,3 +34,5 @@ Ukraine Builders' own contribution — the selection, normalisation, CPV/sector/
 Data is republished from official notices; verify individual records against the linked official source before relying on them. Titles in `title` are standardised English CPV headlines, not translations of the original notice titles (see `titleOriginal`). Amounts are as published by the source, in UAH unless `currency` states otherwise.
 
 Contact: alerts@ukrainebuilders.com · Licensing (API, feeds, redistribution): https://ukrainebuilders.com/developers
+
+Daily Pro alerts: https://ukrainebuilders.com/alerts · Managed screening (US$500/month, sample first): https://ukrainebuilders.com/managed
