@@ -1,13 +1,13 @@
-# Ukraine Reconstruction: Open Tenders and Signed Contracts — Snapshot of 26 December 2026
+# Ukraine Builders — Ukraine Reconstruction: Open Tenders and Signed Contracts — Snapshot of 27 December 2026
 
-A dated snapshot of public procurement data for Ukraine's reconstruction, collected and structured by [Ukraine Builders](https://ukrainebuilders.com), an independent information service. The live dataset is updated daily on the source site; this deposit is the citable snapshot of **26 December 2026**.
+A dated snapshot of public procurement data for Ukraine's reconstruction, collected and structured by [Ukraine Builders](https://ukrainebuilders.com), an independent information service. The live dataset is updated daily on the source site; this deposit is the citable snapshot of **27 December 2026**.
 
 ## Contents
 
 | File | Records | Description |
 |---|---|---|
-| `open-tenders.json` / `open-tenders.csv` | 1,201 | Tenders open on 26 December 2026 (Prozorro 1,183 · EU TED 16 · World Bank 2) |
-| `contracts.json` / `contracts.csv` | 11,166 | Contracts signed via Prozorro, UAH-denominated total about UAH 752.0 billion |
+| `open-tenders.json` / `open-tenders.csv` | 1,107 | Tenders open on 27 December 2026 (Prozorro 1,089 · EU TED 16 · World Bank 2) |
+| `contracts.json` / `contracts.csv` | 11,226 | Contracts signed via Prozorro, UAH-denominated total about UAH 756.3 billion |
 
 **Inclusion thresholds:** competitive tenders with an estimated value of at least UAH 500,000; signed contracts of at least UAH 5,000,000, in reconstruction-relevant CPV categories. This is a curated selection, not a mirror of all Ukrainian procurement.
 
@@ -36,6 +36,10 @@ The live dataset is queryable by AI clients through the Ukraine Builders MCP ser
 ## Caveats
 
 Data is republished from official notices; verify individual records against the linked official source before relying on them. Amounts are as published by the source, in UAH unless `currency` states otherwise.
+
+## Cite this dataset
+
+Ukraine Builders. *Ukraine Builders — Ukraine Reconstruction: Open Tenders and Signed Contracts* (daily snapshot series). Zenodo concept DOI: [10.5281/zenodo.24547121](https://doi.org/10.5281/zenodo.24547121) — cite the concept DOI for the series, or the version DOI of the snapshot you used. Official site and live data: https://ukrainebuilders.com/developers
 
 Contact: alerts@ukrainebuilders.com · Licensing (API, feeds, redistribution): https://ukrainebuilders.com/developers
 

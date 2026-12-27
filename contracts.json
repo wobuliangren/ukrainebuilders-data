@@ -1,5 +1,92 @@
 [
   {
+    "amount": 162869136,
+    "buyer": "Sluzhba Zovnishnoi Rozvidky Ukrainy",
+    "buyerId": "33240845",
+    "buyerOriginal": "Служба зовнішньої розвідки України",
+    "cpv": "48820000-2",
+    "currency": "UAH",
+    "id": "4d9da39206f24f239d7f6ab16a75608f",
+    "items": [
+      {
+        "c": "",
+        "cpv": "48820000-2",
+        "d": "Апаратна платформа",
+        "p": null,
+        "q": 8,
+        "u": "KT"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "digital-it",
+    "signed": "2026-12-26",
+    "supplier": "LLC \"Miromiks Iunaited\"",
+    "supplierId": "30782174",
+    "supplierOriginal": "ТОВ \"МІРОМІКС ЮНАЙТЕД\"",
+    "tenderId": "ef08e69186124994aae596a9daabbbee",
+    "title": "Servers",
+    "titleOriginal": "Апаратна платформа",
+    "url": "https://prozorro.gov.ua/en/tender/ef08e69186124994aae596a9daabbbee"
+  },
+  {
+    "amount": 40841868,
+    "buyer": "Sluzhba Zovnishnoi Rozvidky Ukrainy",
+    "buyerId": "33240845",
+    "buyerOriginal": "Служба зовнішньої розвідки України",
+    "cpv": "48820000-2",
+    "currency": "UAH",
+    "id": "bd0ec12c7b8b433487456586ea6ca248",
+    "items": [
+      {
+        "c": "",
+        "cpv": "48820000-2",
+        "d": "Серверне обладнання",
+        "p": null,
+        "q": 1,
+        "u": "H87"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "digital-it",
+    "signed": "2026-12-26",
+    "supplier": "LLC \"Miromiks Iunaited\"",
+    "supplierId": "30782174",
+    "supplierOriginal": "ТОВ \"МІРОМІКС ЮНАЙТЕД\"",
+    "tenderId": "ba9f745fc8a0411cbf511cb22a3c7632",
+    "title": "Servers",
+    "titleOriginal": "Серверне обладнання",
+    "url": "https://prozorro.gov.ua/en/tender/ba9f745fc8a0411cbf511cb22a3c7632"
+  },
+  {
+    "amount": 13070913,
+    "buyer": "Sluzhba Zovnishnoi Rozvidky Ukrainy",
+    "buyerId": "33240845",
+    "buyerOriginal": "Служба зовнішньої розвідки України",
+    "cpv": "48820000-2",
+    "currency": "UAH",
+    "id": "0886631f047c499982410aa031202743",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "48820000-2",
+        "d": "Апаратна платформа",
+        "p": 13070912.88,
+        "q": 1,
+        "u": "H87"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "digital-it",
+    "signed": "2026-12-26",
+    "supplier": "LLC \"Anvi-Kom\"",
+    "supplierId": "39526219",
+    "supplierOriginal": "ТОВ \"АНВІ-КОМ\"",
+    "tenderId": "d1f322b2b6c54fb59b03d31b42b4c4d7",
+    "title": "Servers",
+    "titleOriginal": "Апаратна платформа",
+    "url": "https://prozorro.gov.ua/en/tender/d1f322b2b6c54fb59b03d31b42b4c4d7"
+  },
+  {
     "amount": 10130237,
     "buyer": "Viiskova Chastyna 1560",
     "buyerId": "43331273",
@@ -56,6 +143,64 @@
     "title": "Engineering works and construction works",
     "titleOriginal": "\"Реконструкція Об’єкту № 32\" (ДК 021:2015: 45220000-5 Інженерні та будівельні роботи)",
     "url": "https://prozorro.gov.ua/en/tender/b59704e2404d4b39ae936a9707e1f860"
+  },
+  {
+    "amount": 188765207,
+    "buyer": "Derzhavna Orhanizatsiia Sluzhba Mistsevykh Avtomobilnykh Dorih Ta Rozvytku Infrastruktury U Zakarpatskii Oblasti",
+    "buyerId": "43427067",
+    "buyerOriginal": "ДЕРЖАВНА ОРГАНІЗАЦІЯ СЛУЖБА МІСЦЕВИХ АВТОМОБІЛЬНИХ ДОРІГ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАКАРПАТСЬКІЙ ОБЛАСТІ",
+    "cpv": "45450000-6",
+    "currency": "UAH",
+    "id": "a489696eb9d5452593ca360f385bc44a",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45450000-6",
+        "d": "Капітальний ремонт Ільницького закладу загальної середньої освіти I-IIIступенів…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "zakarpattia",
+    "sector": "housing-construction",
+    "signed": "2026-12-25",
+    "supplier": "LLC \"Budivelna Firma Budinvestalians\"",
+    "supplierId": "42481278",
+    "supplierOriginal": "ТОВ \"БУДІВЕЛЬНА ФІРМА БУДІНВЕСТАЛЬЯНС\"",
+    "tenderId": "7ffa9904b95c49e38c652c18b09ceab1",
+    "title": "Other building completion work",
+    "titleOriginal": "Капітальний ремонт Ільницького закладу загальної середньої освіти I-IIIступенів Іршавської міської ради Закарпатської області за адресою: Закарпатська область,…",
+    "url": "https://prozorro.gov.ua/en/tender/7ffa9904b95c49e38c652c18b09ceab1"
+  },
+  {
+    "amount": 163900058,
+    "buyer": "State Enterprise \"Mistsevi Dorohy Zaporizkoi Oblasti\"",
+    "buyerId": "42698149",
+    "buyerOriginal": "ДЕРЖАВНЕ ПІДПРИЄМСТВО \"МІСЦЕВІ ДОРОГИ ЗАПОРІЗЬКОЇ ОБЛАСТІ\"",
+    "cpv": "45450000-6",
+    "currency": "UAH",
+    "id": "ff93cd420ff64df5aa62a50320cd78e5",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45450000-6",
+        "d": "Додаткові роботи по об’єкту: «Реконструкція ПС ххх кВ ххх з влаштуванням фізичн…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-25",
+    "supplier": "LLC \"Budivelna Kompaniia Kalmius\"",
+    "supplierId": "45842134",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БУДІВЕЛЬНА КОМПАНІЯ КАЛЬМІУС\"",
+    "tenderId": "a2f79a009c024ce083c31d9d9b09b9a6",
+    "title": "Other building completion work",
+    "titleOriginal": "Додаткові роботи по об’єкту: «Реконструкція ПС ххх кВ ххх з влаштуванням фізичного захисту автотрансформатора хххххх» згідно ДК 021:2015 код 45450000-6 Інші за…",
+    "url": "https://prozorro.gov.ua/en/tender/a2f79a009c024ce083c31d9d9b09b9a6"
   },
   {
     "amount": 129712670,
@@ -172,6 +317,35 @@
     "title": "Petroleum and distillates",
     "titleOriginal": "Дизельне паливо (Євро 5) в талонах",
     "url": "https://prozorro.gov.ua/en/tender/148fe2297a0c4453af0189303b61b3f5"
+  },
+  {
+    "amount": 61431756,
+    "buyer": "Sluzhba Zovnishnoi Rozvidky Ukrainy",
+    "buyerId": "33240845",
+    "buyerOriginal": "Служба зовнішньої розвідки України",
+    "cpv": "48820000-2",
+    "currency": "UAH",
+    "id": "1d8d9a09b550423a8924c75eb54a6051",
+    "items": [
+      {
+        "c": "",
+        "cpv": "48820000-2",
+        "d": "Апаратна платформа",
+        "p": null,
+        "q": 2,
+        "u": "KT"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "digital-it",
+    "signed": "2026-12-25",
+    "supplier": "LLC \"Miromiks Iunaited\"",
+    "supplierId": "30782174",
+    "supplierOriginal": "ТОВ \"МІРОМІКС ЮНАЙТЕД\"",
+    "tenderId": "12e4d4425f2645b7bbe0e9d46b87b345",
+    "title": "Servers",
+    "titleOriginal": "Апаратна платформа",
+    "url": "https://prozorro.gov.ua/en/tender/12e4d4425f2645b7bbe0e9d46b87b345"
   },
   {
     "amount": 52870648,
@@ -741,6 +915,64 @@
     "url": "https://prozorro.gov.ua/en/tender/570d15d889c34da5a22872774caa5c61"
   },
   {
+    "amount": 13901113,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Kharkivskii Oblasti",
+    "buyerId": "30885376",
+    "buyerOriginal": "Служба відновлення та розвитку інфраструктури у Харківській області",
+    "cpv": "71520000-9",
+    "currency": "UAH",
+    "id": "1712ff6c24524e6998b6c05648e3c72a",
+    "items": [
+      {
+        "c": "",
+        "cpv": "71520000-9",
+        "d": "Послуги інженера-консультанта, включно з технічним наглядом по об’єкту: \"Нове б…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-25",
+    "supplier": "LLC \"Inzhtekhkom\"",
+    "supplierId": "45339578",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНЖТЕХКОМ\"",
+    "tenderId": "dd55a9985e2b4195a387d396342588ea",
+    "title": "Construction supervision services",
+    "titleOriginal": "Послуги інженера-консультанта, включно з технічним наглядом по об’єкту: \"Нове будівництво Об’єкту № 26\" (ДК 021:2015: 71520000-9 – Послуги з нагляду за виконан…",
+    "url": "https://prozorro.gov.ua/en/tender/dd55a9985e2b4195a387d396342588ea"
+  },
+  {
+    "amount": 13901113,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Kharkivskii Oblasti",
+    "buyerId": "30885376",
+    "buyerOriginal": "Служба відновлення та розвитку інфраструктури у Харківській області",
+    "cpv": "71520000-9",
+    "currency": "UAH",
+    "id": "7fa322ac54f54ce28500eb27c6a93364",
+    "items": [
+      {
+        "c": "",
+        "cpv": "71520000-9",
+        "d": "Послуги інженера-консультанта, включно з технічним наглядом по об’єкту: \"Нове б…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-25",
+    "supplier": "LLC \"V.s. Inzhynirynh\"",
+    "supplierId": "44636849",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"В.С. ІНЖИНІРИНГ\"",
+    "tenderId": "bb445da355ef4b0790e1bb2854303e4f",
+    "title": "Construction supervision services",
+    "titleOriginal": "Послуги інженера-консультанта, включно з технічним наглядом по об’єкту: \"Нове будівництво Об’єкту № 24\" (ДК 021:2015: 71520000-9 – Послуги з нагляду за виконан…",
+    "url": "https://prozorro.gov.ua/en/tender/bb445da355ef4b0790e1bb2854303e4f"
+  },
+  {
     "amount": 13053030,
     "buyer": "Upravlinnia Osvity Shevchenkivskoi Raionnoi V Misti Kyievi Derzhavnoi Administratsii",
     "buyerId": "37470086",
@@ -796,6 +1028,93 @@
     "title": "Gaseous fuels",
     "titleOriginal": "Природний газ",
     "url": "https://prozorro.gov.ua/en/tender/cd543f8062ae4082af3dc54508813f3d"
+  },
+  {
+    "amount": 12019178,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Kharkivskii Oblasti",
+    "buyerId": "30885376",
+    "buyerOriginal": "Служба відновлення та розвитку інфраструктури у Харківській області",
+    "cpv": "71520000-9",
+    "currency": "UAH",
+    "id": "3b9aab12289f434fbaca71502cf14fbf",
+    "items": [
+      {
+        "c": "",
+        "cpv": "71520000-9",
+        "d": "Послуги інженера-консультанта, включно з технічним наглядом по об’єкту: \"Нове б…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-25",
+    "supplier": "LLC \"V.s. Inzhynirynh\"",
+    "supplierId": "44636849",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"В.С. ІНЖИНІРИНГ\"",
+    "tenderId": "1c6b9b83e3af47b38d435eb44049aad7",
+    "title": "Construction supervision services",
+    "titleOriginal": "Послуги інженера-консультанта, включно з технічним наглядом по об’єкту: \"Нове будівництво Об’єкту № 29\" (ДК 021:2015: 71520000-9 – Послуги з нагляду за виконан…",
+    "url": "https://prozorro.gov.ua/en/tender/1c6b9b83e3af47b38d435eb44049aad7"
+  },
+  {
+    "amount": 12019178,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Kharkivskii Oblasti",
+    "buyerId": "30885376",
+    "buyerOriginal": "Служба відновлення та розвитку інфраструктури у Харківській області",
+    "cpv": "71520000-9",
+    "currency": "UAH",
+    "id": "f8426e7192004da0a748847298812cf4",
+    "items": [
+      {
+        "c": "",
+        "cpv": "71520000-9",
+        "d": "Послуги інженера-консультанта, включно з технічним наглядом по об’єкту: \"Нове б…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-25",
+    "supplier": "LLC \"V.s. Inzhynirynh\"",
+    "supplierId": "44636849",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"В.С. ІНЖИНІРИНГ\"",
+    "tenderId": "4edca5f0042642cc924bdda78d0662f7",
+    "title": "Construction supervision services",
+    "titleOriginal": "Послуги інженера-консультанта, включно з технічним наглядом по об’єкту: \"Нове будівництво Об’єкту № 28\" (ДК 021:2015: 71520000-9 – Послуги з нагляду за виконан…",
+    "url": "https://prozorro.gov.ua/en/tender/4edca5f0042642cc924bdda78d0662f7"
+  },
+  {
+    "amount": 12019178,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Kharkivskii Oblasti",
+    "buyerId": "30885376",
+    "buyerOriginal": "Служба відновлення та розвитку інфраструктури у Харківській області",
+    "cpv": "71520000-9",
+    "currency": "UAH",
+    "id": "e35d593ab76a468586077fd262a42373",
+    "items": [
+      {
+        "c": "",
+        "cpv": "71520000-9",
+        "d": "Послуги інженера-консультанта, включно з технічним наглядом по об’єкту: \"Нове б…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-25",
+    "supplier": "LLC \"V.s. Inzhynirynh\"",
+    "supplierId": "44636849",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"В.С. ІНЖИНІРИНГ\"",
+    "tenderId": "969330bdfcdb49edb8505be49964ed5e",
+    "title": "Construction supervision services",
+    "titleOriginal": "Послуги інженера-консультанта, включно з технічним наглядом по об’єкту: \"Нове будівництво Об’єкту № 23\" (ДК 021:2015: 71520000-9 – Послуги з нагляду за виконан…",
+    "url": "https://prozorro.gov.ua/en/tender/969330bdfcdb49edb8505be49964ed5e"
   },
   {
     "amount": 11962063,
@@ -1030,6 +1349,35 @@
     "url": "https://prozorro.gov.ua/en/tender/0102be5c55174f36b2be62da031a6707"
   },
   {
+    "amount": 9999990,
+    "buyer": "Lvivskyi Natsionalnyi Universytet Imeni Ivana Franka",
+    "buyerId": "02070987",
+    "buyerOriginal": "Львівський національний університет імені Івана Франка",
+    "cpv": "65110000-7",
+    "currency": "UAH",
+    "id": "a7cdd2c30e944644a424dde5f9a532fc",
+    "items": [
+      {
+        "c": "",
+        "cpv": "65110000-7",
+        "d": "«Послуги з централізованого водопостачання за кодом ДК 021:2015: 65110000-7 - Р…",
+        "p": null,
+        "q": 277500,
+        "u": "MTQ"
+      }
+    ],
+    "region": "lviv",
+    "sector": "water-municipal",
+    "signed": "2026-12-25",
+    "supplier": "Lvivske Miske Municipal Enterprise \"Lvivvodokanal\"",
+    "supplierId": "03348471",
+    "supplierOriginal": "ЛЬВІВСЬКЕ МІСЬКЕ КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ЛЬВІВВОДОКАНАЛ\"",
+    "tenderId": "285005e263ea4091a4fd9bbf84e03ffa",
+    "title": "Water distribution",
+    "titleOriginal": "«Послуги з централізованого водопостачання за кодом ДК 021:2015: 65110000-7 - Розподіл води»",
+    "url": "https://prozorro.gov.ua/en/tender/285005e263ea4091a4fd9bbf84e03ffa"
+  },
+  {
     "amount": 9902200,
     "buyer": "Municipal Non-Profit Enterprise \"Khmilnytska Oblasna Likarnia Vidnovnoho Likuvannia Vinnytskoi Oblasnoi Rady\"",
     "buyerId": "01982442",
@@ -1260,6 +1608,35 @@
     "url": "https://prozorro.gov.ua/en/tender/d71e6b49afdd40a29e89521f7bd70f97"
   },
   {
+    "amount": 8435029,
+    "buyer": "Dalnytska Silska Rada Odeskoho Raionu Odeskoi Oblasti",
+    "buyerId": "04380270",
+    "buyerOriginal": "Дальницька сільська рада Одеського району Одеської області",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "a7346cdcacac4328839daeb7cc95c5c1",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія ",
+        "p": null,
+        "q": 670000,
+        "u": "KWH"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "energy",
+    "signed": "2026-12-25",
+    "supplier": "LLC  Mykolaivska Elektropostachalna Kompaniia",
+    "supplierId": "42129888",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ  МИКОЛАЇВСЬКА ЕЛЕКТРОПОСТАЧАЛЬНА КОМПАНІЯ",
+    "tenderId": "8547a5f7b27d45f087ff5a700f2fc4e6",
+    "title": "Electricity",
+    "titleOriginal": "Електрична енергія за кодом ДК 021:2015 - 09310000-5 – «Електрична енергія» без розподілу",
+    "url": "https://prozorro.gov.ua/en/tender/8547a5f7b27d45f087ff5a700f2fc4e6"
+  },
+  {
     "amount": 8311032,
     "buyer": "Kp \"Kharkivski Teplovi Merezhi\"",
     "buyerId": "31557119",
@@ -1359,6 +1736,35 @@
     "title": "Construction materials",
     "titleOriginal": "Залізобетонні вироби",
     "url": "https://prozorro.gov.ua/en/tender/d954b1a3ad224299ae95a2f4b9a25e96"
+  },
+  {
+    "amount": 8099998,
+    "buyer": "Lvivskyi Natsionalnyi Universytet Imeni Ivana Franka",
+    "buyerId": "02070987",
+    "buyerOriginal": "Львівський національний університет імені Івана Франка",
+    "cpv": "90430000-0",
+    "currency": "UAH",
+    "id": "674e903ef68248b597d30dc31adab3c9",
+    "items": [
+      {
+        "c": "",
+        "cpv": "90430000-0",
+        "d": "«Послуги з централізованого водовідведення за кодом ДК 021:2015: 90430000-0 - П…",
+        "p": null,
+        "q": 398230,
+        "u": "MTQ"
+      }
+    ],
+    "region": "lviv",
+    "sector": "water-municipal",
+    "signed": "2026-12-25",
+    "supplier": "Lvivske Miske Municipal Enterprise \"Lvivvodokanal\"",
+    "supplierId": "03348471",
+    "supplierOriginal": "ЛЬВІВСЬКЕ МІСЬКЕ КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ЛЬВІВВОДОКАНАЛ\"",
+    "tenderId": "98ef354253c04126a59b7f1d06e75295",
+    "title": "Sewage disposal services",
+    "titleOriginal": "«Послуги з централізованого водовідведення за кодом ДК 021:2015: 90430000-0 - Послуги з відведення стічних вод»",
+    "url": "https://prozorro.gov.ua/en/tender/98ef354253c04126a59b7f1d06e75295"
   },
   {
     "amount": 7931789,
@@ -6010,6 +6416,35 @@
     "url": "https://prozorro.gov.ua/en/tender/1876517c0f024ef28d36dc9a52192da8"
   },
   {
+    "amount": 8082000,
+    "buyer": "Ministerstvo Oborony Ukrainy (Holovne Upravlinnia Zviazku Ta Kiberbezpeky Heneralnoho Shtabu Zbroinykh Syl Ukrainy)",
+    "buyerId": "00034022",
+    "buyerOriginal": "Міністерство оборони України (Головне управління зв'язку та кібербезпеки Генерального штабу Збройних Сил України)",
+    "cpv": "32230000-4",
+    "currency": "UAH",
+    "id": "9d0fdff54413492db1ded9b09ee12179",
+    "items": [
+      {
+        "c": "",
+        "cpv": "32230000-4",
+        "d": "Антена",
+        "p": null,
+        "q": 3000,
+        "u": "KT"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "digital-it",
+    "signed": "2026-12-24",
+    "supplier": "LLC \"Telsi-Radio\"",
+    "supplierId": "45265606",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ТЕЛСІ-РАДІО\"",
+    "tenderId": "972789c7b4884e19a0980d47b7e74003",
+    "title": "Radio transmission apparatus with reception apparatus",
+    "titleOriginal": "Виносна стоянкова антена (код ДК 021:2015: 32230000-4 Апаратура для передавання радіосигналу з приймальним пристроєм)",
+    "url": "https://prozorro.gov.ua/en/tender/972789c7b4884e19a0980d47b7e74003"
+  },
+  {
     "amount": 8047179,
     "buyer": "Municipal Non-Profit Enterprise Kharkivskoi Oblasnoi Rady «Tsentr Protezuvannia Ta Reabilitatsii» ",
     "buyerId": "03191680",
@@ -6345,6 +6780,35 @@
     "title": "Software-related services",
     "titleOriginal": "Ліцензії на версійне оновлення розрахункового коду CAESAR II з розширеною технічною підтримкою",
     "url": "https://prozorro.gov.ua/en/tender/6ce5873aa17349d8afe1b0ae0181fce1"
+  },
+  {
+    "amount": 7122200,
+    "buyer": "Kp \"Keruiucha Kompaniia Z Obsluhovuvannia Zhytlovoho Fondu Holosiivskoho Raionu Mista Kyieva\"",
+    "buyerId": "32375554",
+    "buyerOriginal": "КП \"Керуюча компанія з обслуговування житлового фонду Голосіївського району міста Києва\"",
+    "cpv": "45450000-6",
+    "currency": "UAH",
+    "id": "b0869b6f25a647989bc45d849d2a7f83",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45450000-6",
+        "d": "Виправлення технічної помилки у закупівлі UA-2025-09-15-007599-a",
+        "p": null,
+        "q": 1,
+        "u": "LO"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "housing-construction",
+    "signed": "2026-12-24",
+    "supplier": "LLC \"Konsaltynh-Bud\"",
+    "supplierId": "34531842",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"КОНСАЛТИНГ-БУД\"",
+    "tenderId": "d55f7ab82b1c4ed893f51544545bccd7",
+    "title": "Other building completion work",
+    "titleOriginal": "Виправлення технічної помилки у закупівлі UA-2025-09-15-007599-a",
+    "url": "https://prozorro.gov.ua/en/tender/d55f7ab82b1c4ed893f51544545bccd7"
   },
   {
     "amount": 7027745,
@@ -8020,6 +8484,35 @@
     "url": "https://prozorro.gov.ua/en/tender/849d0367a0324744ba1d7cd7f568fc27"
   },
   {
+    "amount": 64509870,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Zaporizkii Oblasti",
+    "buyerId": "25891336",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "293b6296d8ae440fb96985ed28f50880",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Роботи по об’єкту: «Нове будівництво захисної споруди трансформаторів №1, № 2 П…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-23",
+    "supplier": "LLC \"Interprofservis\"",
+    "supplierId": "41471185",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНТЕРПРОФСЕРВІС\"",
+    "tenderId": "7a04d475639b4877b3c69b3e8894f397",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Роботи по об’єкту: «Нове будівництво захисної споруди трансформаторів №1, № 2 ПС-150 кВ «Супутник» по вул. Козака Бабури, буд.17 у м. Запоріжжя». Коригування (…",
+    "url": "https://prozorro.gov.ua/en/tender/7a04d475639b4877b3c69b3e8894f397"
+  },
+  {
     "amount": 53250065,
     "buyer": "State Institution \"Tsentr Obsluhovuvannia Pidrozdiliv Natsionalnoi Politsii Ukrainy\"",
     "buyerId": "40108981",
@@ -8363,6 +8856,64 @@
     "url": "https://prozorro.gov.ua/en/tender/a64c5d6ac93441d3a47a6a8daf11b6c1"
   },
   {
+    "amount": 36104378,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Zaporizkii Oblasti",
+    "buyerId": "25891336",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "397f4a97e9a84237869ec3ac4cfeb159",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Роботи по об’єкту: «Нове будівництво об’єкта № 314713». Коригування (ДК 021:201…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-23",
+    "supplier": "LLC \"Vivat Bud\"",
+    "supplierId": "39401138",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ВІВАТ БУД\"",
+    "tenderId": "f5e20e042f514c58a9060f798303e1f3",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Роботи по об’єкту: «Нове будівництво об’єкта № 314713». Коригування (ДК 021:2015:45220000-5 - Інженерні та будівельні роботи)",
+    "url": "https://prozorro.gov.ua/en/tender/f5e20e042f514c58a9060f798303e1f3"
+  },
+  {
+    "amount": 33017306,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Zaporizkii Oblasti",
+    "buyerId": "25891336",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "ea4ee171ffcd486d8fe49eab020fc0a9",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Роботи по об’єкту: «Нове будівництво об’єкта № 31134». Коригування (ДК 021:2015…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-23",
+    "supplier": "LLC \"Vivat Bud\"",
+    "supplierId": "39401138",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ВІВАТ БУД\"",
+    "tenderId": "a1f6772fad52439096bcb4d7e815bdbb",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Роботи по об’єкту: «Нове будівництво об’єкта № 31134». Коригування (ДК 021:2015:45220000-5 - Інженерні та будівельні роботи)",
+    "url": "https://prozorro.gov.ua/en/tender/a1f6772fad52439096bcb4d7e815bdbb"
+  },
+  {
     "amount": 32367356,
     "buyer": "Upravlinnia Kapitalnoho Budivnytstva Ta Ekspluatatsiinykh Posluh Vykonavchoho Komitetu Obukhivskoi Miskoi Rady Kyivskoi Oblasti",
     "buyerId": "45682351",
@@ -8477,6 +9028,35 @@
     "title": "Electricity",
     "titleOriginal": "Електрична енергія, без розподілу",
     "url": "https://prozorro.gov.ua/en/tender/1af9b5df0b784ec7bc4b7ae7003f7a0a"
+  },
+  {
+    "amount": 30321185,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Zaporizkii Oblasti",
+    "buyerId": "25891336",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "584a877bd1d2476da8a573a4f1224db6",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Роботи по об’єкту: «Нове будівництво об’єкта № 31013». Коригування (ДК 021:2015…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-23",
+    "supplier": "LLC \"Vivat Bud\"",
+    "supplierId": "39401138",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ВІВАТ БУД\"",
+    "tenderId": "c34c8c73177f4c3ea4bc6f8e78a7defa",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Роботи по об’єкту: «Нове будівництво об’єкта № 31013». Коригування (ДК 021:2015:45220000-5 - Інженерні та будівельні роботи)",
+    "url": "https://prozorro.gov.ua/en/tender/c34c8c73177f4c3ea4bc6f8e78a7defa"
   },
   {
     "amount": 29160300,
@@ -8668,6 +9248,35 @@
     "url": "https://prozorro.gov.ua/en/tender/85a993a1e22d4fb8a9dce25607cdd9c2"
   },
   {
+    "amount": 24599911,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Zaporizkii Oblasti",
+    "buyerId": "25891336",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "92e1a382af6643c9b24d3872822f0adb",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Роботи по об’єкту: «Нове будівництво об’єкта № 4302». Коригування (ДК 021:2015:…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-23",
+    "supplier": "LLC \"Budivelna Kompaniia \"Sanset\"",
+    "supplierId": "30295729",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БУДІВЕЛЬНА КОМПАНІЯ \"САНСЕТ\"",
+    "tenderId": "0a4506dfa4fe400abeeb3a92daa7340f",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Роботи по об’єкту: «Нове будівництво об’єкта № 4302». Коригування (ДК 021:2015:45220000-5 - Інженерні та будівельні роботи)",
+    "url": "https://prozorro.gov.ua/en/tender/0a4506dfa4fe400abeeb3a92daa7340f"
+  },
+  {
     "amount": 24008200,
     "buyer": "Dniprovskyi Derzhavnyi Medychnyi Universytet",
     "buyerId": "02010681",
@@ -8695,6 +9304,64 @@
     "title": "Electricity",
     "titleOriginal": "Електрична енергія",
     "url": "https://prozorro.gov.ua/en/tender/141206ecfe364a48a0b09b5188414795"
+  },
+  {
+    "amount": 23121850,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Zaporizkii Oblasti",
+    "buyerId": "25891336",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "2efad74666564798900df9bc674f7371",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Роботи по об’єкту: «Нове будівництво об’єкта № 31011». Коригування (ДК 021:2015…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-23",
+    "supplier": "LLC \"Vivat Bud\"",
+    "supplierId": "39401138",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ВІВАТ БУД\"",
+    "tenderId": "0860bf5e73094b9aaf3d6d01bbbaa936",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Роботи по об’єкту: «Нове будівництво об’єкта № 31011». Коригування (ДК 021:2015:45220000-5 - Інженерні та будівельні роботи)",
+    "url": "https://prozorro.gov.ua/en/tender/0860bf5e73094b9aaf3d6d01bbbaa936"
+  },
+  {
+    "amount": 22394933,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Zaporizkii Oblasti",
+    "buyerId": "25891336",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "f79511349c31447a99905a789ccd9aef",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Роботи по об’єкту: «Нове будівництво об’єкта № 41622». Коригування (ДК 021:2015…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-23",
+    "supplier": "LLC \"Interprofservis\"",
+    "supplierId": "41471185",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНТЕРПРОФСЕРВІС\"",
+    "tenderId": "4b23190178c9479fb6dcd00f62e46cb2",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Роботи по об’єкту: «Нове будівництво об’єкта № 41622». Коригування (ДК 021:2015:45220000-5 - Інженерні та будівельні роботи)",
+    "url": "https://prozorro.gov.ua/en/tender/4b23190178c9479fb6dcd00f62e46cb2"
   },
   {
     "amount": 22243172,
@@ -8906,6 +9573,35 @@
     "title": "Other building completion work",
     "titleOriginal": "Капітальний ремонт будівлі дієтичної їдальні (будівля №36 за генпланом) військового містечка №1 Навчального центру імені Василя Вишиваного Національної гвардії…",
     "url": "https://prozorro.gov.ua/en/tender/7d97551a6e9643dfbc2573defbfea525"
+  },
+  {
+    "amount": 19846643,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Zaporizkii Oblasti",
+    "buyerId": "25891336",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "d80d8d500e414f5b9f7195f83aa6ed56",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Роботи по об’єкту: «Нове будівництво захисної споруди трансформатора № 1 ПС-150…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-23",
+    "supplier": "LLC \"Interprofservis\"",
+    "supplierId": "41471185",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНТЕРПРОФСЕРВІС\"",
+    "tenderId": "792358c69c3944499315216f83586c86",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Роботи по об’єкту: «Нове будівництво захисної споруди трансформатора № 1 ПС-150 кВ «Армаліт» по вул. Малика, буд.31 у м. Запоріжжя». Коригування (ДК 021:2015:4…",
+    "url": "https://prozorro.gov.ua/en/tender/792358c69c3944499315216f83586c86"
   },
   {
     "amount": 19827949,
@@ -9224,6 +9920,64 @@
     "title": "Steam, hot water and associated products",
     "titleOriginal": "Теплова енергія",
     "url": "https://prozorro.gov.ua/en/tender/d4acf0544b9c48229af3a3a55cf86fb5"
+  },
+  {
+    "amount": 16378574,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Zaporizkii Oblasti",
+    "buyerId": "25891336",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "4ed44a45fcf84c90b2778f015b609bbe",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Роботи по об’єкту: «Нове будівництво об’єкта № 41502». Коригування (ДК 021:2015…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-23",
+    "supplier": "LLC \"Interprofservis\"",
+    "supplierId": "41471185",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНТЕРПРОФСЕРВІС\"",
+    "tenderId": "1795eae00cd04417ab52c55243acf0b0",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Роботи по об’єкту: «Нове будівництво об’єкта № 41502». Коригування (ДК 021:2015:45220000-5 - Інженерні та будівельні роботи)",
+    "url": "https://prozorro.gov.ua/en/tender/1795eae00cd04417ab52c55243acf0b0"
+  },
+  {
+    "amount": 16038642,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Zaporizkii Oblasti",
+    "buyerId": "25891336",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "04b3c16b595340e5b1ef8dba3d6d608f",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Роботи по об’єкту: «Нове будівництво об’єкта № 41922». Коригування (ДК 021:2015…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-23",
+    "supplier": "LLC \"Budivelna Kompaniia Kalmius\"",
+    "supplierId": "45842134",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БУДІВЕЛЬНА КОМПАНІЯ КАЛЬМІУС\"",
+    "tenderId": "81880caee6b4416cb47a7f51a573c764",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Роботи по об’єкту: «Нове будівництво об’єкта № 41922». Коригування (ДК 021:2015:45220000-5 - Інженерні та будівельні роботи)",
+    "url": "https://prozorro.gov.ua/en/tender/81880caee6b4416cb47a7f51a573c764"
   },
   {
     "amount": 15924000,
@@ -9818,6 +10572,35 @@
     "title": "Restructuring work",
     "titleOriginal": "«Реконструкція нежитлових приміщень громадської будівлі за адресою: Житомирська область, Бердичівський район, м. Андрушівка, вул. Набережна, 14 в соціальний пр…",
     "url": "https://prozorro.gov.ua/en/tender/3deafa7067a24e4ab305ba772e17bb4c"
+  },
+  {
+    "amount": 10767301,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Zaporizkii Oblasti",
+    "buyerId": "25891336",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ЗАПОРІЗЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "acb1a0b659734be48783c497d54bbed0",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Роботи по об’єкту: «Нове будівництво захисної споруди трансформатора № 1 ПС-150…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-23",
+    "supplier": "LLC \"Interprofservis\"",
+    "supplierId": "41471185",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНТЕРПРОФСЕРВІС\"",
+    "tenderId": "09016875acb04f48ad974a3a6498b844",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Роботи по об’єкту: «Нове будівництво захисної споруди трансформатора № 1 ПС-150 кВ «Комунальна» по вул. Миколи Ласточкіна, буд.290 у м. Запоріжжя». Коригування…",
+    "url": "https://prozorro.gov.ua/en/tender/09016875acb04f48ad974a3a6498b844"
   },
   {
     "amount": 10555010,
@@ -12709,7 +13492,7 @@
   },
   {
     "amount": 77130960,
-    "buyer": "Municipal Non-Profit Enterprise \"Sviato-Mykhailivska Klinichna Likarnia M.kyieva\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii)",
+    "buyer": "Municipal Non-Profit Enterprise \"Sviato-Mykhailivska Klinichna Likarnia M.kyieva\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Admin…",
     "buyerId": "01994095",
     "buyerOriginal": "Комунальне некомерційне підприємство \"Свято-Михайлівська клінічна лікарня м.Києва\" виконавчого органу Київської міської ради (Київської міської державної адмін…",
     "cpv": "45454000-4",
@@ -24270,6 +25053,35 @@
     "url": "https://prozorro.gov.ua/en/tender/f26da8c2441945e0bdc5d9f391f51694"
   },
   {
+    "amount": 457485546,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Poltavskii Oblasti",
+    "buyerId": "25898491",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ПОЛТАВСЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "e41c0f074d174db7be2ab9ede0a196c9",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Нове будівництво споруди інженерного захисту другого рівня об’єкту № 34/11",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-18",
+    "supplier": "LLC \".nan.\"",
+    "supplierId": "44661938",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \".НАН.\"",
+    "tenderId": "4c8683bb4ace42fba2f6fc4f9f9684da",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Нове будівництво споруди інженерного захисту другого рівня об’єкту № 34/11",
+    "url": "https://prozorro.gov.ua/en/tender/4c8683bb4ace42fba2f6fc4f9f9684da"
+  },
+  {
     "amount": 457300000,
     "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Poltavskii Oblasti",
     "buyerId": "25898491",
@@ -24442,6 +25254,35 @@
     "title": "Engineering works and construction works",
     "titleOriginal": "Нове будівництво споруди інженерного захисту другого рівня об’єкту № 37/14",
     "url": "https://prozorro.gov.ua/en/tender/0d8cfb6bef7042c5b5c9daf68e9aafe2"
+  },
+  {
+    "amount": 345520500,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Poltavskii Oblasti",
+    "buyerId": "25898491",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ПОЛТАВСЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "979648534ae142e78095673b734149ef",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Нове будівництво споруди інженерного захисту другого рівня об’єкту № 40/17",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-18",
+    "supplier": "LLC \"Budivelna Kompaniia Kalmius\"",
+    "supplierId": "45842134",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БУДІВЕЛЬНА КОМПАНІЯ КАЛЬМІУС\"",
+    "tenderId": "d8c5cf085ef740bb8e8f2436de3dfc28",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Нове будівництво споруди інженерного захисту другого рівня об’єкту № 40/17",
+    "url": "https://prozorro.gov.ua/en/tender/d8c5cf085ef740bb8e8f2436de3dfc28"
   },
   {
     "amount": 334183100,
@@ -24732,6 +25573,35 @@
     "title": "Engineering works and construction works",
     "titleOriginal": "Нове будівництво підземної будівлі об’єкту № 24/1",
     "url": "https://prozorro.gov.ua/en/tender/36b2971837b243909bd7bb08cfdb92dd"
+  },
+  {
+    "amount": 104445000,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Poltavskii Oblasti",
+    "buyerId": "25898491",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У ПОЛТАВСЬКІЙ ОБЛАСТІ",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "63fe668d419f4c0c8d341b56b4578348",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Нове будівництво споруди інженерного захисту другого рівня об’єкту № 38/15",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-18",
+    "supplier": "LLC \"Budivelna Kompaniia Kalmius\"",
+    "supplierId": "45842134",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БУДІВЕЛЬНА КОМПАНІЯ КАЛЬМІУС\"",
+    "tenderId": "694dc71c580343b2a9e4476cad8d0adb",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Нове будівництво споруди інженерного захисту другого рівня об’єкту № 38/15",
+    "url": "https://prozorro.gov.ua/en/tender/694dc71c580343b2a9e4476cad8d0adb"
   },
   {
     "amount": 98756840,
@@ -30537,6 +31407,35 @@
     "title": "Construction materials",
     "titleOriginal": "Конструкційні матеріали (Блоки бетонні модульні)",
     "url": "https://prozorro.gov.ua/en/tender/1263f911ad1a4e8aaf322ffe17aa03db"
+  },
+  {
+    "amount": 49919755,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Kyivskii Oblasti",
+    "buyerId": "26345736",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У КИЇВСЬКІЙ ОБЛАСТІ",
+    "cpv": "71530000-2",
+    "currency": "UAH",
+    "id": "08d4176ee9e54d55b22de89206e8ef42",
+    "items": [
+      {
+        "c": "",
+        "cpv": "71530000-2",
+        "d": "Роботи з інженерно-консультаційних послуг при проектуванні та технічного нагляд…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-17",
+    "supplier": "LLC \"Inzhynirynh Korp.\"",
+    "supplierId": "43826681",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНЖИНІРИНГ КОРП.\"",
+    "tenderId": "b8721ce4f1ba4bd497f99bcac37c63cd",
+    "title": "Construction consultancy services",
+    "titleOriginal": "Роботи з інженерно-консультаційних послуг при проектуванні та технічного нагляду при будівництві об’єкту: «Нове будівництво ЧАТ5»",
+    "url": "https://prozorro.gov.ua/en/tender/b8721ce4f1ba4bd497f99bcac37c63cd"
   },
   {
     "amount": 48654352,
@@ -117466,6 +118365,35 @@
     "url": "https://prozorro.gov.ua/en/tender/b7f0cd7494c046db99d1aa8a374f8ea8"
   },
   {
+    "amount": 8279512,
+    "buyer": "Terytorialne Upravlinnia Derzhavnoi Sudovoi Administratsii Ukrainy U Kharkivskii Oblasti",
+    "buyerId": "26281249",
+    "buyerOriginal": "Територіальне управління Державної судової адміністрації України у Харківській області",
+    "cpv": "45210000-2",
+    "currency": "UAH",
+    "id": "426de082328844588a12fbcc9f78d786",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45210000-2",
+        "d": "Будівництво будівель за кодом CPV за ДК 021:2015:45210000-2 (підготовка об`єкті…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "kharkiv",
+    "sector": "housing-construction",
+    "signed": "2026-10-09",
+    "supplier": "Private Enterprise \"Mikasbud\"",
+    "supplierId": "45432270",
+    "supplierOriginal": "Приватне підприємство \"МІКАСБУД\"",
+    "tenderId": "2ed25e1f56504d268c4f745618b06149",
+    "title": "Building construction work",
+    "titleOriginal": "Будівництво будівель за кодом CPV за ДК 021:2015:45210000-2 (підготовка об`єктів до опалювального сезону - капітальний ремонт системи опалення в будівлі Шевчен…",
+    "url": "https://prozorro.gov.ua/en/tender/2ed25e1f56504d268c4f745618b06149"
+  },
+  {
     "amount": 7557282,
     "buyer": "Municipal Non-Profit Enterprise «Miska Klinichna Likarnia № 6» Dniprovskoi Miskoi Rady",
     "buyerId": "01984441",
@@ -121584,6 +122512,35 @@
     "title": "Roof works and other special trade construction works",
     "titleOriginal": "Код ДК 021:2015 - 45260000-7 \"Покрівельні роботи та інші спеціалізовані будівельні роботи\"",
     "url": "https://prozorro.gov.ua/en/tender/5b623f32f17d41dc8ac28dfe80e170e3"
+  },
+  {
+    "amount": 6077249,
+    "buyer": "Municipal Non-Profit Enterprise \"Odeska Klinichna Likarnia Pivdennoho Rehionu\" Odeskoi Oblasnoi Rady\"",
+    "buyerId": "41973328",
+    "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ОДЕСЬКA КЛІНІЧНА ЛІКАРНЯ ПІВДЕННОГО РЕГІОНУ\" ОДЕСЬКОЇ ОБЛАСНОЇ РАДИ\"",
+    "cpv": "45450000-6",
+    "currency": "UAH",
+    "id": "21a89dc8178347c0b0dc5bc9c208a504",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45450000-6",
+        "d": "Розрахунки за наданні послуги проводяться поетапно  (проміжним  платежем)  в  м…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "odesa",
+    "sector": "housing-construction",
+    "signed": "2026-09-30",
+    "supplier": "LLC \"Tpk \"Viva\"",
+    "supplierId": "43547533",
+    "supplierOriginal": "ТОВ \"ТПК \"ВІВА\"",
+    "tenderId": "3cda3fa9ee884481b7c4f7bf7453e274",
+    "title": "Other building completion work",
+    "titleOriginal": "Поточний ремонт покрівлі та фасаду будівлі підрозділу з надання допомоги хворим на ТБ та ко-інфекцію ТБ/ВІЛ (літ. И) за адресою: м. Одеса, вул. С. Ядова, 4",
+    "url": "https://prozorro.gov.ua/en/tender/3cda3fa9ee884481b7c4f7bf7453e274"
   },
   {
     "amount": 5645295,
@@ -128271,6 +129228,35 @@
     "url": "https://prozorro.gov.ua/en/tender/dab661c846b8407eb65afaf86e11599c"
   },
   {
+    "amount": 87641000,
+    "buyer": "Municipal Enterprise \"Dniprovodokanal\" Dniprovskoi Miskoi Rady",
+    "buyerId": "03341305",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ДНІПРОВОДОКАНАЛ\" ДНІПРОВСЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "45230000-8",
+    "currency": "UAH",
+    "id": "8fbe43d739b74251a4e1e14f054c8584",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45230000-8",
+        "d": "Реконструкція Об’єкт № 3 в частині влаштування інженерного захисту технологічно…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-09-14",
+    "supplier": "LLC \"Trb Konstruktsiia\"",
+    "supplierId": "45185820",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ТРБ КОНСТРУКЦІЯ\"",
+    "tenderId": "0ad699511f3a4bb8be2cfeb2be4b33b5",
+    "title": "Construction work for pipelines, communication and power lines, for highways, roads, airfields and railways; flatwork",
+    "titleOriginal": "Реконструкція Об’єкт № 3 в частині влаштування інженерного захисту технологічного обладнання по об’єкт № 3  у м. Дніпрі (проєктування та реконструкція)",
+    "url": "https://prozorro.gov.ua/en/tender/0ad699511f3a4bb8be2cfeb2be4b33b5"
+  },
+  {
     "amount": 83512232,
     "buyer": "Viiskova Chastyna 3028 Natsionalnoi Hvardii Ukrainy",
     "buyerId": "08803655",
@@ -128287,6 +129273,35 @@
     "title": "Restructuring work",
     "titleOriginal": "Реконструкція зовнішніх інженерних мереж *** військової частини 3028 Національної гвардії України за адресою: ***",
     "url": "https://prozorro.gov.ua/en/tender/6e40303401364f479ba57ccac5f30411"
+  },
+  {
+    "amount": 77295578,
+    "buyer": "Municipal Enterprise \"Dniprovodokanal\" Dniprovskoi Miskoi Rady",
+    "buyerId": "03341305",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ДНІПРОВОДОКАНАЛ\" ДНІПРОВСЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "45230000-8",
+    "currency": "UAH",
+    "id": "340e3cfc82654ad29c62c33bd8fd3402",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45230000-8",
+        "d": "Реконструкція Об’єкт № 5 в частині влаштування інженерного захисту технологічно…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-09-14",
+    "supplier": "LLC \"Trb Konstruktsiia\"",
+    "supplierId": "45185820",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ТРБ КОНСТРУКЦІЯ\"",
+    "tenderId": "67c56af3973e4a9680df24fd9aec5fb3",
+    "title": "Construction work for pipelines, communication and power lines, for highways, roads, airfields and railways; flatwork",
+    "titleOriginal": "Реконструкція Об’єкт № 5 в частині влаштування інженерного захисту технологічного обладнання по об’єкт № 5  у м. Дніпрі (проєктування та реконструкція)",
+    "url": "https://prozorro.gov.ua/en/tender/67c56af3973e4a9680df24fd9aec5fb3"
   },
   {
     "amount": 55984194,
@@ -132924,6 +133939,35 @@
     "title": "Building construction work",
     "titleOriginal": "«Будівництво споруди подвійного призначення із захисними властивостями протирадіаційного укриття загальноосвітнього навчального закладу І-ІІІ ступенів \"Середня…",
     "url": "https://prozorro.gov.ua/en/tender/d0bab43ab07441f395f6fbd7f0bffd71"
+  },
+  {
+    "amount": 196617475,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Dnipropetrovskii Oblasti",
+    "buyerId": "25843931",
+    "buyerOriginal": "Служба відновлення та розвитку інфраструктури у Дніпропетровській області",
+    "cpv": "45230000-8",
+    "currency": "UAH",
+    "id": "d147d764ae0545bcbcaeb077970cc492",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45230000-8",
+        "d": "Будівництво об’єкту «Нове будівництво підвідного магістрального водогону, насос…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "dnipropetrovsk",
+    "sector": "housing-construction",
+    "signed": "2026-08-31",
+    "supplier": "LLC «Hrupa Kompanii «Avtostrada»",
+    "supplierId": "40148165",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ГРУПА КОМПАНІЙ «АВТОСТРАДА»",
+    "tenderId": "daf78425625a4694bf514fc7c877c2dd",
+    "title": "Construction work for pipelines, communication and power lines, for highways, roads, airfields and railways; flatwork",
+    "titleOriginal": "Будівництво об’єкту «Нове будівництво підвідного магістрального водогону, насосно-фільтрувальної станції та розвідних мереж Мирівської сільської територіальної…",
+    "url": "https://prozorro.gov.ua/en/tender/daf78425625a4694bf514fc7c877c2dd"
   },
   {
     "amount": 187514390,
@@ -144736,6 +145780,35 @@
     "url": "https://prozorro.gov.ua/en/tender/672b847a2a8b48a8b4aad234aa2be77d"
   },
   {
+    "amount": 8792222,
+    "buyer": "Departament Rehionalnoho Rozvytku Kyivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "21467647",
+    "buyerOriginal": "Департамент регіонального розвитку Київської обласної державної адміністрації",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "804884cc23e8439ba5f8076b744e6985",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "Капітальний ремонт багатоквартирного житлового будинку за адресою: вул. Мечніко…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-07-31",
+    "supplier": "LLC \"Ievrobud Hrup\"",
+    "supplierId": "40658777",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ЄВРОБУД ГРУП\"",
+    "tenderId": "083701bc6e8f4a02b973163b4b04b6c0",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "Капітальний ремонт багатоквартирного житлового будинку за адресою: вул. Мечнікова, буд. 68, корпус 6 м. Ірпінь, Бучанського району, Київської області (Додатков…",
+    "url": "https://prozorro.gov.ua/en/tender/083701bc6e8f4a02b973163b4b04b6c0"
+  },
+  {
     "amount": 8177777,
     "buyer": "LLC \"Cherkasyenerhozbut\"",
     "buyerId": "42474208",
@@ -151910,6 +152983,35 @@
     "url": "https://prozorro.gov.ua/en/tender/a373341cbc12487aaca2b5699a3fc267"
   },
   {
+    "amount": 98049097,
+    "buyer": "Upravlinnia Kapitalnoho Budivnytstva Mykolaivskoi Miskoi Rady",
+    "buyerId": "41271134",
+    "buyerOriginal": "УПРАВЛІННЯ КАПІТАЛЬНОГО БУДІВНИЦТВА МИКОЛАЇВСЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "45210000-2",
+    "currency": "UAH",
+    "id": "2d9cada43db34d2bad3f81a7cb045212",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45210000-2",
+        "d": "«Нове будівництво захисної споруди цивільного захисту – протирадіаційного укрит…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "mykolaiv",
+    "sector": "housing-construction",
+    "signed": "2026-07-10",
+    "supplier": "LLC \"Itts \"Mykolaivbud\"",
+    "supplierId": "41703152",
+    "supplierOriginal": "ТОВ \"ІТЦ \"МИКОЛАЇВБУД\"",
+    "tenderId": "ca6adaf54602478293ce84f39af9d647",
+    "title": "Building construction work",
+    "titleOriginal": "«Нове будівництво захисної споруди цивільного захисту – протирадіаційного укриття заклад дошкільної освіти (ясла - садок) № 126 за адресою: Миколаївська област…",
+    "url": "https://prozorro.gov.ua/en/tender/ca6adaf54602478293ce84f39af9d647"
+  },
+  {
     "amount": 69144600,
     "buyer": "JSC \"Ukpnafta\"",
     "buyerId": "00135390",
@@ -153752,6 +154854,35 @@
     "title": "Other building completion work",
     "titleOriginal": "код ДК 021:2015 – 45450000-6 Інші завершальні будівельні роботи\n«Капітальний ремонт будівлі КНП «Черкаський міський пологовий будинок «Центр матері та дитини»…",
     "url": "https://prozorro.gov.ua/en/tender/0e9d9b1fd9a44ea8a5b8f2bbbefdd2da"
+  },
+  {
+    "amount": 5409700,
+    "buyer": "Viiskova Chastyna A4919",
+    "buyerId": "26639509",
+    "buyerOriginal": "Військова частина А4919",
+    "cpv": "32350000-1",
+    "currency": "UAH",
+    "id": "6f6ae69e841d46dd9d83beddcf3c20e3",
+    "items": [
+      {
+        "c": "",
+        "cpv": "32350000-1",
+        "d": "Виносна антена-підсилювач сигналу Skyrazor \"OTAMAN\" 2.4GHZ/5.2GHZ/5.8GHZ в комп…",
+        "p": null,
+        "q": 47,
+        "u": "KT"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "digital-it",
+    "signed": "2026-07-06",
+    "supplier": "LLC \"Krop Kontrol\"",
+    "supplierId": "45234667",
+    "supplierOriginal": "ТОВ \"КРОП КОНТРОЛ\"",
+    "tenderId": "8d5086be796f4bee80ecd96b793d4492",
+    "title": "Parts of sound and video equipment",
+    "titleOriginal": "Виносна антена-підсилювач сигналу Skyrazor \"OTAMAN\" 2.4GHZ/5.2GHZ/5.8GHZ в комплекті (код 32350000-1 — Частини до аудіо-та відеообладнання за ДК 021:2015 Єдино…",
+    "url": "https://prozorro.gov.ua/en/tender/8d5086be796f4bee80ecd96b793d4492"
   },
   {
     "amount": 5108203,
@@ -164339,6 +165470,35 @@
     "url": "https://prozorro.gov.ua/en/tender/4ea4d3fbb4fa46dfa5aa3c8c785f5403"
   },
   {
+    "amount": 67822441,
+    "buyer": "Municipal Enterprise \"Dniprovodokanal\" Dniprovskoi Miskoi Rady",
+    "buyerId": "03341305",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ДНІПРОВОДОКАНАЛ\" ДНІПРОВСЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "45230000-8",
+    "currency": "UAH",
+    "id": "6a43f85dd34a403eb43354471ce6ee15",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45230000-8",
+        "d": "Реконструкція Об’єкт №2 в частині влаштування інженерного захисту технологічног…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-06-04",
+    "supplier": "LLC \"Trb Konstruktsiia\"",
+    "supplierId": "45185820",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ТРБ КОНСТРУКЦІЯ\"",
+    "tenderId": "73337d6376da4f99bd8d06859cda5c4b",
+    "title": "Construction work for pipelines, communication and power lines, for highways, roads, airfields and railways; flatwork",
+    "titleOriginal": "Реконструкція Об’єкт №2 в частині влаштування інженерного захисту технологічного обладнання по об’єкт №2  у м. Дніпрі (проєктування та реконструкція)",
+    "url": "https://prozorro.gov.ua/en/tender/73337d6376da4f99bd8d06859cda5c4b"
+  },
+  {
     "amount": 66902520,
     "buyer": "PrJSC \"Lvivoblenerho\"",
     "buyerId": "00131587",
@@ -167345,6 +168505,35 @@
     "title": "Electricity",
     "titleOriginal": "Електрична енергія",
     "url": "https://prozorro.gov.ua/en/tender/63c695256f9f407dab72e8a8a9e84983"
+  },
+  {
+    "amount": 598017147,
+    "buyer": "Sluzhba Vidnovlennia Ta Rozvytku Infrastruktury U Mykolaivskii Oblasti",
+    "buyerId": "25878206",
+    "buyerOriginal": "СЛУЖБА ВІДНОВЛЕННЯ ТА РОЗВИТКУ ІНФРАСТРУКТУРИ У МИКОЛАЇВСЬКІЙ ОБЛАСТІ",
+    "cpv": "45454000-4",
+    "currency": "UAH",
+    "id": "857a1d2eee5c4890aa3888f85bd81258",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45454000-4",
+        "d": "Реконструкція Об’єкта №4.2",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "mykolaiv",
+    "sector": "housing-construction",
+    "signed": "2026-05-27",
+    "supplier": "LLC «Ukrtransmist»",
+    "supplierId": "33778270",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю «УКРТРАНСМІСТ»",
+    "tenderId": "5db2b2034cfb439da7222ac46a4386de",
+    "title": "Restructuring work",
+    "titleOriginal": "Реконструкція Об’єкта №4.2",
+    "url": "https://prozorro.gov.ua/en/tender/5db2b2034cfb439da7222ac46a4386de"
   },
   {
     "amount": 350434255,
@@ -192387,6 +193576,35 @@
     "url": "https://prozorro.gov.ua/en/tender/40d9ac96a12f413f8a0740da73720627"
   },
   {
+    "amount": 5763523,
+    "buyer": "Departament Rehionalnoho Rozvytku Kyivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "21467647",
+    "buyerOriginal": "Департамент регіонального розвитку Київської обласної державної адміністрації",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "d61c52b280c74329a8def0f6964f7ef3",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "Капітальний ремонт багатоквартирного житлового будинку за адресою: Київська обл…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-03-25",
+    "supplier": "Pp \"Ukrbud - Invest\"",
+    "supplierId": "31182860",
+    "supplierOriginal": "ПП \"УкрБуд - Інвест\"",
+    "tenderId": "8abcb1f037cc40808391b54ecb1c3416",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "Капітальний ремонт багатоквартирного житлового будинку за адресою: Київська обл., Фастівський р-н, смт. Глеваха, вул. Вокзальна, 53, пошкодженого внаслідок над…",
+    "url": "https://prozorro.gov.ua/en/tender/8abcb1f037cc40808391b54ecb1c3416"
+  },
+  {
     "amount": 5200889,
     "buyer": "Avariino-Riatuvalnyi Zahin Spetsialnoho Pryznachennia Holovnoho Upravlinnia Derzhavnoi Sluzhby Ukrainy Z Nadzvychainykh Sytuatsii U Cherkaskii Oblasti",
     "buyerId": "25576385",
@@ -200607,6 +201825,35 @@
     "title": "Steam, hot water and associated products",
     "titleOriginal": "ДК 021-2015 (CPV) 09320000-8 - Пара, гаряча вода та пов’язана продукція (теплова енергія (навчальні корпуси))",
     "url": "https://prozorro.gov.ua/en/tender/2e06d5f917aa483bb04d34e34e9e5e38"
+  },
+  {
+    "amount": 6864688,
+    "buyer": "Municipal Enterprise \"Spetsializovane Pidpryiemstvo Komunalno-Pobutovoho Obsluhovuvannia\"",
+    "buyerId": "03350083",
+    "buyerOriginal": "Комунальне підприємство \"Спеціалізоване підприємство комунально-побутового обслуговування\"",
+    "cpv": "90513100-7",
+    "currency": "UAH",
+    "id": "9cc18906f9c24655abc78b84c4def61c",
+    "items": [
+      {
+        "c": "",
+        "cpv": "90513100-7",
+        "d": "Послуги з поводження з твердими побутовими відходами",
+        "p": null,
+        "q": 14374,
+        "u": "MTQ"
+      }
+    ],
+    "region": "odesa",
+    "sector": "water-municipal",
+    "signed": "2026-03-03",
+    "supplier": "LLC \"Kliar-Siti\"",
+    "supplierId": "30586931",
+    "supplierOriginal": "ТОВ \"КЛІАР-СІТІ\"",
+    "tenderId": "bda81de925964465a1692564122acbc5",
+    "title": "Household-refuse disposal services",
+    "titleOriginal": "Послуги з поводження з твердими побутовими відходами",
+    "url": "https://prozorro.gov.ua/en/tender/bda81de925964465a1692564122acbc5"
   },
   {
     "amount": 6766291,
@@ -235844,6 +237091,35 @@
     "url": "https://prozorro.gov.ua/en/tender/5368d06c0e764cdba6ed5d427fa22004"
   },
   {
+    "amount": 76507015,
+    "buyer": "Sluzhba Bezpeky Ukrainy",
+    "buyerId": "00034074",
+    "buyerOriginal": "Служба безпеки України",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "3557bbd29e5649419e719f7f43930a87",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія та супутні послуги для потреб ЦУ СБУ",
+        "p": null,
+        "q": 8389035,
+        "u": "KWH"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "energy",
+    "signed": "2026-01-06",
+    "supplier": "LLC \"Sk Enerdzhi Hrup\"",
+    "supplierId": "43801489",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"СК ЕНЕРДЖІ ГРУП\"",
+    "tenderId": "bb92b7ff1ca240cb8287d2615a2ec96f",
+    "title": "Electricity",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/bb92b7ff1ca240cb8287d2615a2ec96f"
+  },
+  {
     "amount": 59309478,
     "buyer": "PrJSC \"Kirovohradoblenerho\"",
     "buyerId": "23226362",
@@ -248711,6 +249987,35 @@
     "title": "Electricity",
     "titleOriginal": "Електрична енергія, код 09310000-5 – Електрична енергія  за ДК 021:2015 Єдиного закупівельного словника",
     "url": "https://prozorro.gov.ua/en/tender/6ca1ebeaea994653a0ec7ca04d0e064a"
+  },
+  {
+    "amount": 17542387,
+    "buyer": "Departament Rehionalnoho Rozvytku Kyivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "21467647",
+    "buyerOriginal": "Департамент регіонального розвитку Київської обласної державної адміністрації",
+    "cpv": "45000000-7",
+    "currency": "UAH",
+    "id": "74b0f94c59184667ad931b7c517b7f98",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45000000-7",
+        "d": "Реконструкція Ржищівського Геріатричного Пансіонату за адресою: Київська облас…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2025-12-25",
+    "supplier": "LLC \"Budivelna Kompaniia \"Buddevelopment\"",
+    "supplierId": "40836676",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БУДІВЕЛЬНА КОМПАНІЯ \"БУДДЕВЕЛОПМЕНТ\"",
+    "tenderId": "f868fda0aaeb4a6c8ee0b51766e8f398",
+    "title": "Construction work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/f868fda0aaeb4a6c8ee0b51766e8f398"
   },
   {
     "amount": 16166469,
@@ -265844,6 +267149,35 @@
     "url": "https://prozorro.gov.ua/en/tender/f0a3172de34340f79db4e34d9ce4e401"
   },
   {
+    "amount": 22858062,
+    "buyer": "Departament Rehionalnoho Rozvytku Kyivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "21467647",
+    "buyerOriginal": "Департамент регіонального розвитку Київської обласної державної адміністрації",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "86e4afb21c164217b9de6c005fb80a5f",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "Капітальний ремонт будівлі загальноосвітньої школи І-ІІІ ступенів по вул. Богда…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "housing-construction",
+    "signed": "2025-10-08",
+    "supplier": "LLC \"Budivelna Kompaniia \"Meha Stail\"",
+    "supplierId": "41235604",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БУДІВЕЛЬНА КОМПАНІЯ \"МЕГА СТАЙЛ\"",
+    "tenderId": "72c58ff416a84f72b8ef0ac01964fff7",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/72c58ff416a84f72b8ef0ac01964fff7"
+  },
+  {
     "amount": 15999278,
     "buyer": "Departament Rehionalnoho Rozvytku Kyivskoi Oblasnoi Derzhavnoi Administratsii",
     "buyerId": "21467647",
@@ -266088,6 +267422,35 @@
     "title": "Overhaul and refurbishment work",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/122d8aa79de94860bb7b01653ed1a348"
+  },
+  {
+    "amount": 23342618,
+    "buyer": "Departament Rehionalnoho Rozvytku Kyivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "21467647",
+    "buyerOriginal": "Департамент регіонального розвитку Київської обласної державної адміністрації",
+    "cpv": "45000000-7",
+    "currency": "UAH",
+    "id": "7b6e98b682aa4ddba76e713d59036ce1",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45000000-7",
+        "d": "Нове будівництво багатоквартирного житлового будинку по вул. Центральна, 326 в…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "housing-construction",
+    "signed": "2025-10-06",
+    "supplier": "LLC \"Intehral Bud-Standart\"",
+    "supplierId": "41242077",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ІНТЕГРАЛ БУД-СТАНДАРТ\"",
+    "tenderId": "1920e83a57c946c88a9ffccba99848ea",
+    "title": "Construction work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/1920e83a57c946c88a9ffccba99848ea"
   },
   {
     "amount": 18850341,
@@ -272786,6 +274149,35 @@
     "url": "https://prozorro.gov.ua/en/tender/cf52e30983c441938e14adcf6bc12b7f"
   },
   {
+    "amount": 16330000,
+    "buyer": "Upravlinnia Kapitalnoho Budivnytstva Mykolaivskoi Miskoi Rady",
+    "buyerId": "41271134",
+    "buyerOriginal": "УПРАВЛІННЯ КАПІТАЛЬНОГО БУДІВНИЦТВА МИКОЛАЇВСЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "7f8b40b904fe40e78be2c9493d253ed0",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "ДК 021:2015 – 45453000-7 Капітальний ремонт і реставрація.«Капітальний ремонт д…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "mykolaiv",
+    "sector": "housing-construction",
+    "signed": "2025-07-10",
+    "supplier": "LLC \"Itts \"Mykolaivbud\"",
+    "supplierId": "41703152",
+    "supplierOriginal": "ТОВ \"ІТЦ \"МИКОЛАЇВБУД\"",
+    "tenderId": "c19644bb4bc74631b22a5e349bf4b6c9",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/c19644bb4bc74631b22a5e349bf4b6c9"
+  },
+  {
     "amount": 6814429,
     "buyer": "Volochyska Miska Rada",
     "buyerId": "04060695",
@@ -272867,6 +274259,35 @@
     "title": "Overhaul and refurbishment work",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/36e3864f2fa0422990ea72973a8965d2"
+  },
+  {
+    "amount": 30403296,
+    "buyer": "Departament Rehionalnoho Rozvytku Kyivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "21467647",
+    "buyerOriginal": "Департамент регіонального розвитку Київської обласної державної адміністрації",
+    "cpv": "45000000-7",
+    "currency": "UAH",
+    "id": "6dc4f3d65d16454ea12f9cf71443299f",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45000000-7",
+        "d": "Реконструкція Ржищівського Геріатричного Пансіонату за адресою: Київська облас…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "housing-construction",
+    "signed": "2025-07-08",
+    "supplier": "LLC \"Budivelna Kompaniia \"Buddevelopment\"",
+    "supplierId": "40836676",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БУДІВЕЛЬНА КОМПАНІЯ \"БУДДЕВЕЛОПМЕНТ\"",
+    "tenderId": "3721f056a2844423bc1f3be29d714127",
+    "title": "Construction work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/3721f056a2844423bc1f3be29d714127"
   },
   {
     "amount": 20585223,
@@ -276852,6 +278273,35 @@
     "url": "https://prozorro.gov.ua/en/tender/17af7db3868842ef9cc744c62f399361"
   },
   {
+    "amount": 315549963,
+    "buyer": "Departament Rehionalnoho Rozvytku Kyivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "21467647",
+    "buyerOriginal": "Департамент регіонального розвитку Київської обласної державної адміністрації",
+    "cpv": "45210000-2",
+    "currency": "UAH",
+    "id": "c96c3067ef714c4cbab7363d2561ead2",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45210000-2",
+        "d": "Нове будівництво багатоквартирного житлового будинку по вул. Центральна, 427-А…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "housing-construction",
+    "signed": "2025-03-21",
+    "supplier": "LLC Ukrbudinzhynirinh",
+    "supplierId": "38800331",
+    "supplierOriginal": "ТОВ УКРБУДІНЖИНІРІНГ",
+    "tenderId": "ff7d17cad86d429f981e16c31c0f4c92",
+    "title": "Building construction work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/ff7d17cad86d429f981e16c31c0f4c92"
+  },
+  {
     "amount": 13312029,
     "buyer": "Upravlinnia Budivnytstva Ta Infrastruktury Mukachivskoi Miskoi Rady",
     "buyerId": "05517771",
@@ -278445,6 +279895,35 @@
     "url": "https://prozorro.gov.ua/en/tender/a86d65f4958f43fb9ac4135df1c06828"
   },
   {
+    "amount": 152476630,
+    "buyer": "Departament Rehionalnoho Rozvytku Kyivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "21467647",
+    "buyerOriginal": "Департамент регіонального розвитку Київської обласної державної адміністрації",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "efd633dbbeeb405288a3ba3c7ad93f46",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "Капітальний ремонт будівлі загальноосвітньої школи І-ІІІ ступенів по вул. Богда…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "housing-construction",
+    "signed": "2025-01-21",
+    "supplier": "LLC \"Budivelna Kompaniia \"Meha Stail\"",
+    "supplierId": "41235604",
+    "supplierOriginal": "ТОВ \"БУДІВЕЛЬНА КОМПАНІЯ \"МЕГА СТАЙЛ\"",
+    "tenderId": "181bdbed95e8485887999dea6462b26f",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/181bdbed95e8485887999dea6462b26f"
+  },
+  {
     "amount": 54155632,
     "buyer": "Upravlinnia Budivnytstva, Zhytlovo - Komunalnoho Hospodarstva, Infrastruktury Ta Transportu Brovarskoi Miskoi Rady Brovarskoho Raionu Kyivskoi Oblasti",
     "buyerId": "26146617",
@@ -278945,6 +280424,35 @@
     "title": "Engineering works and construction works",
     "titleOriginal": "Виконання будівельних робіт за об'єктом: «Реконструкція *** КП «КИЇВТЕПЛОЕНЕРГО» із спорудженням *** за схемою *** «Полуторна» та встановлення *** потужністю 2…",
     "url": "https://prozorro.gov.ua/en/tender/d2f9f741f0e64da282a12d20f43d1a1a"
+  },
+  {
+    "amount": 130552739,
+    "buyer": "Departament Rehionalnoho Rozvytku Kyivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "21467647",
+    "buyerOriginal": "Департамент регіонального розвитку Київської обласної державної адміністрації",
+    "cpv": "45000000-7",
+    "currency": "UAH",
+    "id": "df5ebf9e438e48018d6fdba04e6aa7d2",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45000000-7",
+        "d": "Реконструкція Ржищівського Геріатричного Пансіонату за адресою: Київська облас…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "housing-construction",
+    "signed": "2024-12-24",
+    "supplier": "LLC \"Budivelna Kompaniia „buddevelo­pment“\"",
+    "supplierId": "40836676",
+    "supplierOriginal": "ТОВ \"БУДІВЕЛЬНА КОМПАНІЯ „БУДДЕВЕЛО­ПМЕНТ“\"",
+    "tenderId": "027518270c4c4f4194b34500e2c8ca65",
+    "title": "Construction work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/027518270c4c4f4194b34500e2c8ca65"
   },
   {
     "amount": 22369360,
@@ -279553,6 +281061,35 @@
     "title": "Construction work",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/cdade6b994034eb999f7492df7489e49"
+  },
+  {
+    "amount": 12906671,
+    "buyer": "Departament Rehionalnoho Rozvytku Kyivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "21467647",
+    "buyerOriginal": "Департамент регіонального розвитку Київської обласної державної адміністрації",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "108b485c1cf14bd0aae67139904559f4",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "Капітальний ремонт багатоквартирного житлового будинку по вул. Бориса Гмирі, 2…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2024-12-11",
+    "supplier": "LLC Ukrainska Budivnycha Kompaniia",
+    "supplierId": "32764157",
+    "supplierOriginal": "ТОВ Українська будівнича компанія",
+    "tenderId": "b25d33ec50ba4c0f8b0380933437e48d",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/b25d33ec50ba4c0f8b0380933437e48d"
   },
   {
     "amount": 10160054,
@@ -285165,7 +286702,7 @@
   },
   {
     "amount": 8550000,
-    "buyer": "Municipal Non-Profit Enterprise \"Kyivska Miska Klinichna Likarnia №4\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii)\n",
+    "buyer": "Municipal Non-Profit Enterprise \"Kyivska Miska Klinichna Likarnia №4\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii…",
     "buyerId": "30212155",
     "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"КИЇВСЬКА МІСЬКА КЛІНІЧНА ЛІКАРНЯ №4\" ВИКОНАВЧОГО ОРГАНУ КИЇВСЬКОЇ МІСЬКОЇ РАДИ (КИЇВСЬКОЇ МІСЬКОЇ ДЕРЖАВНОЇ АДМІНІСТРАЦІЇ…",
     "cpv": "45450000-6",
@@ -288321,6 +289858,35 @@
     "url": "https://prozorro.gov.ua/en/tender/42a934581b964da9b551862fd9211ed1"
   },
   {
+    "amount": 209861534,
+    "buyer": "Sluzhba Avtomobilnykh Dorih U Dnipropetrovskii Oblasti",
+    "buyerId": "25843931",
+    "buyerOriginal": "Служба автомобільних доріг у Дніпропетровській області",
+    "cpv": "45230000-8",
+    "currency": "UAH",
+    "id": "09f6db63abd24f3caee61e6427e24770",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45230000-8",
+        "d": "Залишки робіт по об’єкту: «Реконструкція мосту з підходами через річку Чортомли…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "dnipropetrovsk",
+    "sector": "housing-construction",
+    "signed": "2022-01-14",
+    "supplier": "LLC \"Onur Konstruktsion Interneshnl\"",
+    "supplierId": "32851616",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю \"ОНУР КОНСТРУКЦІОН ІНТЕРНЕШНЛ\"",
+    "tenderId": "ec694680e9ed47b684e3bbd6d9053fdf",
+    "title": "Construction work for pipelines, communication and power lines, for highways, roads, airfields and railways; flatwork",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/ec694680e9ed47b684e3bbd6d9053fdf"
+  },
+  {
     "amount": 173781911,
     "buyer": "Viddil Zhytlovo-Komunalnoho Hospodarstva Umanskoi Miskoi Rady",
     "buyerId": "39358320",
@@ -290915,6 +292481,93 @@
     "url": "https://prozorro.gov.ua/en/tender/4908f93988b14dbca06f81aa19d2de5f"
   },
   {
+    "amount": 25074900,
+    "buyer": "At \"Oshchadbank\"",
+    "buyerId": "00032129",
+    "buyerOriginal": "АТ \"Ощадбанк\"",
+    "cpv": "72253000-3",
+    "currency": "UAH",
+    "id": "3c3aec1f78aa4b518898d6dc5e0ac6e1",
+    "items": [
+      {
+        "c": "",
+        "cpv": "72253000-3",
+        "d": "технічна підтримка обладнання HPE",
+        "p": null,
+        "q": 1,
+        "u": "LO"
+      }
+    ],
+    "region": "kyiv-city",
+    "sector": "digital-it",
+    "signed": "2020-08-17",
+    "supplier": "LLC \"Bt Soft\"",
+    "supplierId": "40731278",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БТ СОФТ\"",
+    "tenderId": "175ad0aa4e264ca981192ca86fe03662",
+    "title": "Helpdesk and support services",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/175ad0aa4e264ca981192ca86fe03662"
+  },
+  {
+    "amount": 21060624,
+    "buyer": "At \"Oshchadbank\"",
+    "buyerId": "00032129",
+    "buyerOriginal": "АТ \"Ощадбанк\"",
+    "cpv": "72253000-3",
+    "currency": "UAH",
+    "id": "536ba08a3e494b7fb1c17409b5751de6",
+    "items": [
+      {
+        "c": "",
+        "cpv": "72253000-3",
+        "d": "технічна підтримка обладнання NetApp",
+        "p": null,
+        "q": 2,
+        "u": "LO"
+      }
+    ],
+    "region": "kyiv-city",
+    "sector": "digital-it",
+    "signed": "2020-08-17",
+    "supplier": "LLC \"Navihator System\"",
+    "supplierId": "42893689",
+    "supplierOriginal": "ТОВ \"НАВІГАТОР СИСТЕМ\"",
+    "tenderId": "175ad0aa4e264ca981192ca86fe03662",
+    "title": "Helpdesk and support services",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/175ad0aa4e264ca981192ca86fe03662"
+  },
+  {
+    "amount": 61842000,
+    "buyer": "At \"Oshchadbank\"",
+    "buyerId": "00032129",
+    "buyerOriginal": "АТ \"Ощадбанк\"",
+    "cpv": "30210000-4",
+    "currency": "UAH",
+    "id": "fd981c46313c4150a78ff2ae2959e0a0",
+    "items": [
+      {
+        "c": "",
+        "cpv": "30210000-4",
+        "d": " (обладнання для процесингової системи)",
+        "p": null,
+        "q": 3,
+        "u": "KT"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "digital-it",
+    "signed": "2020-08-12",
+    "supplier": "Dochirnie Pidpryiemstvo \"Es End Ti Ukraina\"",
+    "supplierId": "20032321",
+    "supplierOriginal": "Дочірнє підприємство \"ЕС ЕНД ТІ УКРАЇНА\"",
+    "tenderId": "ffaf57835c324591a5038231a78f8a8c",
+    "title": "Data-processing machines (hardware)",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/ffaf57835c324591a5038231a78f8a8c"
+  },
+  {
     "amount": 61244692,
     "buyer": "Departament Osvity I Nauky Zaporizkoi Miskoi Rady",
     "buyerId": "37573094",
@@ -291001,6 +292654,35 @@
     "url": "https://prozorro.gov.ua/en/tender/4f29112c7264459cb883bc5de14ecc92"
   },
   {
+    "amount": 12336660,
+    "buyer": "PJSC \"Ab \"Ukrhazbank\"\"",
+    "buyerId": "23697280",
+    "buyerOriginal": "ПАТ \"АБ \"УКРГАЗБАНК\"\"",
+    "cpv": "32420000-3",
+    "currency": "UAH",
+    "id": "31ad8846d46b47fa983c40438d97e044",
+    "items": [
+      {
+        "c": "",
+        "cpv": "32420000-3",
+        "d": "Активне мережеве обладнання та телефонні апарати",
+        "p": null,
+        "q": 5,
+        "u": "name"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "digital-it",
+    "signed": "2020-08-03",
+    "supplier": "Dochirnie Pidpryiemstvo \"Es End Ti Ukraina\"",
+    "supplierId": "20032321",
+    "supplierOriginal": "Дочірнє підприємство \"ЕС ЕНД ТІ УКРАЇНА\"",
+    "tenderId": "34a682c5c1b843faa3ac6dff5a2f3a2d",
+    "title": "Network equipment",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/34a682c5c1b843faa3ac6dff5a2f3a2d"
+  },
+  {
     "amount": 6636291,
     "buyer": "Hnivanska Miska Rada",
     "buyerId": "04326075",
@@ -291028,6 +292710,64 @@
     "title": "Overhaul and refurbishment work",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/07f97d3ca7be4728b1a87503ed597954"
+  },
+  {
+    "amount": 16575000,
+    "buyer": "PJSC \"Ab \"Ukrhazbank\"\"",
+    "buyerId": "23697280",
+    "buyerOriginal": "ПАТ \"АБ \"УКРГАЗБАНК\"\"",
+    "cpv": "09130000-9",
+    "currency": "UAH",
+    "id": "2d4d62c2d6a64c62b28f7f8984dcf933",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09130000-9",
+        "d": "Дизельне паливо",
+        "p": null,
+        "q": 850000,
+        "u": "LTR"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "energy",
+    "signed": "2020-07-29",
+    "supplier": "Pp \"Okko Kontrakt\"",
+    "supplierId": "36248687",
+    "supplierOriginal": "ПП \"ОККО КОНТРАКТ\"",
+    "tenderId": "8522770e57c641988690861886be3ff1",
+    "title": "Petroleum and distillates",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/8522770e57c641988690861886be3ff1"
+  },
+  {
+    "amount": 28748000,
+    "buyer": "At \"Oshchadbank\"",
+    "buyerId": "00032129",
+    "buyerOriginal": "АТ \"Ощадбанк\"",
+    "cpv": "48781000-6",
+    "currency": "UAH",
+    "id": "f37def7e4c7f4acc81d3561cc6fbde0f",
+    "items": [
+      {
+        "c": "",
+        "cpv": "48781000-6",
+        "d": "програмне забезпечення Cisco AppDynamics, включаючи його налаштування",
+        "p": null,
+        "q": 158,
+        "u": "E50"
+      }
+    ],
+    "region": "kyiv-city",
+    "sector": "digital-it",
+    "signed": "2020-07-20",
+    "supplier": "LLC \"Avalis\"",
+    "supplierId": "38970107",
+    "supplierOriginal": "ТОВ \"АВАЛІС\"",
+    "tenderId": "7e314fc4154449959fdb54ca54496c24",
+    "title": "System management software package",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/7e314fc4154449959fdb54ca54496c24"
   },
   {
     "amount": 7107630,
