@@ -1,13 +1,13 @@
-# Ukraine Builders — Ukraine Reconstruction: Open Tenders and Signed Contracts — Snapshot of 27 December 2026
+# Ukraine Builders — Ukraine Reconstruction: Open Tenders and Signed Contracts — Snapshot of 28 December 2026
 
-A dated snapshot of public procurement data for Ukraine's reconstruction, collected and structured by [Ukraine Builders](https://ukrainebuilders.com), an independent information service. The live dataset is updated daily on the source site; this deposit is the citable snapshot of **27 December 2026**.
+A dated snapshot of public procurement data for Ukraine's reconstruction, collected and structured by [Ukraine Builders](https://ukrainebuilders.com), an independent information service. The live dataset is updated daily on the source site; this deposit is the citable snapshot of **28 December 2026**.
 
 ## Contents
 
 | File | Records | Description |
 |---|---|---|
-| `open-tenders.json` / `open-tenders.csv` | 1,107 | Tenders open on 27 December 2026 (Prozorro 1,089 · EU TED 16 · World Bank 2) |
-| `contracts.json` / `contracts.csv` | 11,226 | Contracts signed via Prozorro, UAH-denominated total about UAH 756.3 billion |
+| `open-tenders.json` / `open-tenders.csv` | 1,048 | Tenders open on 28 December 2026 (Prozorro 1,032 · EU TED 15 · World Bank 1) |
+| `contracts.json` / `contracts.csv` | 11,572 | Contracts signed via Prozorro, UAH-denominated total about UAH 770.5 billion |
 
 **Inclusion thresholds:** competitive tenders with an estimated value of at least UAH 500,000; signed contracts of at least UAH 5,000,000, in reconstruction-relevant CPV categories. This is a curated selection, not a mirror of all Ukrainian procurement.
 
