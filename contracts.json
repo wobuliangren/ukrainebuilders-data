@@ -1,5 +1,888 @@
 [
   {
+    "amount": 57197493,
+    "buyer": "Municipal Enterprise \"Zhylservis-5\" Dniprovskoi Miskoi Rady",
+    "buyerId": "38199687",
+    "buyerOriginal": "Комунальне підприємство \"Жилсервіс-5\" Дніпровської міської ради",
+    "cpv": "90610000-6",
+    "currency": "UAH",
+    "id": "cc296df6c34c407187b30ccc52086094",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "90610000-6",
+        "d": "«Послуги з прибирання територій біля житлових будинків  (ДК 021:2015: 90610000-…",
+        "p": 47664577.64,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "dnipropetrovsk",
+    "sector": "water-municipal",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Ievrokomunservis\"",
+    "supplierId": "39641202",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ЄВРОКОМУНСЕРВІС\"",
+    "tenderId": "fab6868d24a64afdb3f8d825471acdf4",
+    "title": "Street-cleaning and sweeping services",
+    "titleOriginal": "«Послуги з прибирання територій біля житлових будинків \n(ДК 021:2015: 90610000-6 Послуги з прибирання та підмітання вулиць)»",
+    "url": "https://prozorro.gov.ua/en/tender/fab6868d24a64afdb3f8d825471acdf4"
+  },
+  {
+    "amount": 35575837,
+    "buyer": "Lvivskyi Natsionalnyi Universytet Imeni Ivana Franka",
+    "buyerId": "02070987",
+    "buyerOriginal": "Львівський національний університет імені Івана Франка",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "a873f3c2d3984718b56a41b497fab0bd",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09310000-5",
+        "d": "«Постачання  електричної енергії за кодом ДК 021:2015 - 09310000-5 – Електрична…",
+        "p": null,
+        "q": 2747000,
+        "u": "KWH"
+      }
+    ],
+    "region": "lviv",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Lvivenerhozbut\"",
+    "supplierId": "42092130",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю \"Львівенергозбут\"",
+    "tenderId": "e3222383db704506b12ca049be38c687",
+    "title": "Electricity",
+    "titleOriginal": "«Постачання  електричної енергії за кодом ДК 021:2015 - 09310000-5 – Електрична енергія»",
+    "url": "https://prozorro.gov.ua/en/tender/e3222383db704506b12ca049be38c687"
+  },
+  {
+    "amount": 31152000,
+    "buyer": "Zhytomyrskyi Viiskovyi Instytut S. P. Korolova ",
+    "buyerId": "08183359",
+    "buyerOriginal": "Житомирський військовий інститут С. П. Корольова ",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "a5fb01ff81d74de2a8b1a7d3637193ea",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія",
+        "p": null,
+        "q": 2360000,
+        "u": "K3"
+      }
+    ],
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Promhaz Siti\"",
+    "supplierId": "41559270",
+    "supplierOriginal": "ТОВ \"ПРОМГАЗ СІТІ\"",
+    "tenderId": "3a70e2bee7a845c7907a9afdbdfe07ae",
+    "title": "Electricity",
+    "titleOriginal": "Електрична енергія",
+    "url": "https://prozorro.gov.ua/en/tender/3a70e2bee7a845c7907a9afdbdfe07ae"
+  },
+  {
+    "amount": 25074474,
+    "buyer": "Holovne Upravlinnia Natsionalnoi Politsii V Zhytomyrskii Oblasti",
+    "buyerId": "40108625",
+    "buyerOriginal": "Головне управління Національної поліції в Житомирській області",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "00f6a65161864c3f822a9e5a05956a29",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія, без розподілу",
+        "p": 10.55323,
+        "q": 1980000,
+        "u": "KWH"
+      }
+    ],
+    "region": "zhytomyr",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Mahistral Enerho\"",
+    "supplierId": "44117392",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"МАГІСТРАЛЬ ЕНЕРГО\"",
+    "tenderId": "e47f4896d4d946a4beab0539ae243506",
+    "title": "Electricity",
+    "titleOriginal": "ДК 021:2015 – 09310000-5 – «Електрична енергія» (Електрична енергія)",
+    "url": "https://prozorro.gov.ua/en/tender/e47f4896d4d946a4beab0539ae243506"
+  },
+  {
+    "amount": 15659036,
+    "buyer": "Municipal Non-Profit Enterprise \"Likarnia Intensyvnoho Likuvannia Boiarskoi Miskoi Rady\"",
+    "buyerId": "01994669",
+    "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ЛІКАРНЯ ІНТЕНСИВНОГО ЛІКУВАННЯ БОЯРСЬКОЇ МІСЬКОЇ РАДИ\"",
+    "cpv": "09320000-8",
+    "currency": "UAH",
+    "id": "c298721715ad44efb44abb5e241df67e",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09320000-8",
+        "d": "Теплова енергія в гарячій воді",
+        "p": null,
+        "q": 1870.8727,
+        "u": "E11"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "Male Private Enterprise \"V P K\"",
+    "supplierId": "30576937",
+    "supplierOriginal": "МАЛЕ ПРИВАТНЕ ПІДПРИЄМСТВО \"В П К\"",
+    "tenderId": "2d568c7ce7f54947a14edbea323de25a",
+    "title": "Steam, hot water and associated products",
+    "titleOriginal": "Теплова енергія у гарячій воді",
+    "url": "https://prozorro.gov.ua/en/tender/2d568c7ce7f54947a14edbea323de25a"
+  },
+  {
+    "amount": 15051576,
+    "buyer": "Vyrobnyche Upravlinnia Komunalnoho Hospodarstva Novovolynskoi Miskoi Rady",
+    "buyerId": "03339331",
+    "buyerOriginal": "ВИРОБНИЧЕ УПРАВЛІННЯ КОМУНАЛЬНОГО ГОСПОДАРСТВА НОВОВОЛИНСКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "535d69b7848d4914a46c24a13a01b54c",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія, без розподілу",
+        "p": 12.54298,
+        "q": 1000000,
+        "u": "KWH"
+      }
+    ],
+    "region": "volyn",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Iasno+\"",
+    "supplierId": "45179093",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ЯСНО+\"",
+    "tenderId": "0be6fbe4030545e9b317735679176823",
+    "title": "Electricity",
+    "titleOriginal": "Електрична енергія, без розподілу.  Код ДК 021:2015:09310000-5 – Електрична енергія",
+    "url": "https://prozorro.gov.ua/en/tender/0be6fbe4030545e9b317735679176823"
+  },
+  {
+    "amount": 14473751,
+    "buyer": "Vykonavchyi Komitet Vinnytskoi Miskoi Rady",
+    "buyerId": "03084813",
+    "buyerOriginal": "виконавчий комітет Вінницької міської ради",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "8cc48d6bb013454cbf9e19f6c6cc84ba",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія, без розподілу",
+        "p": 7.17944,
+        "q": 1680000,
+        "u": "KWH"
+      }
+    ],
+    "region": "vinnytsia",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Enerhetychna Merezha Ukrainy\"",
+    "supplierId": "45809631",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ЕНЕРГЕТИЧНА МЕРЕЖА УКРАЇНИ\"",
+    "tenderId": "9f5e56fda3d74236bdef752a8bdaf428",
+    "title": "Electricity",
+    "titleOriginal": "Електрична енергія  (без розподілу)",
+    "url": "https://prozorro.gov.ua/en/tender/9f5e56fda3d74236bdef752a8bdaf428"
+  },
+  {
+    "amount": 13297824,
+    "buyer": "Municipal Enterprise \"Lutske Elektrotekhnichne Pidpryiemstvo-Lutsksvitlo\"",
+    "buyerId": "30555550",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ЛУЦЬКЕ ЕЛЕКТРОТЕХНІЧНЕ ПІДПРИЄМСТВО-ЛУЦЬКСВІТЛО\"",
+    "cpv": "65310000-9",
+    "currency": "UAH",
+    "id": "ceaf29ff543a4436b455191800c8b0d8",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "65310000-9",
+        "d": "Розподіл електричної енергії (Джерело фінансування закупівлі - власні кошти під…",
+        "p": 2.77038,
+        "q": 240000,
+        "u": "KWH"
+      },
+      {
+        "c": "UAH",
+        "cpv": "65310000-9",
+        "d": "Розподіл електричної енергії (Джерело фінансування закупівлі - кошти місцевого…",
+        "p": 2.77038,
+        "q": 3760000,
+        "u": "KWH"
+      }
+    ],
+    "region": "volyn",
+    "sector": "water-municipal",
+    "signed": "2027-01-01",
+    "supplier": "PrJSC \"Volynoblenerho\"",
+    "supplierId": "00131512",
+    "supplierOriginal": "ПРИВАТНЕ АКЦІОНЕРНЕ ТОВАРИСТВО \"ВОЛИНЬОБЛЕНЕРГО\"",
+    "tenderId": "eb571f7d8de145ecbcaaf79db957babc",
+    "title": "Electricity distribution",
+    "titleOriginal": "Розподіл електричної енергії, код ДК 021:2015:65310000-9",
+    "url": "https://prozorro.gov.ua/en/tender/eb571f7d8de145ecbcaaf79db957babc"
+  },
+  {
+    "amount": 12365260,
+    "buyer": "Kp Fmr \"Fastivvodokanal\"",
+    "buyerId": "03346383",
+    "buyerOriginal": "КП ФМР \"Фастівводоканал\"",
+    "cpv": "65310000-9",
+    "currency": "UAH",
+    "id": "14f5b7532b844c21b4ba026df436b440",
+    "items": [
+      {
+        "c": "",
+        "cpv": "65310000-9",
+        "d": "Розподіл електричної енергії",
+        "p": null,
+        "q": 3810000,
+        "u": "KWH"
+      },
+      {
+        "c": "",
+        "cpv": "65310000-9",
+        "d": "Перетікання реактивної електроенергії",
+        "p": null,
+        "q": 960840,
+        "u": "K3"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "water-municipal",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Dtek Kyivski Rehionalni Elektromerezhi\"",
+    "supplierId": "23243188",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ДТЕК КИЇВСЬКІ РЕГІОНАЛЬНІ ЕЛЕКТРОМЕРЕЖІ\"",
+    "tenderId": "7d9523b303414989a46acbd068eb5fc5",
+    "title": "Electricity distribution",
+    "titleOriginal": "Послуги із розподілу електричної енергії та послуги із забезпечення перетікань реактивної електричної енергії",
+    "url": "https://prozorro.gov.ua/en/tender/7d9523b303414989a46acbd068eb5fc5"
+  },
+  {
+    "amount": 11998990,
+    "buyer": "Municipal Enterprise Vykonavchoho Orhanu Kyivrady (Kyivskoi Miskoi Derzhavnoi Administratsii) \"Kyivteploenerho\"",
+    "buyerId": "40538421",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО ВИКОНАВЧОГО ОРГАНУ КИЇВРАДИ (КИЇВСЬКОЇ МІСЬКОЇ ДЕРЖАВНОЇ АДМІНІСТРАЦІЇ) \"КИЇВТЕПЛОЕНЕРГО\"",
+    "cpv": "85111000-0",
+    "currency": "UAH",
+    "id": "c891057078ba4801b1a7d331895cf383",
+    "items": [
+      {
+        "c": "",
+        "cpv": "85111000-0",
+        "d": "Медичне обслуговування працівників певних категорій структурних підрозділів КП…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "healthcare",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Laian Vinner\"",
+    "supplierId": "35007886",
+    "supplierOriginal": "ТОВ \"Лаян Віннер\"",
+    "tenderId": "c92fdaf0035f4d87ab73f7615047f14b",
+    "title": "Hospital services",
+    "titleOriginal": "Медичне обслуговування працівників певних категорій структурних підрозділів КП «КИЇВТЕПЛОЕНЕРГО»",
+    "url": "https://prozorro.gov.ua/en/tender/c92fdaf0035f4d87ab73f7615047f14b"
+  },
+  {
+    "amount": 11610720,
+    "buyer": "Inspektsiia Z Pytan Kontroliu Za Parkuvanniam Dniprovskoi Miskoi Rady",
+    "buyerId": "42403446",
+    "buyerOriginal": "ІНСПЕКЦІЯ З ПИТАНЬ КОНТРОЛЮ ЗА ПАРКУВАННЯМ ДНІПРОВСЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "72260000-5",
+    "currency": "UAH",
+    "id": "403b2c5a77594d0cbc3b7a9751d8d20f",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "72260000-5",
+        "d": "Модуль 1: Комп’ютерна програма для інспекторів (мобільний додаток для вуличних…",
+        "p": 14520,
+        "q": 360,
+        "u": "E48"
+      },
+      {
+        "c": "UAH",
+        "cpv": "72260000-5",
+        "d": "Модуль 2: Адміністративна панель для управління доказовою базою та платіжною ін…",
+        "p": 12980,
+        "q": 300,
+        "u": "E48"
+      },
+      {
+        "c": "UAH",
+        "cpv": "72260000-5",
+        "d": "Модуль 3: Адміністративна панель для роботи з реєстрами та постановами (веб-зас…",
+        "p": 4620,
+        "q": 120,
+        "u": "E48"
+      }
+    ],
+    "region": "dnipropetrovsk",
+    "sector": "digital-it",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Iedynyi Parkuvalnyi Prostir\"",
+    "supplierId": "44123427",
+    "supplierOriginal": "ТОВ \"ЄДИНИЙ ПАРКУВАЛЬНИЙ ПРОСТІР\"",
+    "tenderId": "60442eec2efb4ee189476e81db77ad23",
+    "title": "Software-related services",
+    "titleOriginal": "Послуги з надання  невиключної ліцензії на право користування програмно-апаратним комплексом для автоматизації контролю за дотриманням правил зупинки, стоянки,…",
+    "url": "https://prozorro.gov.ua/en/tender/60442eec2efb4ee189476e81db77ad23"
+  },
+  {
+    "amount": 9450000,
+    "buyer": "Upravlinnia Sluzhby Bezpeky Ukrainy V Rivnenskii Oblasti ",
+    "buyerId": "20001668",
+    "buyerOriginal": "УПРАВЛІННЯ СЛУЖБИ БЕЗПЕКИ УКРАЇНИ В РІВНЕНСЬКІЙ ОБЛАСТІ ",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "37b3fdb92f014648982577cd53e2335f",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія ",
+        "p": null,
+        "q": 500000,
+        "u": "KWH"
+      }
+    ],
+    "region": "rivne",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Rivnenska Oblasna Enerhopostachalna Kompaniia\"",
+    "supplierId": "42101003",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"РІВНЕНСЬКА ОБЛАСНА ЕНЕРГОПОСТАЧАЛЬНА КОМПАНІЯ\"",
+    "tenderId": "fc00c621be6d42b4b6aba390615c39a5",
+    "title": "Electricity",
+    "titleOriginal": "Електрична енергія ",
+    "url": "https://prozorro.gov.ua/en/tender/fc00c621be6d42b4b6aba390615c39a5"
+  },
+  {
+    "amount": 9359997,
+    "buyer": "Holovne Upravlinnia Pfu U Lvivskii Oblasti",
+    "buyerId": "13814885",
+    "buyerOriginal": "Головне управління ПФУ у Львівській області",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "74a3bc86e6554fd681ec5fc90acfc943",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія",
+        "p": null,
+        "q": 720000,
+        "u": "KWH"
+      }
+    ],
+    "region": "lviv",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Lvivenerhozbut\"",
+    "supplierId": "42092130",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю \"Львівенергозбут\"",
+    "tenderId": "792e05c1aa84477b9fe091a8b80cf3a5",
+    "title": "Electricity",
+    "titleOriginal": "Електрична енергія",
+    "url": "https://prozorro.gov.ua/en/tender/792e05c1aa84477b9fe091a8b80cf3a5"
+  },
+  {
+    "amount": 8679464,
+    "buyer": "Kp \"Ivano-Frankivskmisksvitlo\"",
+    "buyerId": "03346041",
+    "buyerOriginal": "КП \"Івано-Франківськміськсвітло\"",
+    "cpv": "65310000-9",
+    "currency": "UAH",
+    "id": "06dc7232dcb841f78565b630bd0835c1",
+    "items": [
+      {
+        "c": "",
+        "cpv": "65310000-9",
+        "d": "Надання послуг з розподілу електричної енергії для зовнішнього освітлення та св…",
+        "p": null,
+        "q": 2000000,
+        "u": "KWH"
+      },
+      {
+        "c": "",
+        "cpv": "65310000-9",
+        "d": "Надання послуг з розподілу електричної енергії для нежитлових приміщень за адре…",
+        "p": null,
+        "q": 25000,
+        "u": "KWH"
+      },
+      {
+        "c": "",
+        "cpv": "65310000-9",
+        "d": "Надання послуги із забезпечення перетікань реактивної електричної енергії для з…",
+        "p": null,
+        "q": 99000,
+        "u": "K3"
+      },
+      {
+        "c": "",
+        "cpv": "65310000-9",
+        "d": "Надання послуги із забезпечення перетікань реактивної електричної енергії для н…",
+        "p": null,
+        "q": 1000,
+        "u": "K3"
+      }
+    ],
+    "sector": "water-municipal",
+    "signed": "2027-01-01",
+    "supplier": "PrJSC \"Prykarpattiaoblenerho\"",
+    "supplierId": "00131564",
+    "supplierOriginal": "ПРИВАТНЕ АКЦІОНЕРНЕ ТОВАРИСТВО \"ПРИКАРПАТТЯОБЛЕНЕРГО\"",
+    "tenderId": "52eeb7aa60f64bb1b5769e4eb0d469c9",
+    "title": "Electricity distribution",
+    "titleOriginal": "План закупівель Переговорна процедура, скорочена Дані опубліковано на ЦБД  з КЕП \nНадання послуги з розподілу електричної енергії та послуги із забезпечення пе…",
+    "url": "https://prozorro.gov.ua/en/tender/52eeb7aa60f64bb1b5769e4eb0d469c9"
+  },
+  {
+    "amount": 8503120,
+    "buyer": "Municipal Enterprise \"Khmelnytska Miska Likarnia\" Khmelnytskoi Miskoi Rady",
+    "buyerId": "02774384",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ХМЕЛЬНИЦЬКА МІСЬКА ЛІКАРНЯ\" ХМЕЛЬНИЦЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "09320000-8",
+    "currency": "UAH",
+    "id": "758a41a68f7045fb96e3d9084c90e10a",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09320000-8",
+        "d": "ДК 021:2015: 09320000-8 — Пара, гаряча вода та пов’язана продукція(постачання т…",
+        "p": null,
+        "q": 2000,
+        "u": "E11"
+      }
+    ],
+    "region": "khmelnytskyi",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "Miske Municipal Enterprise \"Khmelnytskteplokomunenerho\"",
+    "supplierId": "03356571",
+    "supplierOriginal": "МІСЬКЕ КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ХМЕЛЬНИЦЬКТЕПЛОКОМУНЕНЕРГО\"",
+    "tenderId": "fb2ff82540434a0ea631c194126970ac",
+    "title": "Steam, hot water and associated products",
+    "titleOriginal": "ДК 021:2015: 09320000-8 — Пара, гаряча вода та пов’язана продукція(постачання теплової енергії)",
+    "url": "https://prozorro.gov.ua/en/tender/fb2ff82540434a0ea631c194126970ac"
+  },
+  {
+    "amount": 8357783,
+    "buyer": "Natsionalnyi Universytet Korablebuduvannia Imeni Admirala Makarova",
+    "buyerId": "02066753",
+    "buyerOriginal": "НАЦІОНАЛЬНИЙ УНІВЕРСИТЕТ КОРАБЛЕБУДУВАННЯ ІМЕНІ АДМІРАЛА МАКАРОВА",
+    "cpv": "65310000-9",
+    "currency": "UAH",
+    "id": "451293c972104907a093671ea35ec34a",
+    "items": [
+      {
+        "c": "",
+        "cpv": "65310000-9",
+        "d": "Розподіл електричної енергії",
+        "p": null,
+        "q": 1832500,
+        "u": "KWH"
+      }
+    ],
+    "region": "mykolaiv",
+    "sector": "water-municipal",
+    "signed": "2027-01-01",
+    "supplier": "JSC \"Mykolaivoblenerho\"",
+    "supplierId": "23399393",
+    "supplierOriginal": "АКЦІОНЕРНЕ ТОВАРИСТВО \"МИКОЛАЇВОБЛЕНЕРГО\"",
+    "tenderId": "a272095121d54137afb30d970ba01236",
+    "title": "Electricity distribution",
+    "titleOriginal": "Розподіл електричної енергії",
+    "url": "https://prozorro.gov.ua/en/tender/a272095121d54137afb30d970ba01236"
+  },
+  {
+    "amount": 7793292,
+    "buyer": "Municipal Non-Profit Enterprise \"Nizhynska Tsentralna Miska Likarnia Imeni Mykoly Halytskoho\" Nizhynskoi Miskoi Rady Chernihivskoi Oblasti",
+    "buyerId": "02774125",
+    "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"НІЖИНСЬКА ЦЕНТРАЛЬНА МІСЬКА ЛІКАРНЯ ІМЕНІ МИКОЛИ ГАЛИЦЬКОГО\" НІЖИНСЬКОЇ МІСЬКОЇ РАДИ ЧЕРНІГІВСЬКОЇ ОБЛАСТІ",
+    "cpv": "09320000-8",
+    "currency": "UAH",
+    "id": "b5b7e8ce78be4549b81175efc01ee1ad",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09320000-8",
+        "d": "Постачання теплової енергії",
+        "p": null,
+        "q": 1409,
+        "u": "E11"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Nizhynteplomerezhi\"",
+    "supplierId": "32750668",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НІЖИНТЕПЛОМЕРЕЖІ\"",
+    "tenderId": "80a04ee476b349889cdf4e8c86853ea5",
+    "title": "Steam, hot water and associated products",
+    "titleOriginal": "Постачання теплової енергії",
+    "url": "https://prozorro.gov.ua/en/tender/80a04ee476b349889cdf4e8c86853ea5"
+  },
+  {
+    "amount": 7046535,
+    "buyer": "Komunalna Ustanova Mykolaivskyi Zoopark",
+    "buyerId": "02219760",
+    "buyerOriginal": "Комунальна установа Миколаївський зоопарк",
+    "cpv": "65310000-9",
+    "currency": "UAH",
+    "id": "a94294f746874e778ca70effc5746778",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "65310000-9",
+        "d": "Розподіл електричної енергії",
+        "p": 3.80072,
+        "q": 1545000,
+        "u": "KWH"
+      }
+    ],
+    "region": "mykolaiv",
+    "sector": "water-municipal",
+    "signed": "2027-01-01",
+    "supplier": "Aktsyonerne Tovarystvo \"Mykolaivoblenerho\"",
+    "supplierId": "23399393",
+    "supplierOriginal": "Акционерне Товариство \"Миколаївобленерго\"",
+    "tenderId": "40d2d58a6e9048b5a69106b7653c83b7",
+    "title": "Electricity distribution",
+    "titleOriginal": "Розподіл електричної енергії",
+    "url": "https://prozorro.gov.ua/en/tender/40d2d58a6e9048b5a69106b7653c83b7"
+  },
+  {
+    "amount": 5679533,
+    "buyer": "Municipal Non-Profit Enterprise \"Ternopilska Oblasna Dytiacha Klinichna Likarnia\" Ternopilskoi Oblasnoi Rady",
+    "buyerId": "02001305",
+    "buyerOriginal": "Комунальне некомерційне підприємство \"Тернопільська обласна дитяча клінічна лікарня\" Тернопільської обласної ради",
+    "cpv": "45450000-6",
+    "currency": "UAH",
+    "id": "1c44251c36b347e99eca82f6100c68b4",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45450000-6",
+        "d": "Капітальний ремонт рентген-кабінету та прилеглого коридору комунального некомер…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "ternopil",
+    "sector": "housing-construction",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Mva-Bud\"",
+    "supplierId": "42826057",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"МВА-БУД\"",
+    "tenderId": "2d203bbfed7d4bc7a6d18c11fd162737",
+    "title": "Other building completion work",
+    "titleOriginal": "Капітальний ремонт рентген-кабінету та прилеглого коридору комунального некомерційного підприємства «Тернопільська обласна дитяча клінічна лікарня» Тернопільсь…",
+    "url": "https://prozorro.gov.ua/en/tender/2d203bbfed7d4bc7a6d18c11fd162737"
+  },
+  {
+    "amount": 5348894,
+    "buyer": "Kozeletskyi Heriatrychnyi Pansionat",
+    "buyerId": "03189953",
+    "buyerOriginal": "Козелецький геріатричний пансіонат",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "0ce052022bc04bb0bd8422ee74b63cfc",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія, з розподілом",
+        "p": 14.85804,
+        "q": 300000,
+        "u": "KWH"
+      }
+    ],
+    "region": "chernihiv",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Zaporizhzhiaelektropostachannia\"",
+    "supplierId": "42093239",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ЗАПОРІЖЖЯЕЛЕКТРОПОСТАЧАННЯ\"",
+    "tenderId": "b4b862a9cd6d4a5095d32dd5c6661f02",
+    "title": "Electricity",
+    "titleOriginal": "09310000-5 Електрична енергія (Електрична енергія, з розподілом)",
+    "url": "https://prozorro.gov.ua/en/tender/b4b862a9cd6d4a5095d32dd5c6661f02"
+  },
+  {
+    "amount": 5326980,
+    "buyer": "Municipal Enterprise \"Petropavlivska Tsentralna Likarnia\" Petropavlivskoi Selyshchnoi Rady\"\n",
+    "buyerId": "01988887",
+    "buyerOriginal": "Комунальне підприємство \"Петропавлівська центральна лікарня\" Петропавлівської селищної ради\"\n",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "1703b00126c148b097a91da5e6f33472",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія, з розподілом",
+        "p": 13.11298,
+        "q": 338531,
+        "u": "KWH"
+      }
+    ],
+    "region": "dnipropetrovsk",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Iasno+\"",
+    "supplierId": "45179093",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ЯСНО+\"",
+    "tenderId": "8b3f6a676c164ca2a2d3c129b0057a28",
+    "title": "Electricity",
+    "titleOriginal": "ДК 021:2015: 09310000-5 - Електрична енергія (електрична енергія, з розподілом)",
+    "url": "https://prozorro.gov.ua/en/tender/8b3f6a676c164ca2a2d3c129b0057a28"
+  },
+  {
+    "amount": 5319171,
+    "buyer": "Municipal Non-Profit Enterprise \"Irpinska Tsentralna Miska Likarnia\" Irpinskoi Miskoi Rady Kyivskoi Oblasti",
+    "buyerId": "26191575",
+    "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ІРПІНСЬКА ЦЕНТРАЛЬНА МІСЬКА ЛІКАРНЯ\" ІРПІНСЬКОЇ МІСЬКОЇ РАДИ КИЇВСЬКОЇ ОБЛАСТІ",
+    "cpv": "33181000-2",
+    "currency": "UAH",
+    "id": "633558877c684b6393ed53faf9c8f257",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Низькопоточний гемодіалізатор MD Series LoF16",
+        "p": 653,
+        "q": 1058,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Низькопоточний гемодіалізатор MD Series LoF18",
+        "p": 692,
+        "q": 760,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Низькопоточний гемодіалізатор MD Series LoF20",
+        "p": 707,
+        "q": 712,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Низькопоточний гемодіалізатор MD Series SM LoF22",
+        "p": 780,
+        "q": 292,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Високопоточний гемодіалізатор MD Series SM HiF22",
+        "p": 805,
+        "q": 150,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "ДіаСтрім класична ГДФ А/В система кровопровідних магістралей для гемодіалізу дл…",
+        "p": 575,
+        "q": 500,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Кровопровідні магістралі для гемодіалізу MD Series SM/1 Б.Браун Діалог+",
+        "p": 308,
+        "q": 2540,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Голка фістульна артеріальна Діакан Про 15G А 1,8 mm x 25 mm x 150 mm",
+        "p": 45,
+        "q": 2000,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Голка фістульна венозна Діакан Про 15G V 1,8 mm x 25 mm x 150 mm",
+        "p": 45,
+        "q": 2000,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Голка фістульна артеріальна Діакан Про 16G А 1,6 mm x 25 mm x 150 mm",
+        "p": 45,
+        "q": 600,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Голка фістульна венозна Діакан Про 16G V 1,6 mm x 25 mm x 150 mm",
+        "p": 45,
+        "q": 600,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Бікарбонатний картридж для гемодіалізу  MD Series SM 720 g",
+        "p": 272,
+        "q": 3040,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Розчин кислотний концентрований для бікарбонатного гемодіалізу MD Series  KC-5-…",
+        "p": 45,
+        "q": 12000,
+        "u": "LTR"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Фільтр для діалізного розчину MD Series",
+        "p": 5795,
+        "q": 40,
+        "u": "H87"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "healthcare",
+    "signed": "2027-01-01",
+    "supplier": "LLC «Artonika»",
+    "supplierId": "41360386",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю «АРТОНІКА»",
+    "tenderId": "6e6740346608410fb37209ffb712cfd2",
+    "title": "Renal support devices",
+    "titleOriginal": "Голка для проведення гемодіалізу, тип доступу: артеріальна, розмір голки 15 G, довжина трубки 150 мм, крило: поворотне, з кольоровим маркуванням, Голка для про…",
+    "url": "https://prozorro.gov.ua/en/tender/6e6740346608410fb37209ffb712cfd2"
+  },
+  {
+    "amount": 5215392,
+    "buyer": "Municipal Non-Profit Enterprise \"Oblasnyi Bahatoprofilnyi Spetsializovanyi Ftyziopulmonolohichnyi Sanatorii \"Lisova Kazka\" Zhytomyrskoi Oblasnoi Rady\n",
+    "buyerId": "13544322",
+    "buyerOriginal": "Комунальне некомерційне підприємство \"Обласний багатопрофільний спеціалізований фтизіопульмонологічний санаторій \"Лісова казка\" Житомирської обласної ради\n",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "aaee9de8873a4c398366a6c11b426373",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія, без розподілу",
+        "p": 10.8654,
+        "q": 400000,
+        "u": "KWH"
+      }
+    ],
+    "region": "zhytomyr",
+    "sector": "energy",
+    "signed": "2027-01-01",
+    "supplier": "LLC \"Tsentrhazpostach\"",
+    "supplierId": "44092846",
+    "supplierOriginal": "ТОВ \"ЦЕНТРГАЗПОСТАЧ\"",
+    "tenderId": "6139e2481d1e4af3b10550f9e481a569",
+    "title": "Electricity",
+    "titleOriginal": "Електрична енергія, без розподілу",
+    "url": "https://prozorro.gov.ua/en/tender/6139e2481d1e4af3b10550f9e481a569"
+  },
+  {
+    "amount": 82440584,
+    "buyer": "Municipal Non-Profit Enterprise \"Odeska Oblasna Klinichna Likarnia\" Odeskoi Oblasnoi Rady\"",
+    "buyerId": "01998526",
+    "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ОДЕСЬКА ОБЛАСНА КЛІНІЧНА ЛІКАРНЯ\" ОДЕСЬКОЇ ОБЛАСНОЇ РАДИ\"",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "7d097a9d505a43a1950fd5ddf133febc",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія, без розподілу",
+        "p": 10.58233,
+        "q": 6492000,
+        "u": "KWH"
+      }
+    ],
+    "region": "odesa",
+    "sector": "energy",
+    "signed": "2026-12-31",
+    "supplier": "LLC «Enerho Resurs» Ri Hrup»",
+    "supplierId": "44238503",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ЕНЕРГО РЕСУРС» РІ ГРУП»",
+    "tenderId": "9f7477e469744bb6baa917a177abc2b4",
+    "title": "Electricity",
+    "titleOriginal": "ДК 021:2015: 09310000-5 - Електрична енергія",
+    "url": "https://prozorro.gov.ua/en/tender/9f7477e469744bb6baa917a177abc2b4"
+  },
+  {
+    "amount": 27546545,
+    "buyer": "Kyivska Rehionalna Filiia Derzhavnoi Ustanovy \"Ukrainski Hidromelioratyvni Systemy\"",
+    "buyerId": "45717703",
+    "buyerOriginal": "КИЇВСЬКА РЕГІОНАЛЬНА ФІЛІЯ ДЕРЖАВНОЇ УСТАНОВИ \"УКРАЇНСЬКІ ГІДРОМЕЛІОРАТИВНІ СИСТЕМИ\"",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "b784582bd70b450da317c5f2c9779b65",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія, з розподілом",
+        "p": 12.61,
+        "q": 2184500,
+        "u": "KWH"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "energy",
+    "signed": "2026-12-31",
+    "supplier": "LLC \"Zaporizhzhiaelektropostachannia\"",
+    "supplierId": "42093239",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ЗАПОРІЖЖЯЕЛЕКТРОПОСТАЧАННЯ\"",
+    "tenderId": "a7fedea31b3446d4be1b4c0002657719",
+    "title": "Electricity",
+    "titleOriginal": "09310000-5 Електрична енергія",
+    "url": "https://prozorro.gov.ua/en/tender/a7fedea31b3446d4be1b4c0002657719"
+  },
+  {
     "amount": 25038164,
     "buyer": "Municipal Non-Profit Enterprise \"Kirovohradska Oblasna Likarnia Kirovohradskoi Oblasnoi Rady\"",
     "buyerId": "01994942",
@@ -123,6 +1006,43 @@
     "title": "Renal support devices",
     "titleOriginal": "Апаратура для підтримування фізіологічних функцій організму (Витратні матеріали для проведення замісної терапії методом високопоточного гемодіалізу)",
     "url": "https://prozorro.gov.ua/en/tender/ad46a0ac4e6b44a0a506206a49304dbe"
+  },
+  {
+    "amount": 24873211,
+    "buyer": "Municipal Non-Profit Enterprise \"Odeska Oblasna Klinichna Likarnia\" Odeskoi Oblasnoi Rady\"",
+    "buyerId": "01998526",
+    "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ОДЕСЬКА ОБЛАСНА КЛІНІЧНА ЛІКАРНЯ\" ОДЕСЬКОЇ ОБЛАСНОЇ РАДИ\"",
+    "cpv": "65310000-9",
+    "currency": "UAH",
+    "id": "6fda319877274c7699c7ad93b4513cb6",
+    "items": [
+      {
+        "c": "",
+        "cpv": "65310000-9",
+        "d": "Розподіл електричної енергії",
+        "p": null,
+        "q": 6492000,
+        "u": "KWH"
+      },
+      {
+        "c": "",
+        "cpv": "65310000-9",
+        "d": "Послуги із забезпечення перетікань реактивної електричної енергії",
+        "p": null,
+        "q": 1887500,
+        "u": "K5"
+      }
+    ],
+    "region": "odesa",
+    "sector": "water-municipal",
+    "signed": "2026-12-31",
+    "supplier": "JSC \"Dtek Odeski Elektromerezhi\"",
+    "supplierId": "00131713",
+    "supplierOriginal": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ДТЕК ОДЕСЬКІ ЕЛЕКТРОМЕРЕЖІ\"",
+    "tenderId": "aaeac263af55495690039131aced541f",
+    "title": "Electricity distribution",
+    "titleOriginal": "ДК 021:2015: 65310000-9 Розподіл електричної енергії",
+    "url": "https://prozorro.gov.ua/en/tender/aaeac263af55495690039131aced541f"
   },
   {
     "amount": 24360000,
@@ -394,7 +1314,7 @@
   },
   {
     "amount": 12875784,
-    "buyer": "Municipal Non-Profit Enterprise «Tsentr Ekstrenoi Medychnoi Dopomohy Ta Medytsyny Katastrof Mista Kyieva» Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii).",
+    "buyer": "Municipal Non-Profit Enterprise «Tsentr Ekstrenoi Medychnoi Dopomohy Ta Medytsyny Katastrof Mista Kyieva» Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi…",
     "buyerId": "39007616",
     "buyerOriginal": "Комунальне некомерційне підприємство «Центр екстреної медичної допомоги та медицини катастроф міста Києва» виконавчого органу Київської міської ради (Київської…",
     "cpv": "09310000-5",
@@ -478,6 +1398,43 @@
     "title": "Electricity",
     "titleOriginal": "Електрична енергія, без розподілу (ДК 021:2015  09310000-5  Електрична енергія)",
     "url": "https://prozorro.gov.ua/en/tender/9468781e09e049d3bb2f6caab2efe56d"
+  },
+  {
+    "amount": 11132580,
+    "buyer": "JSC \"Ukrtranshaz\"",
+    "buyerId": "30019801",
+    "buyerOriginal": "Акціонерне товариство \"Укртрансгаз\"",
+    "cpv": "44110000-4",
+    "currency": "UAH",
+    "id": "44e68c400c704179917f6c504b54413c",
+    "items": [
+      {
+        "c": "",
+        "cpv": "44110000-4",
+        "d": "Плита багатопустотна ПБ60.15-8",
+        "p": null,
+        "q": 515,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "44110000-4",
+        "d": "Плита багатопустотна ПБ90.15-8",
+        "p": null,
+        "q": 42,
+        "u": "H87"
+      }
+    ],
+    "region": "poltava",
+    "sector": "housing-construction",
+    "signed": "2026-12-31",
+    "supplier": "Tovarystvo Z Dodatkovoiu Vidpovidalnistiu \"Khmelnytskzalizobeton\"",
+    "supplierId": "01267076",
+    "supplierOriginal": "ТОВАРИСТВО З ДОДАТКОВОЮ ВІДПОВІДАЛЬНІСТЮ \"ХМЕЛЬНИЦЬКЗАЛІЗОБЕТОН\"",
+    "tenderId": "fec9f0da5bb04cf0b096abcdc9273c33",
+    "title": "Construction materials",
+    "titleOriginal": "Конструкційні матеріали (Плити багатопустотні)",
+    "url": "https://prozorro.gov.ua/en/tender/fec9f0da5bb04cf0b096abcdc9273c33"
   },
   {
     "amount": 11058246,
@@ -768,6 +1725,35 @@
     "title": "Electricity",
     "titleOriginal": "Електрична енергія, без розподілу",
     "url": "https://prozorro.gov.ua/en/tender/3db117591aff4f798f36a482730ac223"
+  },
+  {
+    "amount": 7225153,
+    "buyer": "Natsionalna Biblioteka Ukrainy Im. V.i.vernadskoho",
+    "buyerId": "05417058",
+    "buyerOriginal": "Національна бібліотека України ім. В.І.Вернадського",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "dd72e6e4d37d4172b039f512b2d6a256",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09310000-5",
+        "d": "Лот 1 - Електрична енергія з постачання на розподільну підстанцію РП 287, на тр…",
+        "p": null,
+        "q": 566288,
+        "u": "KWH"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "energy",
+    "signed": "2026-12-31",
+    "supplier": "LLC \"Iasno+\"",
+    "supplierId": "45179093",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ЯСНО+\"",
+    "tenderId": "9b621f70f00c43e2a8ebcf7139664dbd",
+    "title": "Electricity",
+    "titleOriginal": "Електрична енергія з постачання на розподільну підстанцію РП 287, на трансформаторну підстанцію 8535 та на трансформаторну підстанцію 8565 будівель НБУВ код за…",
+    "url": "https://prozorro.gov.ua/en/tender/9b621f70f00c43e2a8ebcf7139664dbd"
   },
   {
     "amount": 6991380,
@@ -1063,6 +2049,35 @@
     "url": "https://prozorro.gov.ua/en/tender/2f35edbcf5634fadbfba942d3e5c1e54"
   },
   {
+    "amount": 5509944,
+    "buyer": "JSC \"Ukpnafta\"",
+    "buyerId": "00135390",
+    "buyerOriginal": "АКЦІОНЕРНЕ ТОВАРИСТВО \"УКPНAФТА\"",
+    "cpv": "09120000-6",
+    "currency": "UAH",
+    "id": "7ad92adda7ab41bdbf033b5f317983a6",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09120000-6",
+        "d": "Суміш пропану технічного і бутану технічного (СПБТ)",
+        "p": null,
+        "q": 41742,
+        "u": "KGM"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "energy",
+    "signed": "2026-12-31",
+    "supplier": "LLC \"Bvs Ryteil\"",
+    "supplierId": "44098532",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БВС РИТЕЙЛ\"",
+    "tenderId": "38169a10a8a34d0dbbce58f9c9b5b1a6",
+    "title": "Gaseous fuels",
+    "titleOriginal": "Суміш пропану технічного і бутану технічного (СПБТ)",
+    "url": "https://prozorro.gov.ua/en/tender/38169a10a8a34d0dbbce58f9c9b5b1a6"
+  },
+  {
     "amount": 5509764,
     "buyer": "State Institution \"Kremenchutska Vykhovna Koloniia\"",
     "buyerId": "08564280",
@@ -1148,6 +2163,35 @@
     "title": "Electricity",
     "titleOriginal": "Електрична енергія, без розподілу",
     "url": "https://prozorro.gov.ua/en/tender/d190fbefc3fe46348a26b743e4f7d8ed"
+  },
+  {
+    "amount": 5291790,
+    "buyer": "Viddil Osvity Krasnokutskoi Selyshchnoi Rady Bohodukhivskoho Raionu Kharkivskoi Oblasti",
+    "buyerId": "44131710",
+    "buyerOriginal": "ВІДДІЛ ОСВІТИ КРАСНОКУТСЬКОЇ СЕЛИЩНОЇ РАДИ БОГОДУХІВСЬКОГО РАЙОНУ ХАРКІВСЬКОЇ ОБЛАСТІ",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "95f6923a53744462b2f0d65acca6a16f",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія",
+        "p": null,
+        "q": 395500,
+        "u": "KWH"
+      }
+    ],
+    "region": "kharkiv",
+    "sector": "energy",
+    "signed": "2026-12-31",
+    "supplier": "LLC \"System Enerhetyk\"",
+    "supplierId": "43396126",
+    "supplierOriginal": "ТОВ \"СИСТЕМ ЕНЕРГЕТИК\"",
+    "tenderId": "328c64ecff01477280f5c93c4e549a9b",
+    "title": "Electricity",
+    "titleOriginal": "Електрична енергія\n",
+    "url": "https://prozorro.gov.ua/en/tender/328c64ecff01477280f5c93c4e549a9b"
   },
   {
     "amount": 5291699,
@@ -2549,6 +3593,35 @@
     "url": "https://prozorro.gov.ua/en/tender/89b99212d95b4cd3a44702e9141ed64f"
   },
   {
+    "amount": 15885361,
+    "buyer": "Municipal Enterprise \"Khmelnytska Miska Likarnia\" Khmelnytskoi Miskoi Rady",
+    "buyerId": "02774384",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ХМЕЛЬНИЦЬКА МІСЬКА ЛІКАРНЯ\" ХМЕЛЬНИЦЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "09310000-5",
+    "currency": "UAH",
+    "id": "3d55e72258554295b34c26308a2427f7",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09310000-5",
+        "d": "Електрична енергія, з розподілом",
+        "p": 9.127,
+        "q": 1450400,
+        "u": "KWH"
+      }
+    ],
+    "region": "khmelnytskyi",
+    "sector": "energy",
+    "signed": "2026-12-30",
+    "supplier": "At \"Enerhetychna Kompaniia Ukrainy\"",
+    "supplierId": "32984271",
+    "supplierOriginal": "АТ \"ЕНЕРГЕТИЧНА КОМПАНІЯ УКРАЇНИ\"",
+    "tenderId": "8a60960deebf4fc39bfc129415957130",
+    "title": "Electricity",
+    "titleOriginal": "Електрична енергія з розподілом",
+    "url": "https://prozorro.gov.ua/en/tender/8a60960deebf4fc39bfc129415957130"
+  },
+  {
     "amount": 15758194,
     "buyer": "Municipal Non-Profit Enterprise \"Kryvorizka Miska Likarnia №7\" Kryvorizkoi Miskoi Rady",
     "buyerId": "01985995",
@@ -2605,6 +3678,35 @@
     "title": "Electricity",
     "titleOriginal": "Електрична енергія, без розподілу",
     "url": "https://prozorro.gov.ua/en/tender/88e7e952b2684b5093ec68fff6c1c4f3"
+  },
+  {
+    "amount": 13969312,
+    "buyer": "Departament Miskoho Hospodarstva Odeskoi Miskoi Rady",
+    "buyerId": "34674154",
+    "buyerOriginal": "ДЕПАРТАМЕНТ МІСЬКОГО ГОСПОДАРСТВА ОДЕСЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "45450000-6",
+    "currency": "UAH",
+    "id": "0c7097acd17f47548d48783ec521776b",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45450000-6",
+        "d": "Відновлення  спільного майна  багатоквартирного житлового будинку за адресою: м…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "odesa",
+    "sector": "housing-construction",
+    "signed": "2026-12-30",
+    "supplier": "LLC \"Ab-Hrup\"",
+    "supplierId": "37484738",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АБ-ГРУП\"",
+    "tenderId": "f2fb884d6e0943d0ac78333cca7cced7",
+    "title": "Other building completion work",
+    "titleOriginal": "Відновлення  спільного майна  багатоквартирного житлового будинку за адресою: м. Одеса, просп. Князя Ярослава Мудрого, 38, пошкодженого внаслідок збройної агре…",
+    "url": "https://prozorro.gov.ua/en/tender/f2fb884d6e0943d0ac78333cca7cced7"
   },
   {
     "amount": 13291200,
@@ -4963,6 +6065,35 @@
     "url": "https://prozorro.gov.ua/en/tender/cdf1db94c4cd435e94d893b560767a3f"
   },
   {
+    "amount": 51479188,
+    "buyer": "JSC \"Ukpnafta\"",
+    "buyerId": "00135390",
+    "buyerOriginal": "АКЦІОНЕРНЕ ТОВАРИСТВО \"УКPНAФТА\"",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "27316e6f06534847bfc8266176ab0ba9",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Реконструкція товарно-сировинного парку    +++  Охтирського району Сумської обл…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-29",
+    "supplier": "LLC \"703 Metaloobrobnyi Zavod Kotelnoho Obladnannia\"",
+    "supplierId": "36476658",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"703 МЕТАЛООБРОБНИЙ ЗАВОД КОТЕЛЬНОГО ОБЛАДНАННЯ\"",
+    "tenderId": "d546a4b520fb45d2bee63a0637cb817e",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Реконструкція товарно-сировинного парку    +++  Охтирського району Сумської області",
+    "url": "https://prozorro.gov.ua/en/tender/d546a4b520fb45d2bee63a0637cb817e"
+  },
+  {
     "amount": 47789418,
     "buyer": "Sluzhba Bezpeky Ukrainy",
     "buyerId": "00034074",
@@ -5957,6 +7088,35 @@
     "title": "Electricity",
     "titleOriginal": "Електрична енергія",
     "url": "https://prozorro.gov.ua/en/tender/eb9ad21715c148cd8cd36672b1cae7a3"
+  },
+  {
+    "amount": 23073986,
+    "buyer": "JSC \"Ukpnafta\"",
+    "buyerId": "00135390",
+    "buyerOriginal": "АКЦІОНЕРНЕ ТОВАРИСТВО \"УКPНAФТА\"",
+    "cpv": "45340000-2",
+    "currency": "UAH",
+    "id": "23948c9e9893473f9f2d0cc2e3a0ce4c",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45340000-2",
+        "d": "Влаштування споруд інженерного +++ С-1 в складі площадки \"+++\" +++ за адресою +…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-29",
+    "supplier": "LLC \"Marlin Ink\"",
+    "supplierId": "45197711",
+    "supplierOriginal": "ТОВ \"МАРЛІН ІНК\"",
+    "tenderId": "e74e798f01864d99bbdee5065afa3e0d",
+    "title": "Fencing, railing and safety equipment installation work",
+    "titleOriginal": "Влаштування споруд інженерного +++ С-1 в складі площадки \"+++\" +++ за адресою +++,  Миргородський район, Полтавська область",
+    "url": "https://prozorro.gov.ua/en/tender/e74e798f01864d99bbdee5065afa3e0d"
   },
   {
     "amount": 22478942,
@@ -7977,6 +9137,35 @@
     "title": "Other building completion work",
     "titleOriginal": "Капітальний ремонт системи електропостачання головного корпусу (під літерою «Б» КОМУНАЛЬНОГО НЕКОМЕРЦІЙНОГО ПІДПРИЄМСТВА «КОЗІВСЬКА ЦЕНТРАЛЬНА РАЙОННА ЛІКАРНЯ…",
     "url": "https://prozorro.gov.ua/en/tender/68dc2b86e6454cfca7ab711376961fa6"
+  },
+  {
+    "amount": 9707400,
+    "buyer": "JSC \"Ukpnafta\"",
+    "buyerId": "00135390",
+    "buyerOriginal": "АКЦІОНЕРНЕ ТОВАРИСТВО \"УКPНAФТА\"",
+    "cpv": "45340000-2",
+    "currency": "UAH",
+    "id": "2a03829ed639410d9121ea05997a5e7e",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45340000-2",
+        "d": "Влаштування інженерного+++об’єктів  АТ \"Укрнафта\"+++ 1-2 ступенів стискання, Су…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-12-29",
+    "supplier": "LLC \"Budmontazh518\"",
+    "supplierId": "46323265",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БУДМОНТАЖ518\"",
+    "tenderId": "f73d1ee9ff394d6c9ef318d390c26021",
+    "title": "Fencing, railing and safety equipment installation work",
+    "titleOriginal": "Влаштування інженерного+++об’єктів  АТ \"Укрнафта\"+++ 1-2 ступенів стискання, Сумська область, Охтирський район +++",
+    "url": "https://prozorro.gov.ua/en/tender/f73d1ee9ff394d6c9ef318d390c26021"
   },
   {
     "amount": 9700000,
@@ -12998,7 +14187,7 @@
   },
   {
     "amount": 76390757,
-    "buyer": "Municipal Non-Profit Enterprise «Tsentr Ekstrenoi Medychnoi Dopomohy Ta Medytsyny Katastrof Mista Kyieva» Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii).",
+    "buyer": "Municipal Non-Profit Enterprise «Tsentr Ekstrenoi Medychnoi Dopomohy Ta Medytsyny Katastrof Mista Kyieva» Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi…",
     "buyerId": "39007616",
     "buyerOriginal": "Комунальне некомерційне підприємство «Центр екстреної медичної допомоги та медицини катастроф міста Києва» виконавчого органу Київської міської ради (Київської…",
     "cpv": "45453000-7",
@@ -25773,6 +26962,51 @@
     "title": "Construction supervision services",
     "titleOriginal": "Послуги інженера-консультанта, включно з технічним наглядом по об’єкту: \"Нове будівництво Об’єкту № 24\" (ДК 021:2015: 71520000-9 – Послуги з нагляду за виконан…",
     "url": "https://prozorro.gov.ua/en/tender/bb445da355ef4b0790e1bb2854303e4f"
+  },
+  {
+    "amount": 13728528,
+    "buyer": "Derzhavne Nekomertsiine Tovarystvo Lvivskyi Natsionalnyi Medychnyi Universytet Imeni Korolia Danyla",
+    "buyerId": "02010793",
+    "buyerOriginal": "ДЕРЖАВНЕ НЕКОМЕРЦІЙНЕ ТОВАРИСТВО ЛЬВІВСЬКИЙ НАЦІОНАЛЬНИЙ МЕДИЧНИЙ УНІВЕРСИТЕТ ІМЕНІ КОРОЛЯ ДАНИЛА",
+    "cpv": "33620000-2",
+    "currency": "UAH",
+    "id": "bb5aaaa7cc9d41b988567ac3995ad51e",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "НОВОПАРИН®, розчин для ін'єкцій, 500 мг (50 000 анти-фактор Ха МО)/5 мл, по 1…",
+        "p": 1352,
+        "q": 200,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "Фленокс розчин для ін'єкцій 10 000 анти-Ха МО/мл в фл.по 3мл(30000 анти-Ха МО)№1",
+        "p": 600,
+        "q": 100,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "Фленокс® р-н д/ін'єкц. 4000 анти-Ха МО шприц 0,4 мл №50",
+        "p": 125,
+        "q": 100000,
+        "u": "H87"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "healthcare",
+    "signed": "2026-12-25",
+    "supplier": "Kp Lvivskoi Oblasnoi Rady \"Mizhlikarniana Apteka № 272\"",
+    "supplierId": "23887879",
+    "supplierOriginal": "КП Львівської обласної ради \"Міжлікарняна аптека № 272\"",
+    "tenderId": "36081ad9e5f6459b8779692c6873828a",
+    "title": "Medicinal products for the blood, blood-forming organs and the cardiovascular system",
+    "titleOriginal": "МНН:Enoxaparin,Еноксапарин натрію, розчин для ін'єкцій, 10000 анти-Ха МО/мл, по 0,4 мл, Еноксапарин натрію, розчин для ін'єкцій, 10000 анти-Ха МО/мл, по 3,0 мл…",
+    "url": "https://prozorro.gov.ua/en/tender/36081ad9e5f6459b8779692c6873828a"
   },
   {
     "amount": 13176000,
@@ -64592,6 +65826,35 @@
     "title": "Overhaul and refurbishment work",
     "titleOriginal": "Капітальний ремонт покрівлі  школи І-ІІІ ступенів № 1 Шевченківського району м. Києва, пров. Делегатський, 1/28 (код ДК 021:2015 (CPV) 45453000-7 Капітальний р…",
     "url": "https://prozorro.gov.ua/en/tender/e253d01ebc504e96b80352479da0cb8c"
+  },
+  {
+    "amount": 12755345,
+    "buyer": "Municipal Non-Profit Enterprise \"Odeska Oblasna Klinichna Likarnia\" Odeskoi Oblasnoi Rady\"",
+    "buyerId": "01998526",
+    "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ОДЕСЬКА ОБЛАСНА КЛІНІЧНА ЛІКАРНЯ\" ОДЕСЬКОЇ ОБЛАСНОЇ РАДИ\"",
+    "cpv": "09123000-7",
+    "currency": "UAH",
+    "id": "77338483e762432a830d09c526db634f",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09123000-7",
+        "d": "Природний газ",
+        "p": null,
+        "q": 748000,
+        "u": "MTQ"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "energy",
+    "signed": "2026-12-16",
+    "supplier": "LLC \"Hazopostachalna Kompaniia \"Naftohaz Treidynh\"",
+    "supplierId": "42399676",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ГАЗОПОСТАЧАЛЬНА КОМПАНІЯ \"НАФТОГАЗ ТРЕЙДИНГ\"",
+    "tenderId": "02218c56509447fa9eddf571b9c938b6",
+    "title": "Natural gas",
+    "titleOriginal": "ДК 021:2015: 09120000-6 Газове паливо (09123000-7 Природний газ)",
+    "url": "https://prozorro.gov.ua/en/tender/02218c56509447fa9eddf571b9c938b6"
   },
   {
     "amount": 12170400,
@@ -111130,6 +112393,35 @@
     "url": "https://prozorro.gov.ua/en/tender/0d9a9fc4cfc74eef963b19ba6efcf617"
   },
   {
+    "amount": 6604126,
+    "buyer": "Municipal Enterprise \"Klevanska Oblasna Bahatoprofilna Likarnia Imeni Mykhaila Vervehy\" Rivnenskoi Oblasnoi Rady",
+    "buyerId": "02000168",
+    "buyerOriginal": "Комунальне підприємство \"Клеванська обласна багатопрофільна лікарня імені Михайла Вервеги\" Рівненської обласної ради",
+    "cpv": "09320000-8",
+    "currency": "UAH",
+    "id": "2693330ab183434b97645305f51c1ca6",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09320000-8",
+        "d": "Пара, гаряча вода та пов’язана продукція (Постачання теплової енергії в гарячій…",
+        "p": 4017.11,
+        "q": 1370,
+        "u": "E11"
+      }
+    ],
+    "region": "rivne",
+    "sector": "energy",
+    "signed": "2026-11-26",
+    "supplier": "LLC \"Poliska Enerhoservisna Kompaniia\"",
+    "supplierId": "39300286",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ПОЛІСЬКА ЕНЕРГОСЕРВІСНА КОМПАНІЯ\"",
+    "tenderId": "edaf6d8afebf4166968a508818895974",
+    "title": "Steam, hot water and associated products",
+    "titleOriginal": "Пара, гаряча вода та пов’язана продукція (Постачання теплової енергії в гарячій воді)",
+    "url": "https://prozorro.gov.ua/en/tender/edaf6d8afebf4166968a508818895974"
+  },
+  {
     "amount": 6589959,
     "buyer": "Natsionalnyi Viiskovo-Medychnyi Klinichnyi Tsentr \"Holovnyi Viiskovyi Klinichnyi Hospital\"",
     "buyerId": "07773293",
@@ -148707,7 +149999,7 @@
   },
   {
     "amount": 5232300,
-    "buyer": "Municipal Non-Profit Enterprise \"Bahatoprofilna Tsentralna Raionna Likarnia\" Slobidsko-Kulchiievetskoi Silskoi Rady Kamianets-Podilskoho Raionu Khmelnytskoi Oblasti",
+    "buyer": "Municipal Non-Profit Enterprise \"Bahatoprofilna Tsentralna Raionna Likarnia\" Slobidsko-Kulchiievetskoi Silskoi Rady Kamianets-Podilskoho Raionu Khmeln…",
     "buyerId": "02004829",
     "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"БАГАТОПРОФІЛЬНА ЦЕНТРАЛЬНА РАЙОННА ЛІКАРНЯ\" СЛОБІДСЬКО-КУЛЬЧІЄВЕЦЬКОЇ СІЛЬСЬКОЇ РАДИ КАМ'ЯНЕЦЬ-ПОДІЛЬСЬКОГО РАЙОНУ ХМЕЛЬН…",
     "cpv": "33180000-5",
@@ -153029,6 +154321,35 @@
     "title": "Transformers",
     "titleOriginal": "Трансформатори - за кодом ДК 021:2015 – 31170000-8 (Трансформатор силовий 115/38,5/10,5 кВ 25 МВА (силове обладнання для поповнення аварійного запасу (Інвестиц…",
     "url": "https://prozorro.gov.ua/en/tender/9e60bbc6e4004101b24692f59f1a072a"
+  },
+  {
+    "amount": 33635212,
+    "buyer": "Komunalne Zhytlove Remontno-Ekspluatatsiine Pidpryiemstvo M. Chuhuieva",
+    "buyerId": "22647162",
+    "buyerOriginal": "Комунальне житлове ремонтно-експлуатаційне підприємство м. Чугуєва",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "916648c8eca94f5faf90ab4221b60cc9",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "Капітальний ремонт будівлі за адресою: вул. Харківська, 132-б у м. Чугуєві, Чуг…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "kharkiv",
+    "sector": "housing-construction",
+    "signed": "2026-10-01",
+    "supplier": "LLC \"Hranbudvuhillia\"",
+    "supplierId": "33478736",
+    "supplierOriginal": "ТОВ \"ГРАНБУДВУГІЛЛЯ\"",
+    "tenderId": "3d0e326f67b54bc686ee6e45eec13ac3",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "Капітальний ремонт будівлі за адресою: вул. Харківська, 132-б у м. Чугуєві, Чугуївського району, Харківської області. Коригування",
+    "url": "https://prozorro.gov.ua/en/tender/3d0e326f67b54bc686ee6e45eec13ac3"
   },
   {
     "amount": 25321324,
@@ -169490,6 +170811,419 @@
     "url": "https://prozorro.gov.ua/en/tender/e7b11064fad64ae4b66b71e042b26b16"
   },
   {
+    "amount": 10138834,
+    "buyer": "Municipal Enterprise \"Kyivpastrans\"",
+    "buyerId": "31725604",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"КИЇВПАСТРАНС\"",
+    "cpv": "44163100-1",
+    "currency": "UAH",
+    "id": "25f700e71bb043c4acda710a5a0daa21",
+    "items": [
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева квадратна 10 х 10 х 2 мм",
+        "p": null,
+        "q": 333,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева квадратна 12 х 12 х 2 мм",
+        "p": null,
+        "q": 952,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева квадратна 15 х 15 х 2 мм",
+        "p": null,
+        "q": 952,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева квадратна 20 х 20 х 2 мм",
+        "p": null,
+        "q": 5831,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева квадратна 25 х 25 х 2 мм",
+        "p": null,
+        "q": 2856,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева квадратна 40 х 40 х 2 мм",
+        "p": null,
+        "q": 3570,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева квадратна 40 х 40 х 3 мм",
+        "p": null,
+        "q": 20230,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева квадратна 50 х 50 х 2 мм",
+        "p": null,
+        "q": 2380,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева квадратна 50 х 50 х 4 мм",
+        "p": null,
+        "q": 3689,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева квадратна 60 х 60 х 3 мм",
+        "p": null,
+        "q": 18445,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 20 х 40 х 3 мм",
+        "p": null,
+        "q": 16303,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 25 х 28 х 2 мм",
+        "p": null,
+        "q": 1190,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 25 х 50 х 2 мм",
+        "p": null,
+        "q": 2023,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 40 х 20 х 2 мм",
+        "p": null,
+        "q": 4760,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 40 х 25 х 2 мм",
+        "p": null,
+        "q": 3570,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 40 х 28 х 2 мм",
+        "p": null,
+        "q": 714,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 40 х 60 х 3 мм",
+        "p": null,
+        "q": 19814,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 50 х 30 х 3 мм",
+        "p": null,
+        "q": 2737,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 50 х 60 х 4 мм",
+        "p": null,
+        "q": 2380,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 60 х 30 х 3,5 мм",
+        "p": null,
+        "q": 1547,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 60 х 40 х 2 мм",
+        "p": null,
+        "q": 2261,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 60 х 80 х 4 мм",
+        "p": null,
+        "q": 2023,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 28х25х3 мм",
+        "p": null,
+        "q": 595,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 120х50х4 мм",
+        "p": null,
+        "q": 119,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева прямокутна 120х60х4 мм",
+        "p": null,
+        "q": 3213,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 1/2\", товщина стінки труби – легка 3ПС",
+        "p": null,
+        "q": 119,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 3/4\", товщина стінки труби – легка ЗПС",
+        "p": null,
+        "q": 1607,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 1\", товщина стінки труби – легка ЗПС",
+        "p": null,
+        "q": 893,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 1¼\", товщина стінки труби – звичайна ЗПС",
+        "p": null,
+        "q": 476,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 1½\", товщина стінки труби – звичайна ЗПС",
+        "p": null,
+        "q": 1428,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 2\", товщина стінки труби – звичайна ЗПС",
+        "p": null,
+        "q": 428,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 76 мм, товщина стінки труби – звичайна ЗПС",
+        "p": null,
+        "q": 952,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 102 мм,  товщина стінки труби – звичайна ЗПС",
+        "p": null,
+        "q": 238,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 1/2\", товщина стінки труби – звичайна ЗПС",
+        "p": null,
+        "q": 1666,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 1\", товщина стінки труби – звичайна ЗПС",
+        "p": null,
+        "q": 1071,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 3/4\", товщина стінки труби – звичайна ЗПС",
+        "p": null,
+        "q": 1369,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева 3/8\", товщина стінки труби – звичайна ЗПС",
+        "p": null,
+        "q": 357,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева безшовна 3/4\"",
+        "p": null,
+        "q": 2380,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева безшовна 28 х 5,5 мм",
+        "p": null,
+        "q": 238,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева безшовна 32 х 5 мм",
+        "p": null,
+        "q": 1190,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева товстостінна безшовна 127х28, ст. 20",
+        "p": null,
+        "q": 595,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева товстостінна безшовна 194х35, ст.10",
+        "p": null,
+        "q": 476,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба оцинкована 1½\" товщина стінки труби – звичайна",
+        "p": null,
+        "q": 5950,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба оцинкована 2\",  товщина стінки труби – звичайна",
+        "p": null,
+        "q": 476,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба оцинкована 2\",  товщина стінки труби – підсилена",
+        "p": null,
+        "q": 15470,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба оцинкована 2½\" товщина стінки труби – звичайна",
+        "p": null,
+        "q": 595,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба оцинкована 2½\" товщина стінки труби – підсилена",
+        "p": null,
+        "q": 1785,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба водопровідна пластикова зовн.⌀25 внутр.⌀18",
+        "p": null,
+        "q": 60,
+        "u": "MTR"
+      },
+      {
+        "c": "",
+        "cpv": "44163100-1",
+        "d": "Труба сталева безшовна 1\"",
+        "p": null,
+        "q": 179,
+        "u": "KGM"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "water-municipal",
+    "signed": "2026-08-31",
+    "supplier": "LLC\"Enerhiia 25\"",
+    "supplierId": "36941273",
+    "supplierOriginal": "ТОВ\"ЕНЕРГІЯ 25\"",
+    "tenderId": "90ef6d32254c4ff9b272db69f3ccc05b",
+    "title": "Pipes",
+    "titleOriginal": "Труби сталеві, код 44160000-9 за ДК 021:2015 «Магістралі, трубопроводи, труби, обсадні труби, тюбінги та супутні вироби»",
+    "url": "https://prozorro.gov.ua/en/tender/90ef6d32254c4ff9b272db69f3ccc05b"
+  },
+  {
     "amount": 10045839,
     "buyer": "Departament Kapitalnoho Budivnytstva Kharkivskoi Oblasnoi Derzhavnoi Administratsii",
     "buyerId": "04014080",
@@ -172623,6 +174357,35 @@
     "title": "Supervision of building work",
     "titleOriginal": "Технічний нагляд за будівництвом на об'єкті: «Нове будівництво водоводу від КНФС до ВНС-2 у м. Дніпрі» (Код ДК 021:2015 71240000-2 – Архітектурні, інженерні та…",
     "url": "https://prozorro.gov.ua/en/tender/c823d7ec48d740409618dfabc95de0d9"
+  },
+  {
+    "amount": 22317979,
+    "buyer": "Departament Zhytlovo-Komunalnoho Hospodarstva, Maina Ta Budivnytstva Vykonavchoho Komitetu Varaskoi Miskoi Rady",
+    "buyerId": "44402580",
+    "buyerOriginal": "Департамент житлово-комунального господарства, майна та будівництва виконавчого комітету Вараської міської ради",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "9704c8ecafb6491ba9779637faa54feb",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "45453000-7",
+        "d": "Капітальний ремонт частини  приміщень 2  (другого) поверху лікарняного корпусу…",
+        "p": 22317978.87,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "rivne",
+    "sector": "housing-construction",
+    "signed": "2026-08-25",
+    "supplier": "LLC \"Budprofservis\"",
+    "supplierId": "41435299",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БУДПРОФСЕРВІС\"",
+    "tenderId": "403f00c2e4a94720890cc64e7fd6cf5f",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "Капітальний ремонт частини  приміщень 2  (другого) поверху лікарняного корпусу майнового комплексу КОМУНАЛЬНОГО НЕКОМЕРЦІЙНОГО ПІДПРИЄМСТВА ВАРАСЬКОЇ МІСЬКОЇ Р…",
+    "url": "https://prozorro.gov.ua/en/tender/403f00c2e4a94720890cc64e7fd6cf5f"
   },
   {
     "amount": 22296878,
@@ -207968,6 +209731,35 @@
     "url": "https://prozorro.gov.ua/en/tender/555e6eb3435b441c92b6dfa358be99c2"
   },
   {
+    "amount": 15912404,
+    "buyer": "Municipal Enterprise Vykonavchoho Orhanu Kyivrady (Kyivskoi Miskoi Derzhavnoi Administratsii) \"Kyivteploenerho\"",
+    "buyerId": "40538421",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО ВИКОНАВЧОГО ОРГАНУ КИЇВРАДИ (КИЇВСЬКОЇ МІСЬКОЇ ДЕРЖАВНОЇ АДМІНІСТРАЦІЇ) \"КИЇВТЕПЛОЕНЕРГО\"",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "bae1cba830fb420496864565c7dfd165",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "Капітальний ремонт *** СП \"КИЇВСЬКІ ТЕЦ\" КП \"КИЇВТЕПЛОЕНЕРГО\" за адресою: м. Ки…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-06-03",
+    "supplier": "LLC «Vira»",
+    "supplierId": "30354265",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ВІРА»",
+    "tenderId": "8beef4c87c4948438c08b494daac8e8e",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "Капітальний ремонт *** СП \"КИЇВСЬКІ ТЕЦ\" КП \"КИЇВТЕПЛОЕНЕРГО\" за адресою: м. Київ, *** пошкоджених внаслідок збройної агресії рф ***",
+    "url": "https://prozorro.gov.ua/en/tender/8beef4c87c4948438c08b494daac8e8e"
+  },
+  {
     "amount": 14585154,
     "buyer": "Municipal Non-Profit Enterprise \"Vyshnivska Miska Likarnia\" Vyshnevoi Miskoi Rady Buchanskoho Raionu Kyivskoi Oblasti",
     "buyerId": "22201472",
@@ -210647,6 +212439,427 @@
     "title": "Radiotherapy, mechanotherapy, electrotherapy and physical therapy devices",
     "titleOriginal": "Система для позиціонування пацієнта під час проведення променевої терапії для дорослих, область позиціонування: тулуб, стегна та живіт, щільність плити: станда…",
     "url": "https://prozorro.gov.ua/en/tender/de64e01cea8f4735a83d09821bd580db"
+  },
+  {
+    "amount": 5227803,
+    "buyer": "Municipal Enterprise \"Kyivpastrans\"",
+    "buyerId": "31725604",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"КИЇВПАСТРАНС\"",
+    "cpv": "44332000-6",
+    "currency": "UAH",
+    "id": "ef171e35a7d14a74b06d1fba2f9ca7fa",
+    "items": [
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 6 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 774,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 8 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 2380,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 10 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 6188,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 12 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 4165,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 14 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 2975,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 16 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 5950,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 18 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 1190,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 20 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 4760,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 22 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 11900,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 24 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 6545,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 26 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 2380,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 28 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 4760,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 30 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 2380,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 32 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 714,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 36 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 3570,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 40 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 6545,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 50 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 952,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 56 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 714,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 60 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 4165,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 65 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 595,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 70 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 952,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 80 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 4760,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 100 мм Ст.3 ПС/СП",
+        "p": null,
+        "q": 1071,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 8 Ст. 20 калібровка",
+        "p": null,
+        "q": 238,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 10 Ст. 20 калібровка",
+        "p": null,
+        "q": 595,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 12 Ст. 20 калібровка",
+        "p": null,
+        "q": 238,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 16 Ст. 20 калібровка",
+        "p": null,
+        "q": 238,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 18 Ст. 20 калібровка",
+        "p": null,
+        "q": 357,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 20 Ст. 20 калібровка",
+        "p": null,
+        "q": 238,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 12 мм Ст. 35-45",
+        "p": null,
+        "q": 595,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 14 мм Ст. 35-45",
+        "p": null,
+        "q": 476,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 16 мм Ст. 35-45",
+        "p": null,
+        "q": 833,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 18 мм Ст. 35-45",
+        "p": null,
+        "q": 595,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 20 мм Ст. 35-45",
+        "p": null,
+        "q": 714,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 22 мм Ст. 35-45",
+        "p": null,
+        "q": 298,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 24 мм Ст. 35-45",
+        "p": null,
+        "q": 595,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 28 мм Ст. 35-45",
+        "p": null,
+        "q": 1428,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 30 мм Ст. 35-45",
+        "p": null,
+        "q": 952,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 32 мм Ст. 35-45",
+        "p": null,
+        "q": 595,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 36 мм Ст. 35-45",
+        "p": null,
+        "q": 1785,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 40 мм Ст. 35-45",
+        "p": null,
+        "q": 1904,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 50 мм Ст. 35-45",
+        "p": null,
+        "q": 976,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 60 мм Ст. 35-45",
+        "p": null,
+        "q": 1071,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 70 мм Ст. 35-45",
+        "p": null,
+        "q": 952,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 80 мм Ст. 35-45",
+        "p": null,
+        "q": 833,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 100 мм Ст. 35-45",
+        "p": null,
+        "q": 774,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 120 мм Ст. 35-45",
+        "p": null,
+        "q": 476,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 150 мм Ст. 35-45",
+        "p": null,
+        "q": 893,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг Ø 160 мм Ст. 35-45",
+        "p": null,
+        "q": 774,
+        "u": "KGM"
+      },
+      {
+        "c": "",
+        "cpv": "44332000-6",
+        "d": "Круг У8А Ø 20",
+        "p": null,
+        "q": 357,
+        "u": "KGM"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-05-29",
+    "supplier": "LLC\"Enerhiia 25\"",
+    "supplierId": "36941273",
+    "supplierOriginal": "ТОВ\"ЕНЕРГІЯ 25\"",
+    "tenderId": "03f82c4303de4e32a2955f588355bd08",
+    "title": "Rods (construction)",
+    "titleOriginal": "Круги сталеві, код 44330000-2  за ДК 021:2015 «Будівельні прути, стрижні, дроти та профілі»",
+    "url": "https://prozorro.gov.ua/en/tender/03f82c4303de4e32a2955f588355bd08"
   },
   {
     "amount": 5139937,
@@ -229027,6 +231240,187 @@
     "url": "https://prozorro.gov.ua/en/tender/d08ab2a2658d4862b9ea3368d0f23627"
   },
   {
+    "amount": 7853629,
+    "buyer": "Municipal Non-Profit Enterprise \"Tsentralna Miska Klinichna Likarnia\" Sumskoi Miskoi Rady",
+    "buyerId": "05519480",
+    "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ЦЕНТРАЛЬНА МІСЬКА КЛІНІЧНА ЛІКАРНЯ\" СУМСЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "33650000-1",
+    "currency": "UAH",
+    "id": "4348f5a1d74c4fc0ae64b205910c3e72",
+    "items": [
+      {
+        "c": "",
+        "cpv": "33650000-1",
+        "d": "ЛЕФЛОЦИН® розчин для інфузій  5 мг/мл  по 100 мл у пляшці скляній; по 1 пляшці…",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33650000-1",
+        "d": "ЛЕФЛОЦИН® розчин для інфузій  5 мг/мл  по 150 мл у пляшці скляній; по 1 пляшці…",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33690000-3",
+        "d": "МАНІТ розчин для інфузій 150 мг/мл по 200 мл у пляшках",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "НАТРІЮ ХЛОРИД розчин для інфузій 9 мг/мл по 100 мл у пляшках скляних",
+        "p": 27,
+        "q": 29400,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "НАТРІЮ ХЛОРИД розчин для інфузій 9 мг/мл по 200 мл у пляшках скляних",
+        "p": 29,
+        "q": 50880,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "НАТРІЮ ХЛОРИД розчин для інфузій 9 мг/мл по 400 мл у пляшках скляних",
+        "p": 38,
+        "q": 6240,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "НАТРІЮ ХЛОРИД розчин для інфузій 9 мг/мл по 1000 мл у контейнерах полімерних (у…",
+        "p": 95,
+        "q": 1590,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "НАТРІЮ ХЛОРИД розчин для інфузій 9 мг/мл по 3000 мл у контейнерах полімерних (у…",
+        "p": 220,
+        "q": 1252,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "РОЗЧИН РІНГЕРА розчин для інфузій, по 200 мл у пляшках",
+        "p": 32,
+        "q": 13440,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "РОЗЧИН РІНГЕРА розчин для інфузій, по 400 мл у пляшках",
+        "p": 46,
+        "q": 8880,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "ТРИСОЛЬ розчин для інфузій  по 400 мл у пляшках",
+        "p": 57,
+        "q": 50,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33620000-2",
+        "d": "КИСЛОТА АМІНОКАПРОНОВА розчин для інфузій 50 мг/мл  по 100 мл у пляшках скляних",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "ГЛЮКОЗА розчин для інфузій 50 мг/мл, по 400 мл у пляшках скляних",
+        "p": 48,
+        "q": 1000,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33650000-1",
+        "d": "МЕТРОНІДАЗОЛ розчин для інфузій  5 мг/мл по 100 мл у пляшках скляних",
+        "p": 35,
+        "q": 5000,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "КАЛІЮ ХЛОРИД концентрат для розчину для інфузій, 75 мг/мл, по 20 мл у флаконах",
+        "p": 85,
+        "q": 700,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "ЙОГЕКСОЛ-ЮФ розчин для ін’єкцій, 350 мг йоду/мл, по 50 мл у флаконах скляних; п…",
+        "p": 620,
+        "q": 3000,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "ЙОГЕКСОЛ-ЮФ розчин для ін’єкцій, 350 мг йоду/мл, по 100 мл у пляшках скляних, п…",
+        "p": 1150,
+        "q": 300,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "НАРДІН® МУЛЬТИДОЗ розчин для ін’єкцій 500 мг (50 000 анти-фактор Ха МО)/5 мл по…",
+        "p": 1550,
+        "q": 200,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33620000-2",
+        "d": "ГЕКОТОН® розчин для інфузій, по 200 мл у пляшках скляних",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "ГЕКОТОН® розчин для інфузій, по 400 мл у пляшках скляних",
+        "p": 400,
+        "q": 1920,
+        "u": "H87"
+      }
+    ],
+    "region": "sumy",
+    "sector": "healthcare",
+    "signed": "2026-04-23",
+    "supplier": "LLC \"Iuriia-Farm\"",
+    "supplierId": "30109129",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю \"Юрія-фарм\"",
+    "tenderId": "573fd2e43a8b43948922c2f6ddbb90ff",
+    "title": "General anti-infectives for systemic use, vaccines, antineoplastic and immunodulating agents",
+    "titleOriginal": "Гекотон розчин для інфузій 200 мл; Гекотон розчин для інфузій по 400 мл; Левофлоксацин розчин для інфузій, 5 мг/мл, 100 мл; Левофлоксацин розчин для інфузій, 5…",
+    "url": "https://prozorro.gov.ua/en/tender/573fd2e43a8b43948922c2f6ddbb90ff"
+  },
+  {
     "amount": 7660839,
     "buyer": "At Prykarpattiaoblenerho",
     "buyerId": "00131564",
@@ -240895,6 +243289,35 @@
     "url": "https://prozorro.gov.ua/en/tender/01738890c2544c7ab7340d4363b84c5d"
   },
   {
+    "amount": 57652473,
+    "buyer": "JSC \"Ukrtransnafta\"",
+    "buyerId": "31570412",
+    "buyerOriginal": "АКЦІОНЕРНЕ ТОВАРИСТВО \"УКРТРАНСНАФТА\"",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "43aa910781af4d13a9fd8ac40bcdedd8",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Послуги з інженерно-технічних заходів для захисту будівлі магістральної насосно…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-03-27",
+    "supplier": "LLC \" Enerhetychno - Dorozhnie Budivnytstvo \"",
+    "supplierId": "33757711",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \" ЕНЕРГЕТИЧНО - ДОРОЖНЄ БУДІВНИЦТВО \"",
+    "tenderId": "7e551231ff8d4fd883cb9938e636fbdd",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "«Інженерні та будівельні роботи» (код 45220000-5 за ДК 021:2015) (Послуги з інженерно-технічних заходів для захисту будівлі магістральної насосної станції №1 Г…",
+    "url": "https://prozorro.gov.ua/en/tender/7e551231ff8d4fd883cb9938e636fbdd"
+  },
+  {
     "amount": 47786090,
     "buyer": "JSC \"Ukrtransnafta\"",
     "buyerId": "31570412",
@@ -241099,6 +243522,35 @@
     "title": "Overhaul and refurbishment work",
     "titleOriginal": "Капітальний ремонт санвузлів навчального корпусу № 4 (забезпечення доступності маломобільних груп населення та забезпечення санітарних норм) Національного унів…",
     "url": "https://prozorro.gov.ua/en/tender/ebbee173e6144ab1aeee5b03a7564f4c"
+  },
+  {
+    "amount": 12282834,
+    "buyer": "JSC \"Ukrtransnafta\"",
+    "buyerId": "31570412",
+    "buyerOriginal": "АКЦІОНЕРНЕ ТОВАРИСТВО \"УКРТРАНСНАФТА\"",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "349aff7ba29c4ea3ba4bd2c902348057",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Послуги з інженерно-технічних заходів для захисту будівлі насосних агрегатів ГН…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-03-27",
+    "supplier": "LLC \" Enerhetychno - Dorozhnie Budivnytstvo \"",
+    "supplierId": "33757711",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \" ЕНЕРГЕТИЧНО - ДОРОЖНЄ БУДІВНИЦТВО \"",
+    "tenderId": "42b13900da0a45a19090b2cb672336dc",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "«Інженерні та будівельні роботи» (код 45220000-5 за ДК 021:2015) (Послуги з інженерно-технічних заходів для захисту будівлі насосних агрегатів ГНПС ГРЛВДС (екс…",
+    "url": "https://prozorro.gov.ua/en/tender/42b13900da0a45a19090b2cb672336dc"
   },
   {
     "amount": 11363520,
@@ -247057,7 +249509,7 @@
   },
   {
     "amount": 15119100,
-    "buyer": "Municipal Non-Profit Enterprise \"Bahatoprofilna Tsentralna Raionna Likarnia\" Slobidsko-Kulchiievetskoi Silskoi Rady Kamianets-Podilskoho Raionu Khmelnytskoi Oblasti",
+    "buyer": "Municipal Non-Profit Enterprise \"Bahatoprofilna Tsentralna Raionna Likarnia\" Slobidsko-Kulchiievetskoi Silskoi Rady Kamianets-Podilskoho Raionu Khmeln…",
     "buyerId": "02004829",
     "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"БАГАТОПРОФІЛЬНА ЦЕНТРАЛЬНА РАЙОННА ЛІКАРНЯ\" СЛОБІДСЬКО-КУЛЬЧІЄВЕЦЬКОЇ СІЛЬСЬКОЇ РАДИ КАМ'ЯНЕЦЬ-ПОДІЛЬСЬКОГО РАЙОНУ ХМЕЛЬН…",
     "cpv": "33180000-5",
@@ -253063,6 +255515,35 @@
     "title": "Petroleum and distillates",
     "titleOriginal": "Бензин А-95 (Євро 5), талон, Дизельне паливо (Євро 5), талон, Газ нафтовий скраплений, талон",
     "url": "https://prozorro.gov.ua/en/tender/a9c17964d0f84bc4a4e5473b045c776e"
+  },
+  {
+    "amount": 5266043,
+    "buyer": "JSC \"Ukpnafta\"",
+    "buyerId": "00135390",
+    "buyerOriginal": "АКЦІОНЕРНЕ ТОВАРИСТВО \"УКPНAФТА\"",
+    "cpv": "45220000-5",
+    "currency": "UAH",
+    "id": "e084b5e56a784bc49943335f75ee80a6",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45220000-5",
+        "d": "Реконструкція КЗП +++ з монтажем ємності Р-2/1 +++, Охтирський р-н, Сумська обл…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-03-03",
+    "supplier": "LLC \"Oriient Ltd\"",
+    "supplierId": "21118757",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ОРІЄНТ ЛТД\"",
+    "tenderId": "ede9882d49134dfa9b490595da2300af",
+    "title": "Engineering works and construction works",
+    "titleOriginal": "Реконструкція КЗП +++ з монтажем ємності Р-2/1 +++, Охтирський р-н, Сумська область",
+    "url": "https://prozorro.gov.ua/en/tender/ede9882d49134dfa9b490595da2300af"
   },
   {
     "amount": 59485366,
@@ -278568,6 +281049,35 @@
     "url": "https://prozorro.gov.ua/en/tender/0048e516dfae4e0ca7a33ca6a914f81a"
   },
   {
+    "amount": 6692595,
+    "buyer": "Municipal Enterprise Vykonavchoho Orhanu Kyivrady (Kyivskoi Miskoi Derzhavnoi Administratsii) \"Kyivteploenerho\"",
+    "buyerId": "40538421",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО ВИКОНАВЧОГО ОРГАНУ КИЇВРАДИ (КИЇВСЬКОЇ МІСЬКОЇ ДЕРЖАВНОЇ АДМІНІСТРАЦІЇ) \"КИЇВТЕПЛОЕНЕРГО\"",
+    "cpv": "45321000-3",
+    "currency": "UAH",
+    "id": "9a783c75b3f84b098f970fa424d3fc65",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45321000-3",
+        "d": "Ремонт *** обладнання ***, пошкодженої внаслідок військової агресії рф *** за а…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2026-01-30",
+    "supplier": "LLC «Promtekhmontazh Plius»",
+    "supplierId": "41515798",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ПРОМТЕХМОНТАЖ ПЛЮС»",
+    "tenderId": "103a14dc9229407caae88f9c7a4b3c91",
+    "title": "Thermal insulation work",
+    "titleOriginal": "Ремонт *** обладнання ***, пошкодженої внаслідок військової агресії рф *** за адресою: м. Київ, ***",
+    "url": "https://prozorro.gov.ua/en/tender/103a14dc9229407caae88f9c7a4b3c91"
+  },
+  {
     "amount": 6630140,
     "buyer": "Sumskyi Derzhavnyi Pedahohichnyi Universytet Imeni A.s. Makarenka",
     "buyerId": "02125510",
@@ -280338,7 +282848,7 @@
   },
   {
     "amount": 5860101,
-    "buyer": "Municipal Non-Profit Enterprise «Tsentr Pervynnoi Medyko-Sanitarnoi Dopomohy» Pidhorodnenskoi Miskoi Rady Dniprovskoho Raionu \nDnipropetrovskoi Oblasti \n",
+    "buyer": "Municipal Non-Profit Enterprise «Tsentr Pervynnoi Medyko-Sanitarnoi Dopomohy» Pidhorodnenskoi Miskoi Rady Dniprovskoho Raionu \nDnipropetrovskoi Oblasti…",
     "buyerId": "37865549",
     "buyerOriginal": "Комунальне некомерційне підприємство «Центр первинної медико-санітарної допомоги» Підгородненської міської ради Дніпровського району \nДніпропетровської області…",
     "cpv": "09310000-5",
@@ -280404,7 +282914,7 @@
   },
   {
     "amount": 5655787,
-    "buyer": "Municipal Non-Profit Enterprise «Kyivskyi Miskyi  Klinichnyi  Onkolohichnyi Tsentr» Vykonavchoho Orhanu Kyivskoi Miskoi Rady(Kyivska Miska Derzhavna Administratsiia).",
+    "buyer": "Municipal Non-Profit Enterprise «Kyivskyi Miskyi  Klinichnyi  Onkolohichnyi Tsentr» Vykonavchoho Orhanu Kyivskoi Miskoi Rady(Kyivska Miska Derzhavna Admi…",
     "buyerId": "13697965",
     "buyerOriginal": "Комунальне некомерційне підприємство «Київський міський  клінічний  онкологічний центр» Виконавчого органу Київської міської ради(Київська міська державна адмі…",
     "cpv": "33620000-2",
@@ -282839,6 +285349,35 @@
     "title": "Steam, hot water and associated products",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/dda166913dc649738668ff20f9410222"
+  },
+  {
+    "amount": 9895134,
+    "buyer": "Viddil Osvity, Kultury, Molodi Ta Sportu Smolinskoi Selyshchnoi Rady",
+    "buyerId": "41798621",
+    "buyerOriginal": "Відділ освіти, культури, молоді та спорту Смолінської селищної ради",
+    "cpv": "09320000-8",
+    "currency": "UAH",
+    "id": "3cdf93366c4e4a208d79a9442c063da6",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09320000-8",
+        "d": "Послуги з постачання теплової енергії ",
+        "p": 4599.7,
+        "q": 2073.22,
+        "u": "E11"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "energy",
+    "signed": "2026-01-27",
+    "supplier": "Municipal Enterprise Smolinskyi \"Dobrobut\"",
+    "supplierId": "33578429",
+    "supplierOriginal": "Комунальне підприємство Смолінський \"Добробут\"",
+    "tenderId": "c1fc9fd2374b4cea8b3da32ed6b21c48",
+    "title": "Steam, hot water and associated products",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/c1fc9fd2374b4cea8b3da32ed6b21c48"
   },
   {
     "amount": 9837433,
@@ -291227,6 +293766,43 @@
     "url": "https://prozorro.gov.ua/en/tender/c5bda743447e4bdcb56c1189e1e5fa11"
   },
   {
+    "amount": 6889533,
+    "buyer": "Komunalne Nekomertsiine  Pidpryiemstvo \"Kyivska Miska Klinichna Likarnia №3\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii)",
+    "buyerId": "05415958",
+    "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ  ПІДПРИЄМСТВО \"КИЇВСЬКА МІСЬКА КЛІНІЧНА ЛІКАРНЯ №3\" ВИКОНАВЧОГО ОРГАНУ КИЇВСЬКОЇ МІСЬКОЇ РАДИ (КИЇВСЬКОЇ МІСЬКОЇ ДЕРЖАВНОЇ АДМІНІСТРАЦІ…",
+    "cpv": "33620000-2",
+    "currency": "UAH",
+    "id": "0f1f73cacc064a01b2017dbd8f07cc19",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "АКТИЛІЗЕ® ліофілізат для розчину для інфузій 50 мг флакон",
+        "p": 16032.2617,
+        "q": 400,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "АЛЬБУНОРМ 25 % розчин для інфузій, 250 г/л; по 50 мл розчину у флаконі. По 1 фл…",
+        "p": 2159.25234,
+        "q": 12,
+        "u": "H87"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "healthcare",
+    "signed": "2026-01-19",
+    "supplier": "LLC \"Ametrin Fk\"",
+    "supplierId": "38218086",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АМЕТРІН ФК\"",
+    "tenderId": "2d0ee568286547f4a0df50fdcad6b25b",
+    "title": "Medicinal products for the blood, blood-forming organs and the cardiovascular system",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/2d0ee568286547f4a0df50fdcad6b25b"
+  },
+  {
     "amount": 6870986,
     "buyer": "Municipal Non-Profit Enterprise \"Vasylkivska Bahatoprofilna Likarnia Intensyvnoho Likuvannia\" Vasylkivskoi Miskoi Rady",
     "buyerId": "01994385",
@@ -294069,6 +296645,51 @@
     "title": "Steam, hot water and associated products",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/a657b36c5a5145eebde1d268d2dd32ed"
+  },
+  {
+    "amount": 8891974,
+    "buyer": "JSC \"Enerhetychna Kompaniia Ukrainy\"",
+    "buyerId": "32984271",
+    "buyerOriginal": "АКЦІОНЕРНЕ ТОВАРИСТВО \"ЕНЕРГЕТИЧНА КОМПАНІЯ УКРАЇНИ\"",
+    "cpv": "72268000-1",
+    "currency": "UAH",
+    "id": "980f170116564198b165fcc3671387b9",
+    "items": [
+      {
+        "c": "",
+        "cpv": "72268000-1",
+        "d": "Послуга користування Програмним забезпеченням (12 місяців)",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      },
+      {
+        "c": "",
+        "cpv": "72263000-6",
+        "d": "Послуга з первинного налаштування та підключення установки до Програмного забез…",
+        "p": null,
+        "q": 8250,
+        "u": "RH"
+      },
+      {
+        "c": "",
+        "cpv": "72262000-9",
+        "d": "Послуги з розробки додаткового функціоналу Програмного забезпечення",
+        "p": null,
+        "q": 1875,
+        "u": "RH"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "digital-it",
+    "signed": "2026-01-14",
+    "supplier": "LLC \"Disisoliushn\"",
+    "supplierId": "42765424",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ДІСІСОЛЮШН\"",
+    "tenderId": "04a94b8ef4c44985baf444a6bcb5bd7b",
+    "title": "Software supply services",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/04a94b8ef4c44985baf444a6bcb5bd7b"
   },
   {
     "amount": 6259044,
@@ -301249,6 +303870,35 @@
     "title": "Steam, hot water and associated products",
     "titleOriginal": "Теплова енергія код ДК 021:2015: 09320000-8 Пара, гаряча вода та пов’язана продукція (постачання теплової енергії)",
     "url": "https://prozorro.gov.ua/en/tender/02a754c7a89a484e84530265421995ed"
+  },
+  {
+    "amount": 10084360,
+    "buyer": "Municipal Non-Profit Enterprise \"Oblasnyi Medychnyi Spetsializovanyi Tsentr\" Zhytomyrskoi Oblasnoi Rady",
+    "buyerId": "01526394",
+    "buyerOriginal": "Комунальне некомерційне підприємство \"Обласний медичний спеціалізований центр\" Житомирської обласної ради",
+    "cpv": "09320000-8",
+    "currency": "UAH",
+    "id": "a86c13a43367479b88d0cecf1bb1f1a3",
+    "items": [
+      {
+        "c": "",
+        "cpv": "09320000-8",
+        "d": "Централізоване постачання теплової енергії",
+        "p": null,
+        "q": 3235.0388,
+        "u": "E11"
+      }
+    ],
+    "region": "zhytomyr",
+    "sector": "energy",
+    "signed": "2026-01-01",
+    "supplier": "LLC \"Teplomaks 2023\"",
+    "supplierId": "44931914",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ТЕПЛОМАКС 2023\"",
+    "tenderId": "797f31af4bc24c48980d78af6d181f3f",
+    "title": "Steam, hot water and associated products",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/797f31af4bc24c48980d78af6d181f3f"
   },
   {
     "amount": 9772128,
@@ -314708,6 +317358,139 @@
     "url": "https://prozorro.gov.ua/en/tender/8c4987f7876c4cc1b9a30ec1bf8584f9"
   },
   {
+    "amount": 45622228,
+    "buyer": "Municipal Non-Profit Enterprise \"Oblasna Klinichna Likarnia Ivano-Frankivskoi Oblasnoi Rady\"",
+    "buyerId": "01993150",
+    "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ОБЛАСНА КЛІНІЧНА ЛІКАРНЯ ІВАНО-ФРАНКІВСЬКОЇ ОБЛАСНОЇ РАДИ\"",
+    "cpv": "33181000-2",
+    "currency": "UAH",
+    "id": "0187e15cabae4cc887a26ecda5875fab",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": " Діалізатор низькопоточний POLYPURE® 14",
+        "p": 490,
+        "q": 1000,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Діалізатор середньопоточний POLYPURE® 14М",
+        "p": 870,
+        "q": 4400,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Діалізатор середньопоточний POLYPURE® 16М",
+        "p": 1006,
+        "q": 10996,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Діалізатор середньопоточний POLYPURE® 20М",
+        "p": 1045,
+        "q": 5108,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Діалізатор середньопоточний POLYPURE® 22М",
+        "p": 1067,
+        "q": 690,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": " Комплект кровопровідних магістралей для гемодіалізу AV/215 (для NIPRO Surdial…",
+        "p": 633,
+        "q": 22194,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "A.V. фістульна голка GA AVF 15G 1,8 мм AVF15Gx1”(1.8 x 25 mm) TC-15B",
+        "p": 41,
+        "q": 21594,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "A.V.Фістульна голка GA AVF 17G 1,5 мм AVF17Gx1\"(1,5x25mm) ТС-15В GA",
+        "p": 41,
+        "q": 600,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "A.V.Фістульна голка GA AVF 15G 1,8 мм AVF15Gx1\"(1,8x25mm) HTC-15R GA",
+        "p": 41,
+        "q": 21594,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "A.V.Фістульна голка GA AVF 17G 1,5 мм AVF17Gx1\"(1,5x25mm) HTC-15R GA",
+        "p": 41,
+        "q": 600,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Картридж для гемодіалізу BIO CARB G 750g",
+        "p": 374,
+        "q": 8230,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Концентрат діалізний А – компонент, тип 293",
+        "p": 60,
+        "q": 4000,
+        "u": "LTR"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Концентрат  діалізний  А – компонент, тип 761",
+        "p": 60,
+        "q": 28200,
+        "u": "LTR"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33181000-2",
+        "d": "Ультрафільтр CF-609N",
+        "p": 6350,
+        "q": 48,
+        "u": "H87"
+      }
+    ],
+    "region": "ivano-frankivsk",
+    "sector": "healthcare",
+    "signed": "2025-12-23",
+    "supplier": "LLC «Dialaif»",
+    "supplierId": "40340772",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю «Діалайф»",
+    "tenderId": "929d0b96d0034de4a5cb5b089e727236",
+    "title": "Renal support devices",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/929d0b96d0034de4a5cb5b089e727236"
+  },
+  {
     "amount": 40618116,
     "buyer": "Municipal Enterprise Vodoprovidno-Kanalizatsiinoho    Hospodarstva\"Vodokanal\" Starokostiantynivskoi Miskoi Rady",
     "buyerId": "02092644",
@@ -319632,6 +322415,427 @@
     "url": "https://prozorro.gov.ua/en/tender/553094b8338546ff8b2e7f5849b0641d"
   },
   {
+    "amount": 17630220,
+    "buyer": "Municipal Non-Profit Enterprise \"Oblasna Klinichna Likarnia Ivano-Frankivskoi Oblasnoi Rady\"",
+    "buyerId": "01993150",
+    "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ ПІДПРИЄМСТВО \"ОБЛАСНА КЛІНІЧНА ЛІКАРНЯ ІВАНО-ФРАНКІВСЬКОЇ ОБЛАСНОЇ РАДИ\"",
+    "cpv": "33650000-1",
+    "currency": "UAH",
+    "id": "9896e1d19f3f4c9ab819795d00010eee",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "33650000-1",
+        "d": "АЗИТРОМІЦИН-АСТРАФАРМ капсули по 500 мг, №3",
+        "p": 40,
+        "q": 75,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33660000-4",
+        "d": "ФРЕЙМ® таблетки по 10 мг, по 10 таблеток у блістері, по 3 блістери в пачці",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33660000-4",
+        "d": "ФРЕЙМ® таблетки по 15 мг, по 10 таблеток у блістері, по 3 блістери в пачці",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33630000-5",
+        "d": "Алопуринол табл. 100мг №50",
+        "p": 1,
+        "q": 1500,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33630000-5",
+        "d": "Алопуринол-КВ таблетки по 300 мг №30",
+        "p": 3,
+        "q": 300,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33660000-4",
+        "d": "Амітриптилін таблетки вкриті оболонкою по 25 мг №50",
+        "p": 0.5,
+        "q": 750,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "АРИТМІЛ розчин для ін'єкцій, 50 мг/мл по 3 мл в ампулі, по 5 ампул у касеті, по…",
+        "p": 13,
+        "q": 750,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "Амлодіпин-Астрафарм таблетки по 5 мг  №30",
+        "p": 0.8,
+        "q": 1500,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "Амлодіпин-Астрафарм табл. 10мг №30",
+        "p": 1,
+        "q": 510,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33650000-1",
+        "d": "МЕДОКЛАВ® таблетки, вкриті плівковою оболонкою, 875 мг/125 мг №14",
+        "p": 19,
+        "q": 3500,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33650000-1",
+        "d": "МЕДОКЛАВ порошок для розчину для ін’єкцій або інфузій 1 г/ 0,2 г у флаконах №10",
+        "p": 99,
+        "q": 12500,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33630000-5",
+        "d": "Інтубан, р-н д/ін’єкцій 10 мг/мл, амп. 5 мл № 5",
+        "p": 90,
+        "q": 5000,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33630000-5",
+        "d": "Інтубан, р-н д/ін’єкцій 10 мг/мл, амп. 2,5 мл № 5",
+        "p": 64,
+        "q": 4765,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "Атропіну сульфат, флакони 1% р-ну 5 мл,  ДНЦЛС",
+        "p": 6,
+        "q": 1,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33630000-5",
+        "d": "Кардісейв таблетки вкриті плівковою оболонкою по 75 мг №50",
+        "p": 1,
+        "q": 2500,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33630000-5",
+        "d": "АЦЕКОР КАРДІОтаблетки кишковорозчинні по 100 мг №100",
+        "p": 1,
+        "q": 1500,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "Бісопрол таблетки по 2.5 мг №50",
+        "p": 1,
+        "q": 1500,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "Бісопрол табл. 5мг N30 (10х3)",
+        "p": 0.9,
+        "q": 2010,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "Бісопрол табл. 10мг N30 (10х3)",
+        "p": 1,
+        "q": 510,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33660000-4",
+        "d": "Депакін Хроно табл. в / об. пролонг.дії 300мг N100",
+        "p": 11,
+        "q": 1000,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33660000-4",
+        "d": "ДЕПАКІН ХРОНО® 500 МГ таблетки, вкриті оболонкою, пролонгованої дії по 500 мг №…",
+        "p": 16,
+        "q": 3000,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33620000-2",
+        "d": "ВАРФАРИН-ФС таблетки по 2,5 мг, по 10 таблеток у блістері, по 10 блістерів у па…",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33650000-1",
+        "d": "ВАЛАВІР® таблетки, вкриті оболонкою, по 500 мг по 6 таблеток у блістері, по 7 б…",
+        "p": 19,
+        "q": 84,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "Вода для ін'єкцій по 5мл №10, розчинник для парентерального застосування",
+        "p": 3,
+        "q": 1500,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33610000-9",
+        "d": "Вугілля активоване таблетки по 250 мг №10",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33660000-4",
+        "d": "ГАЛОПРИЛ розчин для ін'єкцій, 5 мг/мл, по 1 мл в ампулі, по 10 ампул у коробці…",
+        "p": 16,
+        "q": 250,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33650000-1",
+        "d": "Гентаміцину сульфат амп.40 мг / мл 2 мл N10",
+        "p": 7,
+        "q": 750,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33640000-8",
+        "d": "ГІДРОКОРТИЗОНУ АЦЕТАТ суспензія для ін`єкцій 2,5% по 2 мл в ампулах № 10",
+        "p": 27,
+        "q": 1500,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "НІТРОГЛІЦЕРИН концентрат для розчину для інфузій, 10 мг/мл,по 2 мл в ампулі, по…",
+        "p": 30,
+        "q": 500,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33690000-3",
+        "d": "Глюкоза р-н д / ін 40% 20мл N10 ",
+        "p": 13,
+        "q": 1000,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33610000-9",
+        "d": "ФОРКСІГА таблетки, вкриті плівковою оболонкою, по 10 мг; по 10 таблеток у бліст…",
+        "p": 27,
+        "q": 750,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33640000-8",
+        "d": "РАФТ розчин для ін`єкцій, 4 мг/мл по 1 мл в ампулі №10",
+        "p": 8,
+        "q": 35000,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33640000-8",
+        "d": "Дексаметазон, таб. 0,5 мг по 10 таб. в блістері, по 5 блістерів у пачці",
+        "p": 0.8,
+        "q": 30,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33640000-8",
+        "d": "УРОПРЕС® спрей назальний, 0,1 мг/мл по 5 мл у флаконі; по 1 флакону в пачці з к…",
+        "p": 1177,
+        "q": 1,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33650000-1",
+        "d": "Доксициклін капс. 100мг №10",
+        "p": 4,
+        "q": 500,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33610000-9",
+        "d": "Нохшаверин \"ОЗ\", р-н д/ін, 20 мг/мл по 2 мл в амп №5",
+        "p": 7,
+        "q": 3750,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "Еналаприл таблетки по 5 мг №30",
+        "p": 0.5,
+        "q": 5010,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "Еналаприл-Астрафарм таблетки по 10 мг №90",
+        "p": 0.8,
+        "q": 6030,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "Еналаприл-Астрафарм таблетки по 20 мг №90",
+        "p": 1,
+        "q": 1530,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "АДРЕНАЛІН-ЗДОРОВ`Я розчин для ін`єкцій 1,82 мг/мл по 1 мл в ампулах № 10",
+        "p": 10,
+        "q": 4000,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33660000-4",
+        "d": "МЕДОПРАМ табл. 10 мг №30",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33660000-4",
+        "d": "МЕДОПРАМ табл. 20 мг №30",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33650000-1",
+        "d": "Іміпенем/Циластатин-Віста пор. д/п р-ну д/інф. 500мг/500мг фл. №10",
+        "p": 313,
+        "q": 1500,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33620000-2",
+        "d": "КАПТОПРИЛ таблетки по 25 мг, по 10 таблеток у блістері, по 2 або по 6 блістерів…",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33660000-4",
+        "d": "Карбамазепін-Здоров'я таблетки по 200 мг №20",
+        "p": 2,
+        "q": 1000,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33620000-2",
+        "d": "Корвазан таблетки вкриті плівковою оболонкою по 12,5 №30",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "",
+        "cpv": "33620000-2",
+        "d": "Корвазан таблетки вкриті плівковою оболонкою по 25 мг №30",
+        "p": null,
+        "q": 0,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33660000-4",
+        "d": "КВЕТИКСОЛ таблетки, вкриті плівковою оболонкою, по 25 мг по 10 таблеток у бліст…",
+        "p": 12,
+        "q": 2430,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33660000-4",
+        "d": "КВЕТИКСОЛ XR таблетки пролонгованої дії 50 мг №30",
+        "p": 6,
+        "q": 180,
+        "u": "H87"
+      },
+      {
+        "c": "UAH",
+        "cpv": "33660000-4",
+        "d": "КВЕТИКСОЛ таблетки, вкриті плівковою оболонкою, по 100 мг по 10 таблеток у бліс…",
+        "p": 21,
+        "q": 900,
+        "u": "H87"
+      }
+    ],
+    "region": "ivano-frankivsk",
+    "sector": "healthcare",
+    "signed": "2025-12-17",
+    "supplier": "LLC \"Podorozhnyk Stanislav\"",
+    "supplierId": "40822312",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ПОДОРОЖНИК СТАНІСЛАВ\"",
+    "tenderId": "a3197e0433fc4a19b85aff4a833667b0",
+    "title": "General anti-infectives for systemic use, vaccines, antineoplastic and immunodulating agents",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/a3197e0433fc4a19b85aff4a833667b0"
+  },
+  {
     "amount": 14322608,
     "buyer": "Okvpth  \"Lubnyteploenerho\"",
     "buyerId": "05541083",
@@ -320744,6 +323948,35 @@
     "title": "Electricity",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/3926c436b4b0496c9c2503a2db337c56"
+  },
+  {
+    "amount": 5874610,
+    "buyer": "Holovne Upravlinnia Natsionalnoi Politsii U Lvivskii Oblasti",
+    "buyerId": "40108833",
+    "buyerOriginal": "Головне управління Національної поліції у Львівській області",
+    "cpv": "45450000-6",
+    "currency": "UAH",
+    "id": "7228da8aa4f743d69e75b93f02f97954",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45450000-6",
+        "d": "Поточний ремонт адмінприміщень ГУНП у Львівській області за адресою: вул. Будзи…",
+        "p": null,
+        "q": 1,
+        "u": "E48"
+      }
+    ],
+    "region": "lviv",
+    "sector": "housing-construction",
+    "signed": "2025-12-16",
+    "supplier": "LLC \"Tekhnichna Kompaniia\"",
+    "supplierId": "24530984",
+    "supplierOriginal": "ТОВ \"ТЕХНІЧНА КОМПАНІЯ\"",
+    "tenderId": "f6bbbbf693ff460c94cb15289d7c3c77",
+    "title": "Other building completion work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/f6bbbbf693ff460c94cb15289d7c3c77"
   },
   {
     "amount": 5821286,
@@ -322983,6 +326216,35 @@
     "title": "Electricity",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/8fedbb0a6ea14c96b368949b691cde39"
+  },
+  {
+    "amount": 5528369,
+    "buyer": "Municipal Non-Profit Enterprise Kovelske Miskraionne Terytorialne Medychne Obiednannia Kovelskoi Miskoi Rady Volynskoi Oblasti",
+    "buyerId": "01982940",
+    "buyerOriginal": "Комунальне некомерційне підприємство Ковельське міськрайонне територіальне медичне об'єднання Ковельської міської ради Волинської області",
+    "cpv": "33620000-2",
+    "currency": "UAH",
+    "id": "90467f6ca9e94fe486b7faada5e7d325",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "33620000-2",
+        "d": "АКТИЛІЗЕ® ліофілізат для розчину для інфузій 50 мг флакон",
+        "p": 14762,
+        "q": 350,
+        "u": "H87"
+      }
+    ],
+    "region": "volyn",
+    "sector": "healthcare",
+    "signed": "2025-12-10",
+    "supplier": "LLC \"Venta. Ltd\"",
+    "supplierId": "21947206",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ВЕНТА. ЛТД\"",
+    "tenderId": "c5ff8e7327c54181b67af9368e621f0b",
+    "title": "Medicinal products for the blood, blood-forming organs and the cardiovascular system",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/c5ff8e7327c54181b67af9368e621f0b"
   },
   {
     "amount": 134840748,
@@ -327480,7 +330742,7 @@
   },
   {
     "amount": 89998000,
-    "buyer": "Komunalne Nekomertsiine  Pidpryiemstvo \"Kyivska Miska Klinichna Likarnia №3\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii)",
+    "buyer": "Komunalne Nekomertsiine  Pidpryiemstvo \"Kyivska Miska Klinichna Likarnia №3\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsi…",
     "buyerId": "05415958",
     "buyerOriginal": "КОМУНАЛЬНЕ НЕКОМЕРЦІЙНЕ  ПІДПРИЄМСТВО \"КИЇВСЬКА МІСЬКА КЛІНІЧНА ЛІКАРНЯ №3\" ВИКОНАВЧОГО ОРГАНУ КИЇВСЬКОЇ МІСЬКОЇ РАДИ (КИЇВСЬКОЇ МІСЬКОЇ ДЕРЖАВНОЇ АДМІНІСТРАЦІ…",
     "cpv": "33160000-9",
@@ -333118,6 +336380,34 @@
     "url": "https://prozorro.gov.ua/en/tender/89e3f769675f43bfaacca3b93a05c5d3"
   },
   {
+    "amount": 11952000,
+    "buyer": "At \"Ukrhazvydobuvannia\"",
+    "buyerId": "30019775",
+    "buyerOriginal": "АТ \"УКРГАЗВИДОБУВАННЯ\"",
+    "cpv": "72260000-5",
+    "currency": "UAH",
+    "id": "ba84b81f63544ac383b626d08925a3ab",
+    "items": [
+      {
+        "c": "",
+        "cpv": "72260000-5",
+        "d": "Послуги з  надання інформаційно-консультативної та технічної підтримку програмн…",
+        "p": null,
+        "q": 16,
+        "u": "E48"
+      }
+    ],
+    "sector": "digital-it",
+    "signed": "2025-10-15",
+    "supplier": "LLC \"Navikom Plius\"",
+    "supplierId": "33563522",
+    "supplierOriginal": "ТОВ \"НАВІКОМ ПЛЮС\"",
+    "tenderId": "9a58091abf154b49803e136537deb761",
+    "title": "Software-related services",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/9a58091abf154b49803e136537deb761"
+  },
+  {
     "amount": 6399000,
     "buyer": "Viddil Osvity, Kultury, Molodi Ta Sportu Khrystynivskoi Miskoi Rady",
     "buyerId": "43922034",
@@ -335660,6 +338950,35 @@
     "title": "Supervision of building work",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/ebdc744edf924eadadf91ef576604706"
+  },
+  {
+    "amount": 34215527,
+    "buyer": "Municipal Non-Profit Enterprise \"Klinichnyi Zaklad Z Nadannia Psykhiatrychnoi Dopomohy \"Psykhiatriia\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii)",
+    "buyerId": "01994072",
+    "buyerOriginal": "Комунальне некомерційне підприємство \"Клінічний заклад з надання психіатричної допомоги \"ПСИХІАТРІЯ\" виконавчого органу Київської міської ради (Київської міськ…",
+    "cpv": "45450000-6",
+    "currency": "UAH",
+    "id": "28ccc8ae13394717ba5ca61cc39ba094",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45450000-6",
+        "d": "\"Капітальний ремонт частин корпусів (ремонт покрівель): лікувального корпусу №1…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "housing-construction",
+    "signed": "2025-09-17",
+    "supplier": "LLC \"Ukrainskyi Vyrobnycho-Budivelnyi Alians \"Tsentr\"",
+    "supplierId": "34280208",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"УКРАЇНСЬКИЙ ВИРОБНИЧО-БУДІВЕЛЬНИЙ АЛЬЯНС \"ЦЕНТР\"",
+    "tenderId": "5e073d0b602249808af695e7a456e61c",
+    "title": "Other building completion work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/5e073d0b602249808af695e7a456e61c"
   },
   {
     "amount": 29240929,
@@ -341059,6 +344378,35 @@
     "url": "https://prozorro.gov.ua/en/tender/81059f86a54d4b38af7c1d7a874d18d0"
   },
   {
+    "amount": 33538800,
+    "buyer": "PJSC \"Ukpnafta\"",
+    "buyerId": "00135390",
+    "buyerOriginal": "ПУБЛІЧНЕ АКЦІОНЕРНЕ ТОВАРИСТВО \"УКPНAФТА\"",
+    "cpv": "45230000-8",
+    "currency": "UAH",
+    "id": "df15c821665d41cd90ad1a6e3b06a1be",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45230000-8",
+        "d": "Капітальний ремонт нафтопроводу +++, Надвірнянська міська рада, Пасічнянська сі…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2025-07-22",
+    "supplier": "LLC \"Nvp Servisbudmontazh\"",
+    "supplierId": "41488251",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НВП СЕРВІСБУДМОНТАЖ\"",
+    "tenderId": "7f4fb7418fec41bb96610e1b7a0c4968",
+    "title": "Construction work for pipelines, communication and power lines, for highways, roads, airfields and railways; flatwork",
+    "titleOriginal": "Капітальний ремонт нафтопроводу +++, Надвірнянська міська рада, Пасічнянська сільська рада, Івано-Франківська область +++,  (II – черга «залишок робіт»)",
+    "url": "https://prozorro.gov.ua/en/tender/7f4fb7418fec41bb96610e1b7a0c4968"
+  },
+  {
     "amount": 6985795,
     "buyer": "State Enterprise \"Medychni Zakupivli Ukrainy\"",
     "buyerId": "42574629",
@@ -344555,6 +347903,35 @@
     "url": "https://prozorro.gov.ua/en/tender/05df88bae0c644b492f219b1720e7149"
   },
   {
+    "amount": 9157752,
+    "buyer": "PrJSC \"Natsionalna Enerhetychna Kompaniia \"Ukrenerho\"",
+    "buyerId": "00100227",
+    "buyerOriginal": "ПРИВАТНЕ АКЦІОНЕРНЕ ТОВАРИСТВО \"НАЦІОНАЛЬНА ЕНЕРГЕТИЧНА КОМПАНІЯ \"УКРЕНЕРГО\"",
+    "cpv": "71320000-7",
+    "currency": "UAH",
+    "id": "d35450bc5396410ba9651ecb7213846a",
+    "items": [
+      {
+        "c": "",
+        "cpv": "71320000-7",
+        "d": "Проектування: Реконструкція кабельних ліній зв’язку ПС 330 кВ «Поляна» – ОПП6 О…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2025-05-30",
+    "supplier": "LLC \"Naukovo-Tekhnichnyi Tsentr Elektroenerhetyky \"Ukrsilenerhoproekt\"",
+    "supplierId": "39274377",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"НАУКОВО-ТЕХНІЧНИЙ ЦЕНТР ЕЛЕКТРОЕНЕРГЕТИКИ \"УКРСІЛЬЕНЕРГОПРОЕКТ\"",
+    "tenderId": "e70468938013408cbccdd0de42e6748f",
+    "title": "Engineering design services",
+    "titleOriginal": "Проектування: Реконструкція кабельних ліній зв’язку ПС 330 кВ «Поляна» – ОПП6 Олександрія – ПС 750 кВ «Дніпровська», ПС 330 кВ «Першотравнева» - ПС 750 кВ «Дні…",
+    "url": "https://prozorro.gov.ua/en/tender/e70468938013408cbccdd0de42e6748f"
+  },
+  {
     "amount": 543158374,
     "buyer": "State Institution \"Naukovo-Praktychnyi Medychnyi Tsentr Dytiachoi Kardiolohii Ta Kardiokhirurhii Ministerstva Okhorony Zdorovia Ukrainy\"",
     "buyerId": "26385055",
@@ -346522,6 +349899,35 @@
     "title": "Other building completion work",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/c971be36bc7441f3857f9935484722b9"
+  },
+  {
+    "amount": 28916424,
+    "buyer": "PrJSC \"Natsionalna Enerhetychna Kompaniia \"Ukrenerho\"",
+    "buyerId": "00100227",
+    "buyerOriginal": "ПРИВАТНЕ АКЦІОНЕРНЕ ТОВАРИСТВО \"НАЦІОНАЛЬНА ЕНЕРГЕТИЧНА КОМПАНІЯ \"УКРЕНЕРГО\"",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "3369378d86e04c58aef7341abd2bd9a4",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "Комплекс непередбачуваних робіт з відновлення ВРП 330 кВ на підстанції Рівненсь…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2025-04-09",
+    "supplier": "LLC «Eds-Pidstantsiia»",
+    "supplierId": "42914860",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ЕДС-ПІДСТАНЦІЯ»",
+    "tenderId": "bcc35055429b4566866c6c937bcb172d",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "Комплекс непередбачуваних робіт з відновлення ВРП 330 кВ на підстанції Рівненського РЦОМ з комплектацією необхідним обладнанням та матеріалами 45453000-7 Капіт…",
+    "url": "https://prozorro.gov.ua/en/tender/bcc35055429b4566866c6c937bcb172d"
   },
   {
     "amount": 53507866,
@@ -355640,6 +359046,59 @@
     "url": "https://prozorro.gov.ua/en/tender/ca821187053642489660894c905b8f7f"
   },
   {
+    "amount": 22265388,
+    "buyer": "State Enterprise \"Medychni Zakupivli Ukrainy\"",
+    "buyerId": "42574629",
+    "buyerOriginal": "ДЕРЖАВНЕ ПІДПРИЄМСТВО \"МЕДИЧНІ ЗАКУПІВЛІ УКРАЇНИ\"",
+    "cpv": "33652100-6",
+    "currency": "UAH",
+    "id": "ec5aacdecd304339b00c73f8645ba580",
+    "items": [
+      {
+        "c": "",
+        "cpv": "33652100-6",
+        "d": "Іматиніб 100 мг",
+        "p": null,
+        "q": 12140,
+        "u": "E50"
+      },
+      {
+        "c": "",
+        "cpv": "33652100-6",
+        "d": "Іматиніб 400 мг",
+        "p": null,
+        "q": 12120,
+        "u": "E50"
+      },
+      {
+        "c": "",
+        "cpv": "33652100-6",
+        "d": "Іматиніб 100 мг",
+        "p": null,
+        "q": 1345280,
+        "u": "E50"
+      },
+      {
+        "c": "",
+        "cpv": "33652100-6",
+        "d": "Іматиніб 400 мг",
+        "p": null,
+        "q": 750900,
+        "u": "E50"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "healthcare",
+    "signed": "2024-06-14",
+    "supplier": "LLC «Diatom»",
+    "supplierId": "38737616",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю «ДІАТОМ»",
+    "tenderId": "97f2e9ef0faf4581a749d635b70d6c43",
+    "title": "Antineoplastic agents",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/97f2e9ef0faf4581a749d635b70d6c43"
+  },
+  {
     "amount": 30561660,
     "buyer": "Municipal Non-Profit Enterprise \"Kyivska Miska Klinichna Likarnia №7\" Vykonavchoho Orhanu Kyivskoi Miskoi Rady (Kyivskoi Miskoi Derzhavnoi Administratsii)",
     "buyerId": "05494840",
@@ -360827,6 +364286,35 @@
     "url": "https://prozorro.gov.ua/en/tender/e39eba51df8d49539c796b53e745dfca"
   },
   {
+    "amount": 17932107,
+    "buyer": "Departament Dorozhnoho Hospodarstva Lvivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "43493483",
+    "buyerOriginal": "Департамент дорожнього господарства Львівської обласної державної адміністрації",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "6940259b805c4f86a70f3f6780b57e2b",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "Капітальний ремонт автомобільної дороги загального користування місцевого значе…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2023-06-16",
+    "supplier": "LLC \"Shliakhovyk-T\"",
+    "supplierId": "42844920",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю \"ШЛЯХОВИК-Т\"",
+    "tenderId": "271fd3d674a04ed09965c14a74659270",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/271fd3d674a04ed09965c14a74659270"
+  },
+  {
     "amount": 20141284,
     "buyer": "Viddil Osvity Iavorivskoi Miskoi Rady Lvivskoi Oblasti",
     "buyerId": "44069297",
@@ -361063,6 +364551,35 @@
     "title": "Road-repair works",
     "titleOriginal": "Поточний ремонт автомобільної дороги загального користування місцевого значення О-211539 Нова Водолага – Медведівка – Соснівка - Наталине км 31+400 – км 33+735…",
     "url": "https://prozorro.gov.ua/en/tender/b86d2f137a4a4f45a7c93d8ce6d47486"
+  },
+  {
+    "amount": 65844899,
+    "buyer": "Departament Dorozhnoho Hospodarstva Lvivskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "43493483",
+    "buyerOriginal": "Департамент дорожнього господарства Львівської обласної державної адміністрації",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "e337722a02c444189c6fbb05c3505c41",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "Капітальний ремонт автомобільної дороги загального користування місцевого значе…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "lviv",
+    "sector": "housing-construction",
+    "signed": "2023-05-23",
+    "supplier": "LLC \"Shliakhovyk-T\"",
+    "supplierId": "42844920",
+    "supplierOriginal": "Товариство з обмеженою відповідальністю \"ШЛЯХОВИК-Т\"",
+    "tenderId": "f1c682054a444f03aa9ab5efd2186118",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/f1c682054a444f03aa9ab5efd2186118"
   },
   {
     "amount": 23004576,
@@ -362563,6 +366080,34 @@
     "title": "Restructuring work",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/7131b07e4d714ed5bdcc1710bb2e9f5f"
+  },
+  {
+    "amount": 65109614,
+    "buyer": "PrJSC \"Natsionalna Enerhetychna Kompaniia \"Ukrenerho\"",
+    "buyerId": "00100227",
+    "buyerOriginal": "ПРИВАТНЕ АКЦІОНЕРНЕ ТОВАРИСТВО \"НАЦІОНАЛЬНА ЕНЕРГЕТИЧНА КОМПАНІЯ \"УКРЕНЕРГО\"",
+    "cpv": "71320000-7",
+    "currency": "UAH",
+    "id": "60a0a79f2d324eb1b7d9a8a4e4d62275",
+    "items": [
+      {
+        "c": "",
+        "cpv": "71320000-7",
+        "d": "ДСТУ Б.Д.1.1-1:2013 Проектування об’єкту «Нове будівництво ЛЕП 750 кВ Каховська…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "sector": "housing-construction",
+    "signed": "2022-02-14",
+    "supplier": "LLC \"Soiuzenerhoproekt\"",
+    "supplierId": "35588575",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"СОЮЗЕНЕРГОПРОЕКТ\"",
+    "tenderId": "2b9864b40e16493f90c47cdd00910aab",
+    "title": "Engineering design services",
+    "titleOriginal": "ДСТУ Б.Д.1.1-1:2013 Проектування об’єкту «Нове будівництво ЛЕП 750 кВ Каховська - Приморська з ПС 750 кВ «Приморська» та заходами ПЛ 330 кВ, (інв. № новий) Хер…",
+    "url": "https://prozorro.gov.ua/en/tender/2b9864b40e16493f90c47cdd00910aab"
   },
   {
     "amount": 209861534,
@@ -365941,6 +369486,333 @@
     "url": "https://prozorro.gov.ua/en/tender/ca42675bb08b49a29db614f4f0bcf5cb"
   },
   {
+    "amount": 36999993,
+    "buyer": "Mukachivske Miske Municipal Enterprise \"Mukachivvodokanal\"",
+    "buyerId": "03344556",
+    "buyerOriginal": "МУКАЧІВСЬКЕ МІСЬКЕ КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"МУКАЧІВВОДОКАНАЛ\"",
+    "cpv": "90410000-4",
+    "currency": "UAH",
+    "id": "c25ae0132f7a458098bc02239ef175bd",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "90410000-4",
+        "d": "Послуги з централізованого водовідведення (ДК 021:2015 90410000 – 4 – Послуги з…",
+        "p": 0,
+        "q": 3696303,
+        "u": "MTQ"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "water-municipal",
+    "signed": "2021-01-11",
+    "supplier": "Municipal Enterprise \"Miskvodokanal\" Mukachivskoi Miskoi Rady",
+    "supplierId": "41536514",
+    "supplierOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"МІСЬКВОДОКАНАЛ\" МУКАЧІВСЬКОЇ МІСЬКОЇ РАДИ",
+    "tenderId": "0aef5ae94a6b43d7b4a9427d7d629a04",
+    "title": "Sewage removal services",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/0aef5ae94a6b43d7b4a9427d7d629a04"
+  },
+  {
+    "amount": 5847000,
+    "buyer": "Mkp \"Chernivtsiteplokomunenerho\"",
+    "buyerId": "34519280",
+    "buyerOriginal": "МКП \"Чернівцітеплокомуненерго\"",
+    "cpv": "65100000-4",
+    "currency": "UAH",
+    "id": "2f8a53a48db549bf9794926802a8361f",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "65100000-4",
+        "d": "Водопостачання",
+        "p": 0,
+        "q": 250000,
+        "u": "MTQ"
+      },
+      {
+        "c": "UAH",
+        "cpv": "65100000-4",
+        "d": "Водовідведення",
+        "p": 0,
+        "q": 250000,
+        "u": "MTQ"
+      }
+    ],
+    "region": "chernivtsi",
+    "sector": "water-municipal",
+    "signed": "2021-01-11",
+    "supplier": "Municipal Enterprise \"Chernivtsivodokanal\"",
+    "supplierId": "03361780",
+    "supplierOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ЧЕРНІВЦІВОДОКАНАЛ\"",
+    "tenderId": "e8d3f00ffbf248fbaa29217821516418",
+    "title": "Water distribution and related services",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/e8d3f00ffbf248fbaa29217821516418"
+  },
+  {
+    "amount": 63466459,
+    "buyer": "Municipal Enterprise \"Teplovodokanal\" Enerhodarskoi Miskoi Rady",
+    "buyerId": "42346158",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"ТЕПЛОВОДОКАНАЛ\" ЕНЕРГОДАРСЬКОЇ МІСЬКОЇ РАДИ",
+    "cpv": "09320000-8",
+    "currency": "UAH",
+    "id": "0ca2b56d4717443bb23715c07ce828d2",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09320000-8",
+        "d": "ДК 021:2015: 09320000-8 — Пара, гаряча вода та пов’язана продукція (теплова ене…",
+        "p": 0,
+        "q": 389403,
+        "u": "E11"
+      }
+    ],
+    "region": "zaporizhzhia",
+    "sector": "energy",
+    "signed": "2020-12-30",
+    "supplier": "Vidokremlenyi Pidrozdil \"Zaporizka Atomna Elektrychna Stantsiia\" Derzhavnoho Pidpryiemstva \"Natsionalna Atomna Enerhoheneruiucha Kompaniia \"Enerhoatom\"",
+    "supplierId": "19355964",
+    "supplierOriginal": "ВІДОКРЕМЛЕНИЙ ПІДРОЗДІЛ \"ЗАПОРІЗЬКА АТОМНА ЕЛЕКТРИЧНА СТАНЦІЯ\" ДЕРЖАВНОГО ПІДПРИЄМСТВА \"НАЦІОНАЛЬНА АТОМНА ЕНЕРГОГЕНЕРУЮЧА КОМПАНІЯ \"ЕНЕРГОАТОМ\"",
+    "tenderId": "ecbdef255d514ec8b6375622826c4b5d",
+    "title": "Steam, hot water and associated products",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/ecbdef255d514ec8b6375622826c4b5d"
+  },
+  {
+    "amount": 47538400,
+    "buyer": "At \"Oshchadbank\"",
+    "buyerId": "00032129",
+    "buyerOriginal": "АТ \"Ощадбанк\"",
+    "cpv": "72315000-6",
+    "currency": "UAH",
+    "id": "1ee5227ff29a4c89a51f809a9bae2973",
+    "items": [
+      {
+        "c": "",
+        "cpv": "72315000-6",
+        "d": "Лот 1 – мережа центрального апарату та філій – обласних управлінь АТ «Ощадбанк»",
+        "p": null,
+        "q": 3332,
+        "u": "name"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "digital-it",
+    "signed": "2020-12-30",
+    "supplier": "LLC \"Akkordhrup\"",
+    "supplierId": "37313183",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АККОРДГРУП\"",
+    "tenderId": "29cdb19d020b493397d0eaf3639dffa1",
+    "title": "Data network management and support services",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/29cdb19d020b493397d0eaf3639dffa1"
+  },
+  {
+    "amount": 39959795,
+    "buyer": "Municipal Enterprise \"Bakhmut-Voda\"",
+    "buyerId": "35298787",
+    "buyerOriginal": "Комунальне підприємство \"БАХМУТ-ВОДА\"",
+    "cpv": "65111000-4",
+    "currency": "UAH",
+    "id": "2b7cfe1abfbf4f37b6ae15315c8b2a45",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "65111000-4",
+        "d": "ДК 021:2015 65111000-4 Розподіл питної води",
+        "p": 0,
+        "q": 6391.522,
+        "u": "R9"
+      }
+    ],
+    "region": "donetsk",
+    "sector": "water-municipal",
+    "signed": "2020-12-30",
+    "supplier": "Municipal Enterprise \"Kompaniia \"Voda Donbasu\"",
+    "supplierId": "00191678",
+    "supplierOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"КОМПАНІЯ \"ВОДА ДОНБАСУ\"",
+    "tenderId": "96198dfb3b8642c48c704ffe86eedaac",
+    "title": "Drinking-water distribution",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/96198dfb3b8642c48c704ffe86eedaac"
+  },
+  {
+    "amount": 23560400,
+    "buyer": "At \"Oshchadbank\"",
+    "buyerId": "00032129",
+    "buyerOriginal": "АТ \"Ощадбанк\"",
+    "cpv": "32420000-3",
+    "currency": "UAH",
+    "id": "bd0ba256db844c7592be13e1269e4792",
+    "items": [
+      {
+        "c": "",
+        "cpv": "32420000-3",
+        "d": "апаратно-програмний комплекс для системи балансування мережевого навантаження…",
+        "p": null,
+        "q": 24,
+        "u": "name"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "digital-it",
+    "signed": "2020-12-30",
+    "supplier": "LLC \"Korporatyvni Biznes Systemy\"",
+    "supplierId": "35301946",
+    "supplierOriginal": "ТОВ \"КОРПОРАТИВНІ БІЗНЕС СИСТЕМИ\"",
+    "tenderId": "1bf6b8d2c61840b08bde77df1320ee1b",
+    "title": "Network equipment",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/1bf6b8d2c61840b08bde77df1320ee1b"
+  },
+  {
+    "amount": 8104850,
+    "buyer": "At \"Oshchadbank\"",
+    "buyerId": "00032129",
+    "buyerOriginal": "АТ \"Ощадбанк\"",
+    "cpv": "72315000-6",
+    "currency": "UAH",
+    "id": "4db51adb31b94f878db107f775979b6e",
+    "items": [
+      {
+        "c": "",
+        "cpv": "72315000-6",
+        "d": "ІР-телефонія центрального апарату та філій – обласних управлінь АТ «Ощадбанк»",
+        "p": null,
+        "q": 3430,
+        "u": "name"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "digital-it",
+    "signed": "2020-12-30",
+    "supplier": "LLC \"Akkordhrup\"",
+    "supplierId": "37313183",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"АККОРДГРУП\"",
+    "tenderId": "29cdb19d020b493397d0eaf3639dffa1",
+    "title": "Data network management and support services",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/29cdb19d020b493397d0eaf3639dffa1"
+  },
+  {
+    "amount": 7813017,
+    "buyer": "LLC \"Poltavateplo\"",
+    "buyerId": "43737691",
+    "buyerOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"ПОЛТАВАТЕПЛО\"",
+    "cpv": "09300000-2",
+    "currency": "UAH",
+    "id": "7647d899ac154f9e803e9cd47f13b6a0",
+    "items": [
+      {
+        "c": "UAH",
+        "cpv": "09300000-2",
+        "d": "теплова енергія",
+        "p": 0,
+        "q": 4266.84,
+        "u": "E11"
+      }
+    ],
+    "region": "poltava",
+    "sector": "energy",
+    "signed": "2020-12-30",
+    "supplier": "Poltavske Oblasne Komunalne Vyrobnyche Pidpryiemstvo Teplovoho Hospodarstva \"Poltavateploenerho\"",
+    "supplierId": "03338030",
+    "supplierOriginal": "ПОЛТАВСЬКЕ ОБЛАСНЕ КОМУНАЛЬНЕ ВИРОБНИЧЕ ПІДПРИЄМСТВО ТЕПЛОВОГО ГОСПОДАРСТВА \"ПОЛТАВАТЕПЛОЕНЕРГО\"",
+    "tenderId": "299acead08f3427caab17cd76b27f72e",
+    "title": "Electricity, heating, solar and nuclear energy",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/299acead08f3427caab17cd76b27f72e"
+  },
+  {
+    "amount": 6025800,
+    "buyer": "At \"Oshchadbank\"",
+    "buyerId": "00032129",
+    "buyerOriginal": "АТ \"Ощадбанк\"",
+    "cpv": "32420000-3",
+    "currency": "UAH",
+    "id": "e56f1d0027ad4c80b3a387bb9ab1ebcb",
+    "items": [
+      {
+        "c": "",
+        "cpv": "32420000-3",
+        "d": "обладнання криптографічного захисту (апаратний модуль безпеки (HSM)",
+        "p": null,
+        "q": 2,
+        "u": "KT"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "digital-it",
+    "signed": "2020-12-30",
+    "supplier": "LLC \"Altair-775\"",
+    "supplierId": "25197618",
+    "supplierOriginal": "ТОВ \"АЛЬТАЇР-775\"",
+    "tenderId": "44cca07cce514be2925920da1d5af7d8",
+    "title": "Network equipment",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/44cca07cce514be2925920da1d5af7d8"
+  },
+  {
+    "amount": 8980000,
+    "buyer": "Municipal Enterprise \"Kyivpastrans\"",
+    "buyerId": "31725604",
+    "buyerOriginal": "КОМУНАЛЬНЕ ПІДПРИЄМСТВО \"КИЇВПАСТРАНС\"",
+    "cpv": "71000000-8",
+    "currency": "UAH",
+    "id": "5bb65739ab9846b4b023dbae77caa96a",
+    "items": [
+      {
+        "c": "",
+        "cpv": "71000000-8",
+        "d": "Роботи, які пов’язані із розробкою проєктної документації (стадія «Робоча докум…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "kyiv-city",
+    "sector": "housing-construction",
+    "signed": "2020-12-22",
+    "supplier": "Pp Eltrans",
+    "supplierId": "22925885",
+    "supplierOriginal": "ПП Елтранс",
+    "tenderId": "1ebec378a588479fb9d59cdb5c9ac14b",
+    "title": "Architectural, construction, engineering and inspection services",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/1ebec378a588479fb9d59cdb5c9ac14b"
+  },
+  {
+    "amount": 15096000,
+    "buyer": "At \"Oshchadbank\"",
+    "buyerId": "00032129",
+    "buyerOriginal": "АТ \"Ощадбанк\"",
+    "cpv": "32420000-3",
+    "currency": "UAH",
+    "id": "7fc935a37be547be97b6c7fe88c49dc9",
+    "items": [
+      {
+        "c": "",
+        "cpv": "32420000-3",
+        "d": "обладнання  виробництва компанії Check Point для управління пристроями системи…",
+        "p": null,
+        "q": 1,
+        "u": "LO"
+      }
+    ],
+    "region": "kyiv-oblast",
+    "sector": "digital-it",
+    "signed": "2020-12-21",
+    "supplier": "LLC \"Bt Soft\"",
+    "supplierId": "40731278",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"БТ СОФТ\"",
+    "tenderId": "c437e302a3e346d797fbf40f4d0ac466",
+    "title": "Network equipment",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/c437e302a3e346d797fbf40f4d0ac466"
+  },
+  {
     "amount": 5724000,
     "buyer": "Sluzhba Avtomobilnykh Dorih U Kirovohradskii Oblasti",
     "buyerId": "24718432",
@@ -365968,6 +369840,35 @@
     "title": "Engineering design services",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/ffdbfc0326f8459bb5579a854e6b5cbd"
+  },
+  {
+    "amount": 72304100,
+    "buyer": "Dp \"Ukrkhimtransamiak\"",
+    "buyerId": "31517060",
+    "buyerOriginal": "ДП \"Укрхімтрансаміак\"",
+    "cpv": "45320000-6",
+    "currency": "UAH",
+    "id": "44dc7241cdfc4f89acddfd43f15c624f",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45320000-6",
+        "d": "Виконання ремонту магістрального аміакопроводу з вибірковою заміною захисного і…",
+        "p": null,
+        "q": 33.572,
+        "u": "KMT"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "housing-construction",
+    "signed": "2020-12-17",
+    "supplier": "LLC \"Hazova Budivelna Kompaniia\"",
+    "supplierId": "30082501",
+    "supplierOriginal": "ТОВ \"Газова будівельна компанія\"",
+    "tenderId": "512ae1b5f1bd4c188fa369b4317404bc",
+    "title": "Insulation work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/512ae1b5f1bd4c188fa369b4317404bc"
   },
   {
     "amount": 9137000,
@@ -367126,6 +371027,35 @@
     "title": "Construction work for pipelines, communication and power lines, for highways, roads, airfields and railways; flatwork",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/6622907e626d4d959d589f7ce6f0c4e6"
+  },
+  {
+    "amount": 11919109,
+    "buyer": "Ivanivska Spetsialna Zahalnoosvitnia Shkola-Internat Kalynivskoho Raionu Vinnytskoi Oblasnoi Rady",
+    "buyerId": "21725322",
+    "buyerOriginal": "Іванівська спеціальна загальноосвітня школа-інтернат Калинівського району Вінницької обласної ради",
+    "cpv": "45453000-7",
+    "currency": "UAH",
+    "id": "c3469ef4cdf049398def3aa04db3589f",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45453000-7",
+        "d": "роботи по об’єкту:  «Капітальний ремонт та ремонтно-реставраційні роботи по фас…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "vinnytsia",
+    "sector": "housing-construction",
+    "signed": "2020-09-24",
+    "supplier": "Pp\"Systema Iakosti\"",
+    "supplierId": "35763129",
+    "supplierOriginal": "ПП\"СИСТЕМА ЯКОСТІ\"",
+    "tenderId": "38a931682d72409f984a6a43470fe2a6",
+    "title": "Overhaul and refurbishment work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/38a931682d72409f984a6a43470fe2a6"
   },
   {
     "amount": 124507105,
@@ -376452,6 +380382,35 @@
     "url": "https://prozorro.gov.ua/en/tender/822a3183a7e94dc0adf3046939f05613"
   },
   {
+    "amount": 448125000,
+    "buyer": "Sluzhba Avtomobilnykh Dorih U Poltavskii Oblasti",
+    "buyerId": "25898491",
+    "buyerOriginal": "Служба автомобільних доріг у Полтавській області",
+    "cpv": "45233000-9",
+    "currency": "UAH",
+    "id": "345e44a25e844ef4b5e63daa7a9aaba9",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45233000-9",
+        "d": "Реконструкція автомобільної дороги державного значення   Н-31 Дніпро-Царичанка-…",
+        "p": null,
+        "q": 3200,
+        "u": "MTR"
+      }
+    ],
+    "region": "unspecified",
+    "sector": "transport",
+    "signed": "2019-02-25",
+    "supplier": "LLC \"Rostdorstroi\"",
+    "supplierId": "33658865",
+    "supplierOriginal": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ \"РОСТДОРСТРОЙ\"",
+    "tenderId": "a851113302e640ec8d6fba447e7773e6",
+    "title": "Construction, foundation and surface works for highways, roads",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/a851113302e640ec8d6fba447e7773e6"
+  },
+  {
     "amount": 372485280,
     "buyer": "Sluzhba Avtomobilnykh Dorih U Poltavskii Oblasti",
     "buyerId": "25898491",
@@ -385188,6 +389147,35 @@
     "title": "Motor vehicles for the transport of 10 or more persons",
     "titleOriginal": "",
     "url": "https://prozorro.gov.ua/en/tender/1b629db2e5034194a709afcd10db2865"
+  },
+  {
+    "amount": 47900000,
+    "buyer": "Departament Z Pytan Budivnytstva Ta Arkhitektury Rivnenskoi Oblasnoi Derzhavnoi Administratsii",
+    "buyerId": "36565276",
+    "buyerOriginal": "Департамент з питань будівництва та архітектури Рівненської обласної державної адміністрації",
+    "cpv": "45000000-7",
+    "currency": "UAH",
+    "id": "3f510493c683426597107e37a4b7cb15",
+    "items": [
+      {
+        "c": "",
+        "cpv": "45000000-7",
+        "d": "Будівництво дошкільного навчального закладу в районі військового містечка в м.Д…",
+        "p": null,
+        "q": 1,
+        "u": "E51"
+      }
+    ],
+    "region": "rivne",
+    "sector": "housing-construction",
+    "signed": "2018-06-05",
+    "supplier": "Pp \"Ibk \"Dedal\"",
+    "supplierId": "35505111",
+    "supplierOriginal": "ПП \"ІБК \"ДЕДАЛ\"",
+    "tenderId": "1fccadadc7cf43319b65220b1f8f37cb",
+    "title": "Construction work",
+    "titleOriginal": "",
+    "url": "https://prozorro.gov.ua/en/tender/1fccadadc7cf43319b65220b1f8f37cb"
   },
   {
     "amount": 23448300,
